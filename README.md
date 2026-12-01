@@ -13,6 +13,50 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-01
+
+</summary>
+
+Total locations: 25,790 → 25,802
+
+- <details><summary>Added (12)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | ACE FRESH@HG 698 | 698 Hougang Street 61 Hougang Spring Singapore 530698, #01-04,  S530698; | <span title="1.3750613898604,103.886910503596">1.37506, 103.88691</span> |
+  | AH ONG HOKKIEN MEE | 68 Geylang Bahru,  S330068; | <span title="1.32195565983066,103.869828458031">1.32196, 103.86983</span> |
+  | GOLDEN YONG TAU FOO | 5 Upper Boon Keng Road,  S380005; | <span title="1.31264014497827,103.872491873561">1.31264, 103.87249</span> |
+  | HENG KEE NOODLE | 115 Bukit Merah View, #01-39,  S151115; | <span title="1.28550445567433,103.821823256087">1.28550, 103.82182</span> |
+  | JING FISH SOUP (510440) | 440 Pasir Ris Drive 4, 006,  S510440; | <span title="1.36900809318444,103.958696603631">1.36901, 103.95870</span> |
+  | LAU PA SAT BIG PRAWN NOODLE (TPY 480) | 480 Lorong 6 Toa Payoh,  S310480; | <span title="1.33202548854255,103.848335264381">1.33203, 103.84834</span> |
+  | LELE WANTON NOODLE AND CHICKEN RICE | 266 Compassvale Bow,  S540266; | <span title="1.38199703112006,103.897031077664">1.38200, 103.89703</span> |
+  | RIZQ AL BARAKAH INDIAN MUSLIM KITCHEN | 618 Yishun Ring Road,  S760618; | <span title="1.4187353006021,103.835703280669">1.41874, 103.83570</span> |
+  | SAIGON DELIGHTS | 1 Ang Mo Kio Street 65 Jtc Space @ Ang Mo Kio,  S569063; | <span title="1.38850804430263,103.847371291474">1.38851, 103.84737</span> |
+  | SOON KEE CHICKEN RICE (407 NORTHSHORE DR) | 407 Northshore Drive Northshore Plaza I Singapore 820407, #01-18,  S820407; | <span title="1.41676127156324,103.902074379502">1.41676, 103.90207</span> |
+  | UNCLE WONG WESTERN FOOD | 181 Hougang Street 13,  S530181; | <span title="1.347374232773459,103.8872338363715">1.34737, 103.88723</span> |
+  | YU GANG REN FISH HEAD STEAMBOAT | 123 Bedok North Street 2,  S460123; | <span title="1.32919868667839,103.937343347878">1.32920, 103.93734</span> |
+
+  </details>
+
+- <details><summary>Changed (8)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | <del>BEAUTY BLISS HAIR & NAIL BB157</del><br>BEAUTY BLISS HAIR & NAIL BB166 | <del>157 Bukit Batok Street 11 Singapore 650157, #01-206,  S650157;</del><br>166 Bukit Batok West Avenue 8, #01-248C,  S650166; | <del title="1.34836899457739,103.743422087347">1.34837, 103.74342</del><br><span title="1.34716236191294,103.742807879476">1.34716, 103.74281</span> |
+  | CHATTERS | <del>5 Eunos Crescent Singapore 400005, #01-2607,  S400005;</del><br>37 Eunos Road 2, #01-02,  S400037; | <del title="1.32119096792976,103.903554516253">1.32119, 103.90355</del><br><span title="1.321606488890714,103.9018154444805">1.32161, 103.90182</span> |
+  | <del>JIMMANA SHAHANA DRINK STALL</del><br>JS CAFE | 4A Eunos Crescent, #01-07,  S402004; | <span title="1.32033126010096,103.904256478426">1.32033, 103.90426</span> |
+  | <del>HONG XIN ECONOMIC RICE (TPY 85)</del><br>MEI FENG WEI MIXED RICE | <del>85 Lorong 4 Toa Payoh,  S310085;</del><br>312A Sumang Link, #01-05,  S821312; | <del title="1.33628536216028,103.848428644103">1.33629, 103.84843</del><br><span title="1.41081926900094,103.900371677782">1.41082, 103.90037</span> |
+  | <del>YOSHIKI</del><br>MIAN DUI MIAN BY YOSHIKI | 17 Old Airport Road, #01-08,  S397972; | <span title="1.30734398370473,103.884017699319">1.30734, 103.88402</span> |
+  | PINNACLE FAMILY CLINIC (HOUGANG 356) | <del>356 Hougang Avenue 7 Hdb-hougang Singapore 530356, #01-791,  S530356;</del><br>170A Sengkang East Drive, #01-06,  S541170; | <del title="1.37259314173855,103.898813147029">1.37259, 103.89881</del><br><span title="1.3864108050086,103.908822177398">1.38641, 103.90882</span> |
+  | <del>ROYAL CUTZ BARBER SHOP</del><br>ROYAL BEAUTY SALOON | <del>13 Old Airport Road Singapore 390013, #01-51,  S390013;</del><br>13 Old Airport Road, #01-51,  S390013; | <span title="1.30707415731033,103.883582973686">1.30707, 103.88358</span> |
+  | TAI WAH PORK NOODLE | <del>26A Chai Chee Road,  S461026;</del><br>373 Bukit Batok Street 31, #01-250,  S650373; | <del title="1.32370047880354,103.923497151617">1.32370, 103.92350</del><br><span title="1.35892457118178,103.750397174291">1.35892, 103.75040</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-11-28
 
 </summary>
