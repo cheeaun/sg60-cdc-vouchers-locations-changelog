@@ -13,6 +13,58 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-03
+
+</summary>
+
+Total locations: 25,544 → 25,555
+
+- <details><summary>Added (14)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | CHAREN THAI KITCHEN | 684 Hougang Avenue 8 Hdb-hougang Singapore 530684, #01-977,  S530684; | <span title="1.3739584050047,103.886898456705">1.37396, 103.88690</span> |
+  | EACH A CUP 548 | 548 Woodlands Drive 44 Dbs Vista Point Singapore 730548, #01-26,  S730548; | <span title="1.43044361849124,103.793804884379">1.43044, 103.79380</span> |
+  | FIVE TEN WESTERN GRILL (312A SUMANG LINK) | 312A Sumang Link, 05,  S821312; | <span title="1.41081926900094,103.900371677782">1.41082, 103.90037</span> |
+  | GO MART (UPPER BOON KENG) | 18 Upper Boon Keng Road Boon Keng Ville Singapore 380018, #01-1147,  S380018; | <span title="1.31480351462869,103.872301458156">1.31480, 103.87230</span> |
+  | HOMETOWN CAFE | 6 Jalan Bukit Merah, #01-127,  S150006; | <span title="1.28688297261475,103.808131274161">1.28688, 103.80813</span> |
+  | HONG YU HOMEWARE PL | 504 Jurong West Street 51 Hong Kah Point Singapore 640504, #01-237,  S640504; | <span title="1.34982761313556,103.718843750842">1.34983, 103.71884</span> |
+  | LI SHENG NASI LEMAK ECONOMIC NOODLES | 51 Hougang Avenue 9, #01-36,  S538776; | <span title="1.37532253773567,103.88293193004">1.37532, 103.88293</span> |
+  | NASI LEMAK AYAM TALIWANG@TEKKA | 665 Buffalo Road, #01-234,  S210665; | <span title="1.30617705352996,103.850611312978">1.30618, 103.85061</span> |
+  | NONYA JIAK (UPPER BOON KENG) | 17 Upper Boon Keng Road, #01-80,  S380017; | <span title="1.31502841514731,103.87162041674">1.31503, 103.87162</span> |
+  | SIMPLY WESTERN FOOD CHICKEN RICE | 105 Canberra Street,  S750105; | <span title="1.44885564679911,103.832409172149">1.44886, 103.83241</span> |
+  | SULTANA NASI KANDAR | 5 Changi Village Road Singapore 500005, #01-2013,  S500005; | <span title="1.38885339963623,103.986845986484">1.38885, 103.98685</span> |
+  | TUCK SHOP DRINKS & TOAST@73A | 73A Ayer Rajah Crescent, ST13,  S139957; | <span title="1.29741124785598,103.787526314396">1.29741, 103.78753</span> |
+  | VALUE | 1 Changi Village Road Hdb-changi Village Rov Singapore 500001, #01-2022,  S500001; | <span title="1.38854656229022,103.987804503483">1.38855, 103.98780</span> |
+  | ZHEN HERITAGE | 21 Sengkang West Avenue, 03-32,  S797650; | <span title="1.39172205939728,103.877039053461">1.39172, 103.87704</span> |
+
+  </details>
+
+- <details><summary>Removed (3)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | HEYSUGAR | Choa Chu Kang Avenue 1, #01-06,  S680818; | <span title="1.37802616177265,103.748826770919">1.37803, 103.74883</span> |
+  | SHISHEN CLAYPOT JE 132 | 132 Jurong Gateway Road,  S600132; | <span title="1.33431017803422,103.739636644243">1.33431, 103.73964</span> |
+  | SZ KITCHEN & CAFE PTE LTD | Jurong West Street 75, #01-284A,  S640762; | <span title="1.34874357136408,103.697732091001">1.34874, 103.69773</span> |
+
+  </details>
+
+- <details><summary>Changed (4)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | <del>MY MOBILE #254A</del><br>MY MOBILE 254 | <del>254 Serangoon Central Drive, #01-183,  S550254;</del><br>254 Serangoon Central Drive, #01-217,  S550254; | <span title="1.35406229913885,103.871216925982">1.35406, 103.87122</span> |
+  | TASTE LEGEND CHARCOAL ROASTED DELIGHT (TPY 94) | <del>94 Lorong 4 Toa Payoh,  S310094;</del><br>217 Bedok North Street 11, #01-77,  S460217; | <del title="1.33889442783825,103.849538318068">1.33889, 103.84954</del><br><span title="1.32683721721427,103.933920712718">1.32684, 103.93392</span> |
+  | <del>TOTAL HEALTH CHIROPRACTIC (TPY)</del><br>TOTAL HEALTH CHIROPRACTIC (TOA PAYOH) | <del>Lorong 1 Toa Payoh, #01-901,  S310148;</del><br>Blk 148 Lorong 1 Toa Payoh, #01-903,  S310148; | <span title="1.33468442744467,103.843608473402">1.33468, 103.84361</span> |
+  | XIANG MAN TANG MALA TG267 | <del>267A Toh Guan Road,  S601267;</del><br>181 Hougang Street 13, #01-01,  S530181; | <del title="1.34155988964929,103.744937235987">1.34156, 103.74494</del><br><span title="1.347374232773459,103.8872338363715">1.34737, 103.88723</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-02
 
 </summary>
