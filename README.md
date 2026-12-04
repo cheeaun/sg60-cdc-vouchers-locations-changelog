@@ -13,6 +13,51 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-04
+
+</summary>
+
+Total locations: 25,555 → 25,571
+
+- <details><summary>Added (16)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | 1985 BRAISED DUCK - TPY | 211 Lorong 8 Toa Payoh,  S310211; | <span title="1.34042178857688,103.853768900549">1.34042, 103.85377</span> |
+  | AL-RASITHA INDIAN MUSLIM FOOD | 202 Ang Mo Kio Avenue 3,  S560202; | <span title="1.36844644010937,103.844516260527">1.36845, 103.84452</span> |
+  | AWE BEAUTY HOUSE | 86 Whampoa Drive Uob Whampoa Drive Singapore 320086, #01-929,  S320086; | <span title="1.32314598295591,103.855879621151">1.32315, 103.85588</span> |
+  | BAKEINC | 119 Aljunied Avenue 2 Dbs Aljunied Avenue 2 /119 Singapore 380119, #01-50,  S380119; | <span title="1.32012887290025,103.886058091225">1.32013, 103.88606</span> |
+  | CHAO SHAN YUAN | 24 Sin Ming Road,  S570024; | <span title="1.35518696986305,103.836337992513">1.35519, 103.83634</span> |
+  | CHEOBEAU NAILS, LASHES, BROWS | 740 Bedok Reservoir Road Reservoir Village Singapore 470740, #01-3157A,  S470740; | <span title="1.3380258563727,103.922835001967">1.33803, 103.92284</span> |
+  | CHUANG YI CLAYPOT DELIGHT | 22 Sin Ming Road,  S570022; | <span title="1.3572844410824,103.839396679952">1.35728, 103.83940</span> |
+  | E-HOME MINIMART | 239 Boon Lay Drive Boon Lay Glade Singapore 640239, #01-02,  S640239; | <span title="1.34152624240492,103.710957140208">1.34153, 103.71096</span> |
+  | HE JIA FOOD MIXED VEG RICE | 313A Sembawang Drive,  S751313; | <span title="1.44410704772453,103.821277851245">1.44411, 103.82128</span> |
+  | HONG JI PRAWN NOODLE | 21 Canberra Link, 01-27,  S756973; | <span title="1.44826336410158,103.82276363189">1.44826, 103.82276</span> |
+  | HONG LIM CURRY PUFF (TPY 183) | 183 Toa Payoh Central,  S310183; | <span title="1.33335596212429,103.848865687447">1.33336, 103.84887</span> |
+  | LAI HUAT CURRY RICE | 340 Ang Mo Kio Avenue 1,  S560340; | <span title="1.36445049628782,103.849464020848">1.36445, 103.84946</span> |
+  | NANYANG SPICES KITCHEN | 101 Yung Sheng Road Singapore 618497, #01-03,  S618497; | <span title="1.33441342907315,103.722221199754">1.33441, 103.72222</span> |
+  | SARAY | 6 Jalan Bukit Merah, #01-27,  S150006; | <span title="1.28688297261475,103.808131274161">1.28688, 103.80813</span> |
+  | SHENG YI YONG TAU FOO | 16 Bedok South Road, #01-43,  S460016; | <span title="1.32055221938711,103.935539171613">1.32055, 103.93554</span> |
+  | YU FENG GLOBAL | 503 Jurong West Avenue 1 Hong Kah Point Singapore 640503, #01-845,  S640503; | <span title="1.34995541462242,103.71770480961">1.34996, 103.71770</span> |
+
+  </details>
+
+- <details><summary>Changed (5)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | <del>WI JIA BAN MIAN BAN MIAN (BEDOK)</del><br>631 WEI JIA BAN MIAN | 631 Bedok Reservoir Road, #01-982,  S470631; | <span title="1.33295873271663,103.914941831215">1.33296, 103.91494</span> |
+  | <del>DIGIPHOTOCLUB PTE LTD</del><br>DIGIPHOTOCLUB | 26A Chai Chee Road, #01-397,  S461026; | <span title="1.32370047880354,103.923497151617">1.32370, 103.92350</span> |
+  | ITEA (CP) | <del>103 Yishun Ring Road, #01-65,  S760103;</del><br>103 Yishun Ring Road, #01-53A,  S760103; | <span title="1.43136934951878,103.828892847163">1.43137, 103.82889</span> |
+  | <del>DENTICARE (SERANGOON CENTRAL)</del><br>ROYCE DENTAL SURGERY (SERANGOON CENTRAL) | 261 Serangoon Central Drive Hdb-serangoon Estate Singapore 550261, #01-09,  S550261; | <span title="1.35405255194874,103.872524450991">1.35405, 103.87252</span> |
+  | <del>LOVELY NAIL & BEAUTY</del><br>VN NAILS BEAUTY STUDIO | <del>156 Bukit Batok Street 11 Singapore 650156, #01-13,  S650156;</del><br>153 Bukit Batok Street 11 Singapore 650153, #01-28,  S650153; | <del title="1.34836489977938,103.743842009803">1.34836, 103.74384</del><br><span title="1.3474595188524,103.744128055848">1.34746, 103.74413</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-03
 
 </summary>
