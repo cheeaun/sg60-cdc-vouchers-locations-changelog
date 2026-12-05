@@ -13,6 +13,47 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-05
+
+</summary>
+
+Total locations: 25,571 → 25,586
+
+- <details><summary>Added (15)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | 109 BUKIT PURMEI LOR MEE | 109 Bukit Purmei Road,  S090109; | <span title="1.27392939929265,103.825310761145">1.27393, 103.82531</span> |
+  | AMMU'S KITCHEN (CASUARINA) | 126 Casuarina Road, 126,  S579514; | <span title="1.376767974701044,103.8281050956353">1.37677, 103.82811</span> |
+  | ARK SALON@108 | 108 Depot Road Dbs Ntuc Depot Road Singapore 100108, #02-07B,  S100108; | <span title="1.28096680702384,103.810298189643">1.28097, 103.81030</span> |
+  | BMS MART (KALIDASA) | 5 Kalidasa Avenue Teacher's Housing Estate Singapore 789385, #01-01,  S789385; | <span title="1.381608594245302,103.8300390682525">1.38161, 103.83004</span> |
+  | ENAQ JE303 | 303 Jurong East Street 32 Hong Kah East Garden Singapore 600303, #01-96A,  S600303; | <span title="1.34485611194653,103.735622181477">1.34486, 103.73562</span> |
+  | FU BBQ SEAFOOD | 85 Bedok North Street 4, #01-13,  S460085; | <span title="1.33200482399436,103.93876843919">1.33200, 103.93877</span> |
+  | GENTLE GROUNDS COFFEE@108 | 108 Depot Road Dbs Ntuc Depot Road Singapore 100108, #01-02A,  S100108; | <span title="1.28096680702384,103.810298189643">1.28097, 103.81030</span> |
+  | HENG HENG NOODLE HOUSE | 168 Bedok South Avenue 3,  S460168; | <span title="1.32003554111515,103.944570078049">1.32004, 103.94457</span> |
+  | HM MART | 315 Bukit Batok Street 32 Hdb-bukit Batok Singapore 650315, #01-K1,  S650315; | <span title="1.360096375745667,103.7465609631129">1.36010, 103.74656</span> |
+  | HONG HUO PANCAKE | 43 Holland Drive,  S270043; | <span title="1.30743411126247,103.792897574712">1.30743, 103.79290</span> |
+  | MRS GOOD MART | 138 Pasir Ris Street 11 Hdb Public Shelters Singapore 510138, #01-208,  S510138; | <span title="1.363330659122582,103.9597265441745">1.36333, 103.95973</span> |
+  | OLD STREET SCISSORS CUT CURRY RICE | 43 Holland Drive,  S270043; | <span title="1.30743411126247,103.792897574712">1.30743, 103.79290</span> |
+  | PONYTAIL PRIVE | 3 Saint George's Road Hdb-kallang/whampoa Singapore 320003, #01-81,  S320003; | <span title="1.3225873518737,103.861107276991">1.32259, 103.86111</span> |
+  | WARUNG SANY | 324 Bukit Batok Street 33,  S650324; | <span title="1.36216472766267,103.747628122263">1.36216, 103.74763</span> |
+  | YUN HAI XIAN | 69 Geylang Bahru, #01-03,  S330069; | <span title="1.32146311046779,103.870005014547">1.32146, 103.87001</span> |
+
+  </details>
+
+- <details><summary>Changed (2)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | <del>XIANG MAN TANG MALA TG267</del><br>HONG KEE MALA HOTPOT | 181 Hougang Street 13, #01-01,  S530181; | <span title="1.347374232773459,103.8872338363715">1.34737, 103.88723</span> |
+  | <del>TASTE LEGEND CHARCOAL ROASTED DELIGHT (TPY 94)</del><br>TASTE LEGEND CHARCOAL ROASTED DELIGHT | <del>217 Bedok North Street 11, #01-77,  S460217;</del><br>217 Bedok North Street 1, #01-77,  S460217; | <span title="1.32683721721427,103.933920712718">1.32684, 103.93392</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-04
 
 </summary>
