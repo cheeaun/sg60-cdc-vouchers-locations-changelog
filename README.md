@@ -13,6 +13,42 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-08
+
+</summary>
+
+Total locations: 25,586 → 25,596
+
+- <details><summary>Added (10)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | 123 HUAT KEE KWAY CHAP | 123 Yishun Street 11,  S760123; | <span title="1.43453686287322,103.831779326315">1.43454, 103.83178</span> |
+  | 338 MIXED VEG RICE ECONOMIC BEE HOON | 338 Anchorvale Crescent,  S540338; | <span title="1.39922772538912,103.88965593061">1.39923, 103.88966</span> |
+  | EACH A CUP 361 | 361 Sembawang Crescent Sun Natura Singapore 750361, #01-04A,  S750361; | <span title="1.44631506781839,103.813936813705">1.44632, 103.81394</span> |
+  | FISH SOUP. BAN MIAN. PORRIDGE | 43 Holland Drive,  S270043; | <span title="1.30743411126247,103.792897574712">1.30743, 103.79290</span> |
+  | HEYYA BRAISED DUCK | 16 Greenwood Avenue Hillcrest Park Singapore 289209, #01-16B,  S289209; | <span title="1.33139604367066,103.80688967447">1.33140, 103.80689</span> |
+  | MASS MART PTE LTD | 137 Teck Whye Lane Teck Whye Shopping Centre Singapore 680137, #01-331,  S680137; | <span title="1.38004752975397,103.752483841199">1.38005, 103.75248</span> |
+  | MUNCHI PANCAKES (MAXWELL) | 1 Kadayanallur Street, #01-83,  S069184; | <span title="1.28033142727315,103.844747227479">1.28033, 103.84475</span> |
+  | PAEDIATRIC PARTERS (407 NORTHSHORE DR) | 407 Northshore Drive Northshore Plaza I Singapore 820407, #01-23,  S820407; | <span title="1.41676127156324,103.902074379502">1.41676, 103.90207</span> |
+  | PIG ORGANS SOUP & BRAISED DUCK (510443) | 443 Pasir Ris Drive 6, 05,  S510443; | <span title="1.36940860628198,103.957395750219">1.36941, 103.95740</span> |
+  | VINCENT WESTERN FOOD | 724 Ang Mo Kio Avenue 6, #01-08,  S560724; | <span title="1.37217258545171,103.846510310202">1.37217, 103.84651</span> |
+
+  </details>
+
+- <details><summary>Changed (2)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | <del>SU SHI PIAO XIANG VEGETARIAN (T633)</del><br>SU SHI PIAO XIANG VEGETARIAN (201C) | 201C Tampines Street 21, #01-01,  S523201; | <span title="1.35282040093481,103.952976398016">1.35282, 103.95298</span> |
+  | <del>PUTERA MENS & PRINCESS FASHION</del><br>XQZIT FASHION | <del>1 Joo Chiat Road, #02-1009,  S420001;</del><br>1 Joo Chiat Road, #03-1035,  S420001; | <span title="1.31587653400999,103.898378099316">1.31588, 103.89838</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-05
 
 </summary>
