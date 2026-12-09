@@ -13,6 +13,49 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-09
+
+</summary>
+
+Total locations: 25,596 → 25,603
+
+- <details><summary>Added (8)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | GREEN WOK PTE LTD | 399 Yung Sheng Road Dbs Ntuc Taman Jurong Shopping Centre Singapore 610399, #01-43,  S610399; | <span title="1.3350420286067,103.72026802061">1.33504, 103.72027</span> |
+  | NASI LEMAK SPECIALIST BY HAWA BEE FOODS | 29 Bendemeer Road, #01-20,  S330029; | <span title="1.31921667890113,103.863020922593">1.31922, 103.86302</span> |
+  | PRIMADELI (TMART) | 9 Tampines Street 32 Al - Amin Pre-school Singapore 529284, #01-15,  S529284; | <span title="1.35436981591879,103.959906449844">1.35437, 103.95991</span> |
+  | S9 SALON (221) | 221 Boon Lay Place Boon Lay Shopping Centre Singapore 640221, #02-150,  S640221; | <span title="1.34633552457315,103.712430373455">1.34634, 103.71243</span> |
+  | SHAHANA TEH TARIK | 818 Choa Chu Kang Avenue 1 Keat Hong Mirage Singapore 680818, #01-06,  S680818; | <span title="1.37802616177265,103.748826770919">1.37803, 103.74883</span> |
+  | SHAHANA TEH TARIK (HOUGANG) | 377 Hougang Street 32 Hougang Rivercourt Singapore 530377, #B1-16,  S530377; | <span title="1.36274853896076,103.894907010198">1.36275, 103.89491</span> |
+  | TASTE LEGEND CHARCOAL ROASTED DELIGHT (407 NORTHSHORE DR) | 407 Northshore Drive Northshore Plaza I Singapore 820407, #01-28,  S820407; | <span title="1.41676127156324,103.902074379502">1.41676, 103.90207</span> |
+  | VL MINI MART | 306 Clementi Avenue 4 Clementi Meadows Singapore 120306, #01-449B,  S120306; | <span title="1.321438260573971,103.7659012680503">1.32144, 103.76590</span> |
+
+  </details>
+
+- <details><summary>Removed (1)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | GO2EAT SENGKANG | 205D Compassvale Lane,  S544205; | <span title="1.38587241536871,103.897555104974">1.38587, 103.89756</span> |
+
+  </details>
+
+- <details><summary>Changed (3)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | <del>CHEESY KEBAB</del><br>ARABICA EXPRESS | <del>2 Bukit Panjang Ring Road, #01-08,  S679947;</del><br>2 Bukit Panjang Ring Road, #01-05,  S679947; | <span title="1.37759742308947,103.772491526747">1.37760, 103.77249</span> |
+  | <del>MAN TANG CHICKEN RICE</del><br>MAN TANG HONG KONG STYLE ROASTED | <del>1015 Geylang East Avenue 3, #01-109,  S389730;</del><br>805 Hougang Central #01-116, #01-109,  S530805; | <del title="1.31941457581254,103.890765107735">1.31941, 103.89077</del><br><span title="1.37068333577328,103.894356609963">1.37068, 103.89436</span> |
+  | <del>FENG LE CHICKEN RICE</del><br>SHI DUO FU | 475 Upper Serangoon Crescent,  S530475; | <span title="1.37571547958525,103.90067527329">1.37572, 103.90068</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-08
 
 </summary>
