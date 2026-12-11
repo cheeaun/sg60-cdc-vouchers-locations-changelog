@@ -13,6 +13,38 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-11
+
+</summary>
+
+Total locations: 25,622 → 25,628
+
+- <details><summary>Added (6)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | 106 HG-EIGHTY 88 EIGHT | 106 Hougang Avenue 1 Dbs Hougang Avenue 1 Singapore 530106, #01-1231,  S530106; | <span title="1.3537029714401,103.890680792553">1.35370, 103.89068</span> |
+  | HONG YOU KEE MIXED RICE - 16 TW | 16 Teck Whye Lane,  S680016; | <span title="1.37842710387364,103.754911815576">1.37843, 103.75491</span> |
+  | HUI TING | 79 Circuit Road, #01-35,  S370079; | <span title="1.3265970672963,103.885052285736">1.32660, 103.88505</span> |
+  | WARUNG SANTAI | 2 Joo Chiat Road,  S420002; | <span title="1.31553964446015,103.898764895693">1.31554, 103.89876</span> |
+  | XING LONG FISH SOUP | 168 Bedok South Avenue 3,  S460168; | <span title="1.32003554111515,103.944570078049">1.32004, 103.94457</span> |
+  | YUAN YANG SPINACH SOUP (407 NORTHSHORE DR) | 407 Northshore Drive Northshore Plaza I Singapore 820407, #01-18,  S820407; | <span title="1.41676127156324,103.902074379502">1.41676, 103.90207</span> |
+
+  </details>
+
+- <details><summary>Changed (2)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | HE FENG SEAFOOD | <del>153A Serangoon North Avenue 1, ST 10,  S551153;</del><br>43 Holland Drive, #01-75,  S270043; | <del title="1.36965187438477,103.871952820503">1.36965, 103.87195</del><br><span title="1.30743411126247,103.792897574712">1.30743, 103.79290</span> |
+  | HONG LE MIXED VEG RICE - 127 TENGAH | <del>127 Plantation Crescent,  S690127;</del><br>127 Plantation Crescent, 03-02,  S690127; | <span title="1.35759319436135,103.734174851203">1.35759, 103.73417</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-10
 
 </summary>

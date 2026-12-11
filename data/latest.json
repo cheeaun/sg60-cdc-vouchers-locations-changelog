@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "10 Dec 2026",
+  "lastUpdated": "11 Dec 2026",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -5620,6 +5620,26 @@
         }
       },
       "lastResetDate": "2021-11-25"
+    },
+    {
+      "id": "merchant_22c57557-42c6-4cd1-930e-551da2043117",
+      "entityId": "merchant_22c57557-42c6-4cd1-930e-551da2043117",
+      "name": "106 HG-EIGHTY 88 EIGHT",
+      "address": "106 Hougang Avenue 1 Dbs Hougang Avenue 1 Singapore 530106, #01-1231,  S530106;",
+      "postalCode": "530106",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3537029714401,
+      "LON": 103.890680792553,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_734f6f4d-0d1d-4d7f-9689-527bbc3ab4e8",
@@ -28039,7 +28059,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-04-02"
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_988ff4ac-1da3-490d-9cba-fe5ad77ee0e1",
@@ -188219,7 +188239,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-02-20"
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_19e48e91-034a-435f-a6cc-5870fe426768",
@@ -190585,11 +190605,11 @@
       "id": "merchant_9aef95fd-5e7d-42ab-89a9-a70f23068b5a",
       "entityId": "merchant_9aef95fd-5e7d-42ab-89a9-a70f23068b5a",
       "name": "HE FENG SEAFOOD",
-      "address": "153A Serangoon North Avenue 1, ST 10,  S551153;",
-      "postalCode": "551153",
+      "address": "43 Holland Drive, #01-75,  S270043;",
+      "postalCode": "270043",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.36965187438477,
-      "LON": 103.871952820503,
+      "LAT": 1.30743411126247,
+      "LON": 103.792897574712,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -190599,7 +190619,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2024-01-10"
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_e4ceaf6e-fe7f-4088-88ea-73d17717c70d",
@@ -206305,7 +206325,7 @@
       "id": "merchant_a4598d8f-ddd7-497a-9daa-eaf867b9386c",
       "entityId": "merchant_a4598d8f-ddd7-497a-9daa-eaf867b9386c",
       "name": "HONG LE MIXED VEG RICE - 127 TENGAH",
-      "address": "127 Plantation Crescent,  S690127;",
+      "address": "127 Plantation Crescent, 03-02,  S690127;",
       "postalCode": "690127",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.35759319436135,
@@ -206319,7 +206339,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-01-27"
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_f4f50750-ee2e-435c-b710-4557a33ac9d0",
@@ -208320,6 +208340,26 @@
         }
       },
       "lastResetDate": "2025-05-14"
+    },
+    {
+      "id": "merchant_b67a34a3-623e-4de9-887b-b8b2012cb6c6",
+      "entityId": "merchant_b67a34a3-623e-4de9-887b-b8b2012cb6c6",
+      "name": "HONG YOU KEE MIXED RICE - 16 TW",
+      "address": "16 Teck Whye Lane,  S680016;",
+      "postalCode": "680016",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.37842710387364,
+      "LON": 103.754911815576,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_b7c9fe0b-f8d7-4366-8bb9-02da582178d6",
@@ -214000,6 +214040,26 @@
         }
       },
       "lastResetDate": "2021-11-22"
+    },
+    {
+      "id": "merchant_d41189b0-3507-444b-ab78-904eda9b1266",
+      "entityId": "merchant_d41189b0-3507-444b-ab78-904eda9b1266",
+      "name": "HUI TING",
+      "address": "79 Circuit Road, #01-35,  S370079;",
+      "postalCode": "370079",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3265970672963,
+      "LON": 103.885052285736,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_70a308c9-02c0-4670-93ec-17492ffd2fc3",
@@ -233099,7 +233159,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2022-05-04"
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_a78ba7cd-e6d3-4f9d-92f1-69df6620f221",
@@ -376799,7 +376859,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2021-11-05"
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_bc62908e-311f-4cf2-b3f2-3d34374fb006",
@@ -391259,7 +391319,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-12-09"
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_0ccb214f-cdab-4a1d-9f2b-1b49a4a0c9cd",
@@ -473082,6 +473142,26 @@
       "lastResetDate": "2023-05-24"
     },
     {
+      "id": "merchant_d05fb7a1-ff87-4031-8659-de5e30d9a0c7",
+      "entityId": "merchant_d05fb7a1-ff87-4031-8659-de5e30d9a0c7",
+      "name": "WARUNG SANTAI",
+      "address": "2 Joo Chiat Road,  S420002;",
+      "postalCode": "420002",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.31553964446015,
+      "LON": 103.898764895693,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-10"
+    },
+    {
       "id": "merchant_1443aba8-dd9f-4835-936d-4f501982fa0b",
       "entityId": "merchant_1443aba8-dd9f-4835-936d-4f501982fa0b",
       "name": "WARUNG SANY",
@@ -487860,6 +487940,26 @@
         }
       },
       "lastResetDate": "2021-11-03"
+    },
+    {
+      "id": "merchant_34cbfec7-82fc-4491-a0f8-b919edd1bb13",
+      "entityId": "merchant_34cbfec7-82fc-4491-a0f8-b919edd1bb13",
+      "name": "XING LONG FISH SOUP",
+      "address": "168 Bedok South Avenue 3,  S460168;",
+      "postalCode": "460168",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32003554111515,
+      "LON": 103.944570078049,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_67a1303b-988a-44be-bbc9-76c46a7681b6",
@@ -504180,6 +504280,26 @@
         }
       },
       "lastResetDate": "2021-11-19"
+    },
+    {
+      "id": "merchant_0dc0e047-9c36-46ae-9e47-722b92a37e05",
+      "entityId": "merchant_0dc0e047-9c36-46ae-9e47-722b92a37e05",
+      "name": "YUAN YANG SPINACH SOUP (407 NORTHSHORE DR)",
+      "address": "407 Northshore Drive Northshore Plaza I Singapore 820407, #01-18,  S820407;",
+      "postalCode": "820407",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.41676127156324,
+      "LON": 103.902074379502,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-10"
     },
     {
       "id": "merchant_7ad085ca-46c0-4c9e-bf2e-810617cd699d",
