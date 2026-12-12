@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "11 Dec 2026",
+  "lastUpdated": "12 Dec 2026",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -56362,6 +56362,26 @@
       "lastResetDate": "2021-11-05"
     },
     {
+      "id": "merchant_644f44c8-b512-4a10-9fe5-ef285272088e",
+      "entityId": "merchant_644f44c8-b512-4a10-9fe5-ef285272088e",
+      "name": "B&S SNACKS HOUSE",
+      "address": "6 Telok Blangah Crescent Dbs Telok Blangah Crescent Singapore 090006, #01-430,  S090006;",
+      "postalCode": "090006",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.27814081311562,
+      "LON": 103.818484019328,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-11"
+    },
+    {
       "id": "merchant_ed7900c9-25e7-4d36-ae0a-7f5d3f48e042",
       "entityId": "merchant_ed7900c9-25e7-4d36-ae0a-7f5d3f48e042",
       "name": "B&W OPTICS AND WATCH TRADING",
@@ -60099,7 +60119,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2021-12-12"
+      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_bc69faec-897b-4624-a571-e78104a36b5b",
@@ -86139,7 +86159,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2022-06-19"
+      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_c5a6ea55-f5db-449e-bdc5-ca4a289eaece",
@@ -196859,7 +196879,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-06-29"
+      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_354d9d09-9802-4be0-8dc0-9d2b0fe208bb",
@@ -200959,7 +200979,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2021-12-08"
+      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_d2b98670-0cb5-458c-93be-32d80b6560ff",
@@ -269042,6 +269062,26 @@
       "lastResetDate": "2022-05-25"
     },
     {
+      "id": "merchant_1465c252-4392-46c9-a492-cfd8a83ddec4",
+      "entityId": "merchant_1465c252-4392-46c9-a492-cfd8a83ddec4",
+      "name": "LAM VEGETABLES JW504",
+      "address": "504 Jurong West Street 51 Hong Kah Point Singapore 640504, #01-225,  S640504;",
+      "postalCode": "640504",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.34982761313556,
+      "LON": 103.718843750842,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-11"
+    },
+    {
       "id": "merchant_9291b7a5-374b-4452-bdf6-570061622070",
       "entityId": "merchant_9291b7a5-374b-4452-bdf6-570061622070",
       "name": "LAM VEGETABLES PTE LTD",
@@ -317000,6 +317040,26 @@
         }
       },
       "lastResetDate": "2025-08-01"
+    },
+    {
+      "id": "merchant_e01fd368-2d21-404f-a5fb-77ef2363316d",
+      "entityId": "merchant_e01fd368-2d21-404f-a5fb-77ef2363316d",
+      "name": "MURU BARBER SHOP (TPY 178)",
+      "address": "178 Toa Payoh Central Toa Payoh Central Singapore 310178, #01-234,  S310178;",
+      "postalCode": "310178",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33358025794591,
+      "LON": 103.84926452128,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_04d77e30-2436-4503-a16a-2482e3f9bf23",
@@ -434859,7 +434919,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2024-05-29"
+      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_a9011835-706a-424f-9a27-4465430c21a2",
@@ -437580,6 +437640,26 @@
         }
       },
       "lastResetDate": "2021-12-01"
+    },
+    {
+      "id": "merchant_4668d8a9-6bd0-4a28-8ea5-311cd546f663",
+      "entityId": "merchant_4668d8a9-6bd0-4a28-8ea5-311cd546f663",
+      "name": "THE BLEP CLUB",
+      "address": "510 Tampines Central 1 Singapore 520510, #01-250,  S520510;",
+      "postalCode": "520510",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.35480107982353,
+      "LON": 103.944458085324,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_2f7d41e9-e386-4291-bde3-639fe45aa115",
@@ -487459,7 +487539,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2021-10-21"
+      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_79777ca3-7a56-4eae-8284-80cbf06c3005",
@@ -511760,6 +511840,26 @@
         }
       },
       "lastResetDate": "2025-10-08"
+    },
+    {
+      "id": "merchant_7209b8b3-14d2-483b-8934-2404880ee4ca",
+      "entityId": "merchant_7209b8b3-14d2-483b-8934-2404880ee4ca",
+      "name": "ZOU YUMIN TCM PHYSICIAN & ACUPUNCTURIST",
+      "address": "505 Ang Mo Kio Avenue 8 Cheng San Crest Singapore 560505, #01-2670,  S560505;",
+      "postalCode": "560505",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3748597302123,
+      "LON": 103.850224901404,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_ab2d1140-31b5-4a59-accd-2bfed1b20379",

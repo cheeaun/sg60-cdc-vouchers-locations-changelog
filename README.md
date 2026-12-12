@@ -13,6 +13,28 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-12
+
+</summary>
+
+Total locations: 25,628 → 25,633
+
+- <details><summary>Added (5)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | B&S SNACKS HOUSE | 6 Telok Blangah Crescent Dbs Telok Blangah Crescent Singapore 090006, #01-430,  S090006; | <span title="1.27814081311562,103.818484019328">1.27814, 103.81848</span> |
+  | LAM VEGETABLES JW504 | 504 Jurong West Street 51 Hong Kah Point Singapore 640504, #01-225,  S640504; | <span title="1.34982761313556,103.718843750842">1.34983, 103.71884</span> |
+  | MURU BARBER SHOP (TPY 178) | 178 Toa Payoh Central Toa Payoh Central Singapore 310178, #01-234,  S310178; | <span title="1.33358025794591,103.84926452128">1.33358, 103.84926</span> |
+  | THE BLEP CLUB | 510 Tampines Central 1 Singapore 520510, #01-250,  S520510; | <span title="1.35480107982353,103.944458085324">1.35480, 103.94446</span> |
+  | ZOU YUMIN TCM PHYSICIAN & ACUPUNCTURIST | 505 Ang Mo Kio Avenue 8 Cheng San Crest Singapore 560505, #01-2670,  S560505; | <span title="1.3748597302123,103.850224901404">1.37486, 103.85022</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-11
 
 </summary>
