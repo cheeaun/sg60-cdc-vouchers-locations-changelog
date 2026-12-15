@@ -13,6 +13,40 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-15
+
+</summary>
+
+Total locations: 25,633 → 25,640
+
+- <details><summary>Added (7)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | CHANG LAI CHANG WANG(AMK 226F) | 226F Ang Mo Kio Avenue 1,  S566226; | <span title="1.36664703130241,103.839567160062">1.36665, 103.83957</span> |
+  | HUANG LIANG KOREAN & JAPANESE CUISINE | 991 Buangkok Link, ST02,  S530991; | <span title="1.38433426615655,103.881623070164">1.38433, 103.88162</span> |
+  | QIANG JI HANDMADE YTF | 2 Bukit Panjang Ring Road, #01-08,  S679947; | <span title="1.37759742308947,103.772491526747">1.37760, 103.77249</span> |
+  | RUK RUK THAI TZE CHAR | 407 Northshore Drive Northshore Plaza I Singapore 820407, #01-08,  S820407; | <span title="1.41676127156324,103.902074379502">1.41676, 103.90207</span> |
+  | S T GIFTS - 253 CCK | 253 Choa Chu Kang Avenue 1 Choa Chu Kang Market Singapore 680253, #B1-11,  S680253; | <span title="1.37743962648904,103.744383226772">1.37744, 103.74438</span> |
+  | THE STEAK HOUSE YISHUN | 664 Yishun Avenue 4,  S760664; | <span title="1.42019986585643,103.841074643136">1.42020, 103.84107</span> |
+  | UNLUCKY DAY (ONE PUNGGOL) | 1 Punggol Drive, #02-04,  S828629; | <span title="1.40874764582071,103.905169457582">1.40875, 103.90517</span> |
+
+  </details>
+
+- <details><summary>Changed (3)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | 414 PRAWN NOODLE | <del>414 Yishun Ring Road, G,  S760414;</del><br>414 Yishun Ring Road, #01-1871,  S760414; | <span title="1.42452849741737,103.846595546746">1.42453, 103.84660</span> |
+  | CHEF TAN ROASTED DELIGHT | <del>846 Yishun Ring Road,  S760846;</del><br>846 Yishun Ring Road, #01-3637,  S760846; | <span title="1.41678634718118,103.834641579241">1.41679, 103.83464</span> |
+  | IPOH TUCK KEE (491 JURONG WEST) | <del>491 Jurong West Avenue 1,  S640491;</del><br>491 Jurong West Avenue 1, #01-173,  S640491; | <span title="1.34958656573247,103.72631531647">1.34959, 103.72632</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-12
 
 </summary>

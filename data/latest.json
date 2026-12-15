@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "14 Dec 2026",
+  "lastUpdated": "15 Dec 2026",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -15705,7 +15705,7 @@
       "id": "merchant_7b08a453-dc2e-41b4-af1e-7d36f8385e9b",
       "entityId": "merchant_7b08a453-dc2e-41b4-af1e-7d36f8385e9b",
       "name": "414 PRAWN NOODLE",
-      "address": "414 Yishun Ring Road, G,  S760414;",
+      "address": "414 Yishun Ring Road, #01-1871,  S760414;",
       "postalCode": "760414",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.42452849741737,
@@ -15719,7 +15719,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-07-07"
+      "lastResetDate": "2026-12-14"
     },
     {
       "id": "merchant_c9591d04-ab3a-4553-a291-17c623af31d6",
@@ -86142,6 +86142,26 @@
       "lastResetDate": "2026-05-21"
     },
     {
+      "id": "merchant_0072633a-e844-48b6-aa9f-de1cb325285b",
+      "entityId": "merchant_0072633a-e844-48b6-aa9f-de1cb325285b",
+      "name": "CHANG LAI CHANG WANG(AMK 226F)",
+      "address": "226F Ang Mo Kio Avenue 1,  S566226;",
+      "postalCode": "566226",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.36664703130241,
+      "LON": 103.839567160062,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-14"
+    },
+    {
       "id": "merchant_2c1c80b0-26d7-47bd-afb1-f927c479b40c",
       "entityId": "merchant_2c1c80b0-26d7-47bd-afb1-f927c479b40c",
       "name": "CHANG LE TCM",
@@ -89505,7 +89525,7 @@
       "id": "merchant_95d58ffc-ca88-4264-870f-1e437d5befc4",
       "entityId": "merchant_95d58ffc-ca88-4264-870f-1e437d5befc4",
       "name": "CHEF TAN ROASTED DELIGHT",
-      "address": "846 Yishun Ring Road,  S760846;",
+      "address": "846 Yishun Ring Road, #01-3637,  S760846;",
       "postalCode": "760846",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.41678634718118,
@@ -89519,7 +89539,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-07-07"
+      "lastResetDate": "2026-12-14"
     },
     {
       "id": "merchant_88d35f66-7fec-4ad1-856c-3f94b71dfad9",
@@ -188259,7 +188279,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-12-10"
+      "lastResetDate": "2026-12-14"
     },
     {
       "id": "merchant_19e48e91-034a-435f-a6cc-5870fe426768",
@@ -191459,7 +191479,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-05-26"
+      "lastResetDate": "2026-12-14"
     },
     {
       "id": "merchant_867cd422-6d3f-44e1-b1d5-ef1f7aefbeb9",
@@ -212902,6 +212922,26 @@
       "lastResetDate": "2025-04-16"
     },
     {
+      "id": "merchant_be639c37-c3e4-4003-97d3-4cc5576d8d95",
+      "entityId": "merchant_be639c37-c3e4-4003-97d3-4cc5576d8d95",
+      "name": "HUANG LIANG KOREAN & JAPANESE CUISINE",
+      "address": "991 Buangkok Link, ST02,  S530991;",
+      "postalCode": "530991",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.38433426615655,
+      "LON": 103.881623070164,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-14"
+    },
+    {
       "id": "merchant_39fdffd4-8b42-4748-a57a-a787d057a3a9",
       "entityId": "merchant_39fdffd4-8b42-4748-a57a-a787d057a3a9",
       "name": "HUANG NOODLES HOUSE - 325 CLEMENTI",
@@ -221565,7 +221605,7 @@
       "id": "merchant_99345304-2f08-4bf0-9c65-2bdb0034aefa",
       "entityId": "merchant_99345304-2f08-4bf0-9c65-2bdb0034aefa",
       "name": "IPOH TUCK KEE (491 JURONG WEST)",
-      "address": "491 Jurong West Avenue 1,  S640491;",
+      "address": "491 Jurong West Avenue 1, #01-173,  S640491;",
       "postalCode": "640491",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.34958656573247,
@@ -221579,7 +221619,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2024-06-14"
+      "lastResetDate": "2026-12-14"
     },
     {
       "id": "merchant_9bd59f77-aebf-48f8-9c51-651f57ab4e17",
@@ -360582,6 +360622,26 @@
       "lastResetDate": "2022-01-27"
     },
     {
+      "id": "merchant_2d5e7ce4-2a7e-48d2-b1e6-6c4fb33cd525",
+      "entityId": "merchant_2d5e7ce4-2a7e-48d2-b1e6-6c4fb33cd525",
+      "name": "QIANG JI HANDMADE YTF",
+      "address": "2 Bukit Panjang Ring Road, #01-08,  S679947;",
+      "postalCode": "679947",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.37759742308947,
+      "LON": 103.772491526747,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-14"
+    },
+    {
       "id": "merchant_e717fd03-a5d6-4702-b0b7-c12b2b155209",
       "entityId": "merchant_e717fd03-a5d6-4702-b0b7-c12b2b155209",
       "name": "QIANG JI HOT AND COLD",
@@ -374802,6 +374862,26 @@
       "lastResetDate": "2022-06-02"
     },
     {
+      "id": "merchant_9b587dd9-876f-4dcf-a0c0-541a986ce5fd",
+      "entityId": "merchant_9b587dd9-876f-4dcf-a0c0-541a986ce5fd",
+      "name": "RUK RUK THAI TZE CHAR",
+      "address": "407 Northshore Drive Northshore Plaza I Singapore 820407, #01-08,  S820407;",
+      "postalCode": "820407",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.41676127156324,
+      "LON": 103.902074379502,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-14"
+    },
+    {
       "id": "merchant_2ff652b8-8462-472d-9f78-e5bb19cc17f3",
       "entityId": "merchant_2ff652b8-8462-472d-9f78-e5bb19cc17f3",
       "name": "RULAI VEGETARIAN",
@@ -375780,6 +375860,26 @@
         }
       },
       "lastResetDate": "2024-03-27"
+    },
+    {
+      "id": "merchant_6bf36879-04e3-4b9a-875e-a52224b94298",
+      "entityId": "merchant_6bf36879-04e3-4b9a-875e-a52224b94298",
+      "name": "S T GIFTS - 253 CCK",
+      "address": "253 Choa Chu Kang Avenue 1 Choa Chu Kang Market Singapore 680253, #B1-11,  S680253;",
+      "postalCode": "680253",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.37743962648904,
+      "LON": 103.744383226772,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-14"
     },
     {
       "id": "merchant_72524da1-6cf9-41a0-b8cb-270dcb9c8962",
@@ -389839,7 +389939,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2024-03-25"
+      "lastResetDate": "2026-12-14"
     },
     {
       "id": "merchant_d74f687e-dcc4-4e63-8b30-568617d4cef8",
@@ -442382,6 +442482,26 @@
       "lastResetDate": "2026-10-13"
     },
     {
+      "id": "merchant_9b2c76f5-6389-4d43-a5f5-dbcae4775adf",
+      "entityId": "merchant_9b2c76f5-6389-4d43-a5f5-dbcae4775adf",
+      "name": "THE STEAK HOUSE YISHUN",
+      "address": "664 Yishun Avenue 4,  S760664;",
+      "postalCode": "760664",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.42019986585643,
+      "LON": 103.841074643136,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-14"
+    },
+    {
       "id": "merchant_459d06ce-a468-4722-a85d-d392a1f5ed9f",
       "entityId": "merchant_459d06ce-a468-4722-a85d-d392a1f5ed9f",
       "name": "THE STEAK LAB",
@@ -461320,6 +461440,26 @@
         }
       },
       "lastResetDate": "2021-10-22"
+    },
+    {
+      "id": "merchant_401177eb-6423-4d23-bf6b-fd3e597bb0f9",
+      "entityId": "merchant_401177eb-6423-4d23-bf6b-fd3e597bb0f9",
+      "name": "UNLUCKY DAY (ONE PUNGGOL)",
+      "address": "1 Punggol Drive, #02-04,  S828629;",
+      "postalCode": "828629",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.40874764582071,
+      "LON": 103.905169457582,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-14"
     },
     {
       "id": "merchant_79cd2d3f-dc5b-4135-8efe-a642e116f91b",
