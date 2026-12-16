@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "15 Dec 2026",
+  "lastUpdated": "16 Dec 2026",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -9280,6 +9280,26 @@
         }
       },
       "lastResetDate": "2026-09-02"
+    },
+    {
+      "id": "merchant_62abcd4a-3588-4e08-8038-d8787b1c3ee5",
+      "entityId": "merchant_62abcd4a-3588-4e08-8038-d8787b1c3ee5",
+      "name": "168 MOBILE III",
+      "address": "118 Aljunied Avenue 2 Hdb Geylang Branch Singapore 380118, #01-106,  S380118;",
+      "postalCode": "380118",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32000040187831,
+      "LON": 103.887363064677,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-15"
     },
     {
       "id": "merchant_8cf3fc46-a2ef-4cc7-ac3e-560e4adcc165",
@@ -70525,11 +70545,11 @@
       "id": "merchant_554757aa-ab78-426c-a7d3-f5831763694e",
       "entityId": "merchant_554757aa-ab78-426c-a7d3-f5831763694e",
       "name": "BIKE HAUS INTERNATIONAL",
-      "address": "Bukit Timah Road, #01-785,  S269763;",
-      "postalCode": "269763",
+      "address": "785 Bukit Timah Road, #01-785,  S269761;",
+      "postalCode": "269761",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.33101780759102,
-      "LON": 103.79627004348,
+      "LAT": 1.33102187928368,
+      "LON": 103.7962645087327,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -70539,7 +70559,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2022-04-08"
+      "lastResetDate": "2026-12-15"
     },
     {
       "id": "merchant_d5edc0b8-57a3-4ebc-81f2-e4ae5032672f",
@@ -181562,6 +181582,26 @@
       "lastResetDate": "2022-01-28"
     },
     {
+      "id": "merchant_ccbbb899-15f0-4cbf-a707-30abb69f6b8e",
+      "entityId": "merchant_ccbbb899-15f0-4cbf-a707-30abb69f6b8e",
+      "name": "HAINANESE CHICKEN RICE (TPY 168)",
+      "address": "168 Lorong 1 Toa Payoh,  S310168;",
+      "postalCode": "310168",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33176643070234,
+      "LON": 103.843423249665,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-15"
+    },
+    {
       "id": "merchant_da72e7f5-f4e1-4e47-b70e-cf0ea8f7008b",
       "entityId": "merchant_da72e7f5-f4e1-4e47-b70e-cf0ea8f7008b",
       "name": "HAINANESE CHICKEN RICE QQ(QINGQUAN)",
@@ -196880,6 +196920,26 @@
         }
       },
       "lastResetDate": "2026-03-21"
+    },
+    {
+      "id": "merchant_e3f2ec00-ea0d-47f8-8173-b3d6c880f79a",
+      "entityId": "merchant_e3f2ec00-ea0d-47f8-8173-b3d6c880f79a",
+      "name": "HENG YI FENG ROASTED DELIGHTS (TPY 177)",
+      "address": "177 Toa Payoh Central,  S310177;",
+      "postalCode": "310177",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33390034057387,
+      "LON": 103.848854818382,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-15"
     },
     {
       "id": "merchant_9a42bedd-ede9-4975-a13a-ade9f6f906b2",
@@ -283182,6 +283242,26 @@
       "lastResetDate": "2022-04-12"
     },
     {
+      "id": "merchant_f7ffaf25-6e5d-481a-b799-f027f40c3f23",
+      "entityId": "merchant_f7ffaf25-6e5d-481a-b799-f027f40c3f23",
+      "name": "LITTLE LOAF COTTAGE",
+      "address": "154 Serangoon North Avenue 1 Hdb-serangoon North Estate Singapore 550154, #01-446,  S550154;",
+      "postalCode": "550154",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.37012983399512,
+      "LON": 103.873115537451,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-15"
+    },
+    {
       "id": "merchant_d2e9a2fe-3645-43f5-b479-00b98df01187",
       "entityId": "merchant_d2e9a2fe-3645-43f5-b479-00b98df01187",
       "name": "LITTLE MUSHROOMS",
@@ -311979,7 +312059,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-10-02"
+      "lastResetDate": "2026-12-15"
     },
     {
       "id": "merchant_ee576477-d4df-42ed-a1b1-261515e8a4e6",
@@ -365839,7 +365919,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-04-13"
+      "lastResetDate": "2026-12-15"
     },
     {
       "id": "merchant_f4948512-a275-4e21-9b9b-96fa2284bf3e",
@@ -365885,7 +365965,7 @@
       "id": "merchant_bf2dc9d2-5167-4c9c-b7b5-93772bd08e80",
       "entityId": "merchant_bf2dc9d2-5167-4c9c-b7b5-93772bd08e80",
       "name": "RED APPLE VEGETARIAN (16 TW)",
-      "address": "16 Teck Whye Lane,  S680016;",
+      "address": "16 Teck Whye Lane, 01-101,  S680016;",
       "postalCode": "680016",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.37842710387364,
@@ -365899,7 +365979,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2024-03-27"
+      "lastResetDate": "2026-12-15"
     },
     {
       "id": "merchant_6c61eb90-a553-4479-86f6-7c479ab575cc",
@@ -442262,6 +442342,26 @@
       "lastResetDate": "2022-02-03"
     },
     {
+      "id": "merchant_c4972e81-f204-42a2-9337-3cef5dd6396c",
+      "entityId": "merchant_c4972e81-f204-42a2-9337-3cef5dd6396c",
+      "name": "THE SIXTH THAI KITCHEN",
+      "address": "10E Sixth Avenue Singapore 276474, #01-10,  S276474;",
+      "postalCode": "276474",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33123000986788,
+      "LON": 103.794773872231,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-15"
+    },
+    {
       "id": "merchant_695d64fc-08ba-480a-8569-0eb01d48dbfe",
       "entityId": "merchant_695d64fc-08ba-480a-8569-0eb01d48dbfe",
       "name": "THE SKIN CLINIQUE BY LUXELLE BEAUTY & CO PTE LTD",
@@ -447202,6 +447302,26 @@
       "lastResetDate": "2025-10-09"
     },
     {
+      "id": "merchant_34efd8ab-aa8d-4238-81c9-025f10853728",
+      "entityId": "merchant_34efd8ab-aa8d-4238-81c9-025f10853728",
+      "name": "TIANLE BAN MIAN FISH SOUP",
+      "address": "304 Woodlands Street 31,  S730304;",
+      "postalCode": "730304",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.42989255980863,
+      "LON": 103.773853927578,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-15"
+    },
+    {
       "id": "merchant_de6f3553-b141-4d5e-9021-754266c4726a",
       "entityId": "merchant_de6f3553-b141-4d5e-9021-754266c4726a",
       "name": "TIANLE BAN MIAN FISH SOUP",
@@ -449580,6 +449700,26 @@
         }
       },
       "lastResetDate": "2021-12-15"
+    },
+    {
+      "id": "merchant_f97366e6-2208-4b97-999d-a79521eaf815",
+      "entityId": "merchant_f97366e6-2208-4b97-999d-a79521eaf815",
+      "name": "TN- HAIR & BEAUTY (291 YISHUN)",
+      "address": "291 Yishun Street 22 Hdb-yishun Singapore 760291, #01-365,  S760291;",
+      "postalCode": "760291",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.43576080400467,
+      "LON": 103.8367238745,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-15"
     },
     {
       "id": "merchant_5d45ca60-1655-4b61-986b-63c198320f1e",
@@ -453780,6 +453920,26 @@
         }
       },
       "lastResetDate": "2026-03-02"
+    },
+    {
+      "id": "merchant_66877c03-d457-4ab8-97cd-d3b5e667034c",
+      "entityId": "merchant_66877c03-d457-4ab8-97cd-d3b5e667034c",
+      "name": "TPY 211 DRINK STALL",
+      "address": "211 Lorong 8 Toa Payoh,  S310211;",
+      "postalCode": "310211",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.34042178857688,
+      "LON": 103.853768900549,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-15"
     },
     {
       "id": "merchant_4f7c1664-44ee-42b0-809e-2b55056820a7",
@@ -489280,6 +489440,26 @@
         }
       },
       "lastResetDate": "2025-01-09"
+    },
+    {
+      "id": "merchant_57f04dae-1be4-4340-a20c-2fc265becec7",
+      "entityId": "merchant_57f04dae-1be4-4340-a20c-2fc265becec7",
+      "name": "XIONG JI TRADITIONAL CHARCOAL ROASTED. DAILY STEW SOUP (AMK)",
+      "address": "711 Ang Mo Kio Avenue 8,  S560711;",
+      "postalCode": "560711",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.37155030598577,
+      "LON": 103.848079014416,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-15"
     },
     {
       "id": "merchant_7d328347-6c99-4560-95c7-620812cbe9af",

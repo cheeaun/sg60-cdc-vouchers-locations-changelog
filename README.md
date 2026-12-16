@@ -13,6 +13,41 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-16
+
+</summary>
+
+Total locations: 25,640 → 25,649
+
+- <details><summary>Added (9)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | 168 MOBILE III | 118 Aljunied Avenue 2 Hdb Geylang Branch Singapore 380118, #01-106,  S380118; | <span title="1.32000040187831,103.887363064677">1.32000, 103.88736</span> |
+  | HAINANESE CHICKEN RICE (TPY 168) | 168 Lorong 1 Toa Payoh,  S310168; | <span title="1.33176643070234,103.843423249665">1.33177, 103.84342</span> |
+  | HENG YI FENG ROASTED DELIGHTS (TPY 177) | 177 Toa Payoh Central,  S310177; | <span title="1.33390034057387,103.848854818382">1.33390, 103.84885</span> |
+  | LITTLE LOAF COTTAGE | 154 Serangoon North Avenue 1 Hdb-serangoon North Estate Singapore 550154, #01-446,  S550154; | <span title="1.37012983399512,103.873115537451">1.37013, 103.87312</span> |
+  | THE SIXTH THAI KITCHEN | 10E Sixth Avenue Singapore 276474, #01-10,  S276474; | <span title="1.33123000986788,103.794773872231">1.33123, 103.79477</span> |
+  | TIANLE BAN MIAN FISH SOUP | 304 Woodlands Street 31,  S730304; | <span title="1.42989255980863,103.773853927578">1.42989, 103.77385</span> |
+  | TN- HAIR & BEAUTY (291 YISHUN) | 291 Yishun Street 22 Hdb-yishun Singapore 760291, #01-365,  S760291; | <span title="1.43576080400467,103.8367238745">1.43576, 103.83672</span> |
+  | TPY 211 DRINK STALL | 211 Lorong 8 Toa Payoh,  S310211; | <span title="1.34042178857688,103.853768900549">1.34042, 103.85377</span> |
+  | XIONG JI TRADITIONAL CHARCOAL ROASTED. DAILY STEW SOUP (AMK) | 711 Ang Mo Kio Avenue 8,  S560711; | <span title="1.37155030598577,103.848079014416">1.37155, 103.84808</span> |
+
+  </details>
+
+- <details><summary>Changed (2)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | BIKE HAUS INTERNATIONAL | <del>Bukit Timah Road, #01-785,  S269763;</del><br>785 Bukit Timah Road, #01-785,  S269761; | <del title="1.33101780759102,103.79627004348">1.33102, 103.79627</del><br><span title="1.33102187928368,103.7962645087327">1.33102, 103.79626</span> |
+  | RED APPLE VEGETARIAN (16 TW) | <del>16 Teck Whye Lane,  S680016;</del><br>16 Teck Whye Lane, 01-101,  S680016; | <span title="1.37842710387364,103.754911815576">1.37843, 103.75491</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-15
 
 </summary>
