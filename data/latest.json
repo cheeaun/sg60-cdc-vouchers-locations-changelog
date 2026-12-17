@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "16 Dec 2026",
+  "lastUpdated": "17 Dec 2026",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -2819,7 +2819,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-05-20"
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_08b0fb78-f6de-4f22-9798-9411e4559796",
@@ -30800,6 +30800,26 @@
         }
       },
       "lastResetDate": "2022-06-01"
+    },
+    {
+      "id": "merchant_ddd960c1-6028-4971-8695-b864fa7cd1ae",
+      "entityId": "merchant_ddd960c1-6028-4971-8695-b864fa7cd1ae",
+      "name": "AFC INDIAN ROJAK",
+      "address": "88 Tanglin Halt Road, ST13,  S141088;",
+      "postalCode": "141088",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.30178506364186,
+      "LON": 103.798226442608,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_f8f194be-13b7-460d-aff3-9333c8d04bfc",
@@ -60822,6 +60842,26 @@
       "lastResetDate": "2021-10-25"
     },
     {
+      "id": "merchant_551b362c-52eb-403a-9eea-73ac7295b9d3",
+      "entityId": "merchant_551b362c-52eb-403a-9eea-73ac7295b9d3",
+      "name": "BANANA LEAF RENDANG HOUSE",
+      "address": "38A Beo Crescent, #01-85,  S169982;",
+      "postalCode": "169982",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.28883089150258,
+      "LON": 103.827353892228,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-16"
+    },
+    {
       "id": "merchant_a1798409-2f6e-48e5-a82c-9b9a1a41661e",
       "entityId": "merchant_a1798409-2f6e-48e5-a82c-9b9a1a41661e",
       "name": "BAND OF BARBERZ",
@@ -71820,6 +71860,26 @@
         }
       },
       "lastResetDate": "2026-01-13"
+    },
+    {
+      "id": "merchant_bb80d4e8-f265-4289-818a-e4c37b2d20ed",
+      "entityId": "merchant_bb80d4e8-f265-4289-818a-e4c37b2d20ed",
+      "name": "BK@226F",
+      "address": "226F Ang Mo Kio Avenue 1,  S566226;",
+      "postalCode": "566226",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.36664703130241,
+      "LON": 103.839567160062,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_e2571c56-225d-48d2-9756-f719ae43c2b1",
@@ -108839,7 +108899,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-08-21"
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_6ea044de-0eea-4095-bfe6-c6dea7062d6a",
@@ -116739,7 +116799,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-11-26"
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_7691ca84-5d73-4c6f-872b-f23e46019121",
@@ -141964,12 +142024,12 @@
     {
       "id": "merchant_dfc582a2-7b2b-46e8-9506-2c0b7a49fcec",
       "entityId": "merchant_dfc582a2-7b2b-46e8-9506-2c0b7a49fcec",
-      "name": "FAIR VALUE  MART (510776)",
-      "address": "776 Pasir Ris Street 71 Hdb Public Shelters Singapore 510776, #01-412,  S510776;",
-      "postalCode": "510776",
+      "name": "FAIR VALUE MART",
+      "address": "497H Tampines Street 45, #01-92,  S526497;",
+      "postalCode": "526497",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.37461117497015,
-      "LON": 103.937175821555,
+      "LAT": 1.359915721428575,
+      "LON": 103.9600593810906,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -141979,7 +142039,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-04-30"
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_5186e28b-75ca-459f-8597-dc0010d89c1a",
@@ -285202,6 +285262,26 @@
       "lastResetDate": "2026-09-02"
     },
     {
+      "id": "merchant_84339e1c-274d-4a15-8933-1211f8c7aa39",
+      "entityId": "merchant_84339e1c-274d-4a15-8933-1211f8c7aa39",
+      "name": "LONG JIN SHI ROASTED DELIGHT 155",
+      "address": "155 Bukit Batok Street 11,  S650155;",
+      "postalCode": "650155",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.34791302977746,
+      "LON": 103.743495445758,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-16"
+    },
+    {
       "id": "merchant_6079dc68-6e1a-4778-a047-d6157eeb0162",
       "entityId": "merchant_6079dc68-6e1a-4778-a047-d6157eeb0162",
       "name": "LONG KANG TCM MEDICAL",
@@ -344659,7 +344739,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-11-02"
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_04d9083f-b0c8-4e2a-8656-5ccf55a64b4c",
@@ -351199,7 +351279,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2023-01-10"
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_1c43c15f-eb8a-400d-9156-c4044f0d37ce",
@@ -380782,6 +380862,26 @@
       "lastResetDate": "2025-03-27"
     },
     {
+      "id": "merchant_9d35b40f-4ff1-45b1-8696-0003d5b7e0e8",
+      "entityId": "merchant_9d35b40f-4ff1-45b1-8696-0003d5b7e0e8",
+      "name": "SAN XIANG BAK CHOR MEE",
+      "address": "673B Choa Chu Kang Crescent,  S682673;",
+      "postalCode": "682673",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.40097318180287,
+      "LON": 103.747961271519,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-16"
+    },
+    {
       "id": "merchant_d94cb169-7809-4cd3-af85-2d7b955f3c6a",
       "entityId": "merchant_d94cb169-7809-4cd3-af85-2d7b955f3c6a",
       "name": "SAN XIANG BAK CHOR MEE",
@@ -396020,6 +396120,26 @@
         }
       },
       "lastResetDate": "2025-07-22"
+    },
+    {
+      "id": "merchant_17056b8d-ef56-4c70-b383-1623d375615f",
+      "entityId": "merchant_17056b8d-ef56-4c70-b383-1623d375615f",
+      "name": "SHUN SHUI NOODLE HOUSE",
+      "address": "376 Bukit Batok Street 31,  S650376;",
+      "postalCode": "650376",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.35831705249927,
+      "LON": 103.749579868748,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_9d342acb-7249-45f4-9f97-7ee87b50aa7d",
@@ -469140,6 +469260,26 @@
         }
       },
       "lastResetDate": "2024-08-13"
+    },
+    {
+      "id": "merchant_0a06a749-6eee-4392-bc5e-0c482ef54f5d",
+      "entityId": "merchant_0a06a749-6eee-4392-bc5e-0c482ef54f5d",
+      "name": "WA GUAN SOUP 155",
+      "address": "155 Bukit Batok Street 11,  S650155;",
+      "postalCode": "650155",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.34791302977746,
+      "LON": 103.743495445758,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-16"
     },
     {
       "id": "merchant_59e5886d-f5e1-4dc1-a66e-9b8280f81fbd",

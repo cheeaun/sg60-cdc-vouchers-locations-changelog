@@ -13,6 +13,38 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-17
+
+</summary>
+
+Total locations: 25,649 → 25,656
+
+- <details><summary>Added (7)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | AFC INDIAN ROJAK | 88 Tanglin Halt Road, ST13,  S141088; | <span title="1.30178506364186,103.798226442608">1.30179, 103.79823</span> |
+  | BANANA LEAF RENDANG HOUSE | 38A Beo Crescent, #01-85,  S169982; | <span title="1.28883089150258,103.827353892228">1.28883, 103.82735</span> |
+  | BK@226F | 226F Ang Mo Kio Avenue 1,  S566226; | <span title="1.36664703130241,103.839567160062">1.36665, 103.83957</span> |
+  | LONG JIN SHI ROASTED DELIGHT 155 | 155 Bukit Batok Street 11,  S650155; | <span title="1.34791302977746,103.743495445758">1.34791, 103.74350</span> |
+  | SAN XIANG BAK CHOR MEE | 673B Choa Chu Kang Crescent,  S682673; | <span title="1.40097318180287,103.747961271519">1.40097, 103.74796</span> |
+  | SHUN SHUI NOODLE HOUSE | 376 Bukit Batok Street 31,  S650376; | <span title="1.35831705249927,103.749579868748">1.35832, 103.74958</span> |
+  | WA GUAN SOUP 155 | 155 Bukit Batok Street 11,  S650155; | <span title="1.34791302977746,103.743495445758">1.34791, 103.74350</span> |
+
+  </details>
+
+- <details><summary>Changed (1)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | <del>FAIR VALUE  MART (510776)</del><br>FAIR VALUE MART | <del>776 Pasir Ris Street 71 Hdb Public Shelters Singapore 510776, #01-412,  S510776;</del><br>497H Tampines Street 45, #01-92,  S526497; | <del title="1.37461117497015,103.937175821555">1.37461, 103.93718</del><br><span title="1.359915721428575,103.9600593810906">1.35992, 103.96006</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-16
 
 </summary>
