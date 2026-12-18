@@ -1,6 +1,7 @@
 import fs from 'fs-extra';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { archiveChangelog } from './changelog.js';
 
 // Get the directory name in ES modules
 const __filename = fileURLToPath(import.meta.url);
@@ -269,6 +270,18 @@ function updateReadme({ date, added, removed, changed, oldCount, newCount }) {
 
   // Write the updated content back to README.md
   fs.writeFileSync(README_PATH, readmeContent);
+
+  // Keep recent entries in README.md and full monthly archives in changelog/
+  const archiveResult = archiveChangelog();
+  const updatedArchives = archiveResult.archivedMonths.filter(
+    ({ changed }) => changed,
+  );
+  if (updatedArchives.length > 0) {
+    const archived = updatedArchives
+      .map(({ month, total }) => `${month}.md (${total})`)
+      .join(', ');
+    console.log(`Updated monthly archives: ${archived}`);
+  }
 
   console.log(`README.md updated with changes for ${date}`);
 }
