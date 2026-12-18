@@ -13,6 +13,35 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-18
+
+</summary>
+
+Total locations: 25,656 → 25,659
+
+- <details><summary>Added (3)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | REDHILL OLD MING KEE BAK CHOR MEE | 115 Bukit Merah View, #01-19,  S151115; | <span title="1.28550445567433,103.821823256087">1.28550, 103.82182</span> |
+  | RUSI++ MEET EAT REPEAT | 26 New Upper Changi Road,  S462026; | <span title="1.3233383625591,103.934207271148">1.32334, 103.93421</span> |
+  | SHANG TCM (BEDOK 59) | 59 New Upper Changi Road Dbs New Upper Changi Road Singapore 461059, #01-1224,  S461059; | <span title="1.32405898618809,103.940695612461">1.32406, 103.94070</span> |
+
+  </details>
+
+- <details><summary>Changed (2)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | <del>SHUN LI XIAO CHI (AMK 232)</del><br>SHUN LI XIAO CHI (848 YISHUN) | <del>232 Ang Mo Kio Ave 3, #01-1196,  S560232;</del><br>848 Yishun Street 81, #01-126,  S760848; | <del title="1.36834606813391,103.837196046409">1.36835, 103.83720</del><br><span title="1.41607676991811,103.835575802126">1.41608, 103.83558</span> |
+  | <del>GOODLUCK PROVISION SHOP</del><br>SIANG CHUA | 37 Circuit Road Brighton Connection Student Care Centre Singapore 370037, #01-405,  S370037; | <span title="1.32817782909926,103.88647835429">1.32818, 103.88648</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-17
 
 </summary>

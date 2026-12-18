@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "17 Dec 2026",
+  "lastUpdated": "18 Dec 2026",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -165279,7 +165279,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-12-11"
+      "lastResetDate": "2026-12-17"
     },
     {
       "id": "merchant_a3bb395d-e7d3-4e7b-8c4e-0142b9a010fe",
@@ -172960,26 +172960,6 @@
         }
       },
       "lastResetDate": "2023-07-03"
-    },
-    {
-      "id": "merchant_5030ac6c-9256-46e8-84b5-8b83d845a983",
-      "entityId": "merchant_5030ac6c-9256-46e8-84b5-8b83d845a983",
-      "name": "GOODLUCK PROVISION SHOP",
-      "address": "37 Circuit Road Brighton Connection Student Care Centre Singapore 370037, #01-405,  S370037;",
-      "postalCode": "370037",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.32817782909926,
-      "LON": 103.88647835429,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-04-09"
     },
     {
       "id": "merchant_ffcc188e-0c9a-44ee-9113-2bd985254466",
@@ -188359,7 +188339,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-02-20"
+      "lastResetDate": "2026-12-17"
     },
     {
       "id": "merchant_7d195bb3-3899-4b12-925c-0ac8810bda81",
@@ -366922,6 +366902,26 @@
       "lastResetDate": "2021-11-30"
     },
     {
+      "id": "merchant_1f15791c-abad-46a6-8384-cf6ec9d43a7a",
+      "entityId": "merchant_1f15791c-abad-46a6-8384-cf6ec9d43a7a",
+      "name": "REDHILL OLD MING KEE BAK CHOR MEE",
+      "address": "115 Bukit Merah View, #01-19,  S151115;",
+      "postalCode": "151115",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.28550445567433,
+      "LON": 103.821823256087,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-17"
+    },
+    {
       "id": "merchant_159a2f5b-3dd4-45a2-949d-e46c33f4f5ce",
       "entityId": "merchant_159a2f5b-3dd4-45a2-949d-e46c33f4f5ce",
       "name": "REDHILL PORK PORRIDGE",
@@ -375300,6 +375300,26 @@
         }
       },
       "lastResetDate": "2025-01-21"
+    },
+    {
+      "id": "merchant_6b8b84ea-02e9-4542-abcd-2ab2c41d87be",
+      "entityId": "merchant_6b8b84ea-02e9-4542-abcd-2ab2c41d87be",
+      "name": "RUSI++ MEET EAT REPEAT",
+      "address": "26 New Upper Changi Road,  S462026;",
+      "postalCode": "462026",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3233383625591,
+      "LON": 103.934207271148,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-17"
     },
     {
       "id": "merchant_4628c260-7ba1-4096-883e-1c6905d748a6",
@@ -390062,6 +390082,26 @@
       "lastResetDate": "2025-01-23"
     },
     {
+      "id": "merchant_746c23de-772e-4359-b489-d42cd5f331fd",
+      "entityId": "merchant_746c23de-772e-4359-b489-d42cd5f331fd",
+      "name": "SHANG TCM (BEDOK 59)",
+      "address": "59 New Upper Changi Road Dbs New Upper Changi Road Singapore 461059, #01-1224,  S461059;",
+      "postalCode": "461059",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32405898618809,
+      "LON": 103.940695612461,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-17"
+    },
+    {
       "id": "merchant_6e5e024f-670f-437e-8450-4868239875e8",
       "entityId": "merchant_6e5e024f-670f-437e-8450-4868239875e8",
       "name": "SHANG TCM (WATERLOO) PTE LTD",
@@ -390119,7 +390159,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-12-14"
+      "lastResetDate": "2026-12-17"
     },
     {
       "id": "merchant_d74f687e-dcc4-4e63-8b30-568617d4cef8",
@@ -395964,12 +396004,12 @@
     {
       "id": "merchant_2fed427d-b051-45e6-9e84-9d492d05deee",
       "entityId": "merchant_2fed427d-b051-45e6-9e84-9d492d05deee",
-      "name": "SHUN LI XIAO CHI (AMK 232)",
-      "address": "232 Ang Mo Kio Ave 3, #01-1196,  S560232;",
-      "postalCode": "560232",
+      "name": "SHUN LI XIAO CHI (848 YISHUN)",
+      "address": "848 Yishun Street 81, #01-126,  S760848;",
+      "postalCode": "760848",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.36834606813391,
-      "LON": 103.837196046409,
+      "LAT": 1.41607676991811,
+      "LON": 103.835575802126,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -395979,7 +396019,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-10-20"
+      "lastResetDate": "2026-12-17"
     },
     {
       "id": "merchant_04500606-59f0-475a-94d6-ade7f870df11",
@@ -397000,6 +397040,26 @@
         }
       },
       "lastResetDate": "2022-10-11"
+    },
+    {
+      "id": "merchant_5030ac6c-9256-46e8-84b5-8b83d845a983",
+      "entityId": "merchant_5030ac6c-9256-46e8-84b5-8b83d845a983",
+      "name": "SIANG CHUA",
+      "address": "37 Circuit Road Brighton Connection Student Care Centre Singapore 370037, #01-405,  S370037;",
+      "postalCode": "370037",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32817782909926,
+      "LON": 103.88647835429,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-17"
     },
     {
       "id": "merchant_04887f53-9e84-41b0-83f0-fe9b43e75b1d",
