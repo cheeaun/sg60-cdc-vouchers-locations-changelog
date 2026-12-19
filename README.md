@@ -17,6 +17,45 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-19
+
+</summary>
+
+Total locations: 25,659 → 25,670
+
+- <details><summary>Added (11)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | 132 MIXED VEGE RICE.ECONOMI BEE HOON | 132 Jalan Bukit Merah,  S160132; | <span title="1.27873808127932,103.828304288385">1.27874, 103.82830</span> |
+  | BK GROUP BEVERAGES | 824 Tampines Street 81,  S520824; | <span title="1.34903743516549,103.932714940894">1.34904, 103.93271</span> |
+  | DURIAN HAVEN | 19 Ghim Moh Road Hdb-ghim Moh Singapore 270019, #01-249D,  S270019; | <span title="1.31143852315951,103.788298892377">1.31144, 103.78830</span> |
+  | FAM ROASTED - 18 JALAN MEMBINA | 18 Jalan Membina,  S164018; | <span title="1.28569742883225,103.826785448095">1.28570, 103.82679</span> |
+  | GLOW HAIR SALON ( TP827) | 827 Tampines Street 81 Dbs Tampines West Branch Singapore 520827, #01-130,  S520827; | <span title="1.34972149544046,103.933719246104">1.34972, 103.93372</span> |
+  | GOURMET STREET JW491 | 491 Jurong West Avenue 1,  S640491; | <span title="1.34958656573247,103.72631531647">1.34959, 103.72632</span> |
+  | KEDAI INDO HENI SALAM | 21 Marsiling Lane, #01-85,  S730021; | <span title="1.44383165244262,103.777210383669">1.44383, 103.77721</span> |
+  | LIM NGUYEN'S VIETNAMESE CUISINE | 132 Jalan Bukit Merah,  S160132; | <span title="1.27873808127932,103.828304288385">1.27874, 103.82830</span> |
+  | LIN JI CHEE CHEONG FUN | 828 Tampines Street 81,  S520828; | <span title="1.34893084103853,103.934588111014">1.34893, 103.93459</span> |
+  | NOM MON | 713A Ang Mo Kio Avenue 6, #01-15,  S561713; | <span title="1.37165321215295,103.846216180211">1.37165, 103.84622</span> |
+  | TEOCHEW BAH KUT TEH@121 PASIR PANJANG | 121 Pasir Panjang Road, #01-41,  S118543; | <span title="1.27569879325348,103.791619964293">1.27570, 103.79162</span> |
+
+  </details>
+
+- <details><summary>Changed (4)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | DHANVIK STORES (T39) | <del>39 Teban Gardens Road Hdb-jurong East Singapore 600039, #01-329,  S600039;</del><br>39 Teban Gardens Road Hdb-jurong East Singapore 600039, #01-330,  S600039; | <span title="1.32136881127061,103.742845114726">1.32137, 103.74285</span> |
+  | DONG XING TCM | <del>Clementi Avenue 3, #01-185,  S120446;</del><br>432 Clementi Avenue 3, #01-288,  S120432; | <del title="1.31251305732378,103.764927758669">1.31251, 103.76493</del><br><span title="1.31402057628905,103.762740587497">1.31402, 103.76274</span> |
+  | EYELASH AESTHETIC - 464B CLEMENTI | <del>464B Clementi Avenue 1 Clementi Peaks Singapore 122464, #01-14,  S122464;</del><br>464B Clementi Avenue 1 Clementi Peaks Singapore 122464, #01-02,  S122464; | <span title="1.31013743458055,103.767972774309">1.31014, 103.76797</span> |
+  | ON BEAUTE (01-51) | <del>443 Clementi Avenue 3 Hdb-clementi Singapore 120443, #01-51,  S120443;</del><br>432 Clementi Avenue 3 Hdb-clementi Singapore 120432, #01-276,  S120432; | <del title="1.31421051581741,103.764010395621">1.31421, 103.76401</del><br><span title="1.31402057628905,103.762740587497">1.31402, 103.76274</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-18
 
 </summary>
@@ -194,54 +233,6 @@ Total locations: 25,622 → 25,628
   |---|---|---|
   | HE FENG SEAFOOD | <del>153A Serangoon North Avenue 1, ST 10,  S551153;</del><br>43 Holland Drive, #01-75,  S270043; | <del title="1.36965187438477,103.871952820503">1.36965, 103.87195</del><br><span title="1.30743411126247,103.792897574712">1.30743, 103.79290</span> |
   | HONG LE MIXED VEG RICE - 127 TENGAH | <del>127 Plantation Crescent,  S690127;</del><br>127 Plantation Crescent, 03-02,  S690127; | <span title="1.35759319436135,103.734174851203">1.35759, 103.73417</span> |
-
-  </details>
-
-</details>
-
-<details open><summary>
-
-## 2026-12-10
-
-</summary>
-
-Total locations: 25,603 → 25,622
-
-- <details><summary>Added (19)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | 9123 VEGETABLE | 209 Hougang Street 21, #01-91,  S530209; | <span title="1.35908384091048,103.886055368064">1.35908, 103.88606</span> |
-  | AH FANG BAN MIAN.PORRIDGE | 505 Canberra Link, ST6,  S750505; | <span title="1.45026201889682,103.822534715231">1.45026, 103.82253</span> |
-  | BK 123 BEDOK DRINK STALL | 123 Bedok North Street 2,  S460123; | <span title="1.32919868667839,103.937343347878">1.32920, 103.93734</span> |
-  | BOK BOK KEH | 85 Bedok North Street 4, #01-27,  S460085; | <span title="1.33200482399436,103.93876843919">1.33200, 103.93877</span> |
-  | HENG JI TRADITIONAL TEOCHEW NOODLES (AMK 340) | 340 Ang Mo Kio Avenue 1,  S560340; | <span title="1.36445049628782,103.849464020848">1.36445, 103.84946</span> |
-  | ICHIZEN FOODS | 505 Canberra Link,  S750505; | <span title="1.45026201889682,103.822534715231">1.45026, 103.82253</span> |
-  | IKI.UMI | 106 Yishun Ring Road Chong Pang Garden Singapore 760106, #01-153,  S760106; | <span title="1.43147861432349,103.827452004212">1.43148, 103.82745</span> |
-  | ISWEET HOT & COLD DESSERTS | 1 Bedok Road, #01-03,  S469572; | <span title="1.32034716834128,103.955480570427">1.32035, 103.95548</span> |
-  | LEXIN HAIR STUDIO | 260 Bangkit Road Bukit Panjang Neighbourhood Centre Singapore 670260, #01-27,  S670260; | <span title="1.37794056201072,103.773337848764">1.37794, 103.77334</span> |
-  | MANA KITCHEN | 380 Clementi Avenue 5,  S120380; | <span title="1.31834429050422,103.767572030573">1.31834, 103.76757</span> |
-  | MENG LONG PAO FAN (JTC) | 19 Serangoon North Avenue 5,  S554913; | <span title="1.37563500157221,103.871996419103">1.37564, 103.87200</span> |
-  | OFFER & SAVE 503JW | 503 Jurong West Avenue 1 Hong Kah Point Singapore 640503, #01-847,  S640503; | <span title="1.34995541462242,103.71770480961">1.34996, 103.71770</span> |
-  | OLD HOUSE PRAWN NOODLES | 11 Telok Blangah Crescent, #01-90,  S090011; | <span title="1.27736813225761,103.818651524334">1.27737, 103.81865</span> |
-  | ROOTPRINT | 125 Aljunied Road Hdb-geylang Singapore 380125, #01-K1,  S380125; | <span title="1.323270062397109,103.8817522468581">1.32327, 103.88175</span> |
-  | TAN ENG CHUI-ROASTED  DELIGHTS | 378 Clementi Avenue 5,  S120378; | <span title="1.31741204180126,103.767416985995">1.31741, 103.76742</span> |
-  | THE MEAT HUB | 538 Bedok North Street 3, #01-25,  S460538; | <span title="1.3320672771228,103.924621314971">1.33207, 103.92462</span> |
-  | WAKER CHICKEN @ SENGKANG | 215C Compassvale Drive,  S543215; | <span title="1.38977026274295,103.892787161183">1.38977, 103.89279</span> |
-  | WAN GUI BEVERAGE (WAP 29) | 29 Bendemeer Road, #01-29,  S330029; | <span title="1.31921667890113,103.863020922593">1.31922, 103.86302</span> |
-  | WANG GUO SEAFOOD ZI CHAR | 95 Lorong 4 Toa Payoh,  S310095; | <span title="1.338974038346,103.849002148998">1.33897, 103.84900</span> |
-
-  </details>
-
-- <details><summary>Changed (5)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | <del>A&C BRAISED DUCK KWAY CHAP</del><br>605 BRAISED DUCK KWAY CHAP | <del>414 Yishun Ring Road, #01-1871,  S760414;</del><br>105 Yishun Ring Road, #01-168,  S760105; | <del title="1.42452849741737,103.846595546746">1.42453, 103.84660</del><br><span title="1.43171836662838,103.828114256975">1.43172, 103.82811</span> |
-  | DUCK PROFESSOR (ROAST DELIGHTS) | <del>14 Haig Road, #01-37,  S430014;</del><br>14 Haig Road, #01-40,  S430014; | <span title="1.31542509324914,103.895479253328">1.31543, 103.89548</span> |
-  | <del>JAPANESE KOREAN CUSINE</del><br>HONG XING FAA JAPANESE & KOREAN CUISINE | <del>254 Jurong East Street 24, #01-47,  S600254;</del><br>239 Boon Lay Drive, #01-01,  S640239; | <del title="1.34348818520494,103.73773841183">1.34349, 103.73774</del><br><span title="1.34152624240492,103.710957140208">1.34153, 103.71096</span> |
-  | SHENG HONG HK ROASTED DELIGHT | <del>959 Jurong West Street 92, #01-150,  S640959;</del><br>959 Jurong West Street 92, #01-152,  S640959; | <span title="1.34148123537153,103.690721731576">1.34148, 103.69072</span> |
-  | <del>FENG SHENG NOODLE</del><br>TONG XIN YUAN HANDMADE FISH BALL | 538 Bedok North Street 3, #01-108,  S460538; | <span title="1.3320672771228,103.924621314971">1.33207, 103.92462</span> |
 
   </details>
 
