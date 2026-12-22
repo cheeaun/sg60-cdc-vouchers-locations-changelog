@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "21 Dec 2026",
+  "lastUpdated": "22 Dec 2026",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -92662,6 +92662,26 @@
       "lastResetDate": "2024-05-30"
     },
     {
+      "id": "merchant_49ca36c6-c445-4bb5-b7e2-d53f10c4a7c0",
+      "entityId": "merchant_49ca36c6-c445-4bb5-b7e2-d53f10c4a7c0",
+      "name": "CHICKEE DELIGHTS BB632",
+      "address": "632 Bukit Batok Central,  S650632;",
+      "postalCode": "650632",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.34929895794167,
+      "LON": 103.750830565891,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
+    },
+    {
       "id": "merchant_602cf975-df96-4370-845d-22b9d628a3f7",
       "entityId": "merchant_602cf975-df96-4370-845d-22b9d628a3f7",
       "name": "CHICKEN & DUCK TALK (JW276)",
@@ -116120,6 +116140,26 @@
         }
       },
       "lastResetDate": "2026-07-01"
+    },
+    {
+      "id": "merchant_d9f7f86b-2847-4bdb-b216-381a7f107670",
+      "entityId": "merchant_d9f7f86b-2847-4bdb-b216-381a7f107670",
+      "name": "DEMI GLOW",
+      "address": "803 King George's Avenue Hdb-kallang/whampoa Singapore 200803, #02-164,  S200803;",
+      "postalCode": "200803",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.30811749102335,
+      "LON": 103.861188606169,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
     },
     {
       "id": "merchant_6f624894-b3d8-4031-ab71-1479a8d40d88",
@@ -171962,26 +172002,6 @@
       "lastResetDate": "2025-02-28"
     },
     {
-      "id": "merchant_d393ef3b-1da2-4d59-be8c-c72bde77cf53",
-      "entityId": "merchant_d393ef3b-1da2-4d59-be8c-c72bde77cf53",
-      "name": "GOOD LUCK PROVISION SHOP (264 SERANGOON)",
-      "address": "264 Serangoon Central Braddell Heights Community Hub Singapore 550264, #01-219,  S550264;",
-      "postalCode": "550264",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.35246730993198,
-      "LON": 103.872102766359,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2025-02-26"
-    },
-    {
       "id": "merchant_80c8be72-d79f-48a8-9775-fabdca3e4da1",
       "entityId": "merchant_80c8be72-d79f-48a8-9775-fabdca3e4da1",
       "name": "GOOD LUCK SEAFOOD (531)",
@@ -218662,6 +218682,26 @@
       "lastResetDate": "2026-04-13"
     },
     {
+      "id": "merchant_9a3b5a76-5a87-4d9a-b1ba-79888122a28b",
+      "entityId": "merchant_9a3b5a76-5a87-4d9a-b1ba-79888122a28b",
+      "name": "ILM SUPERSTATION",
+      "address": "39 Teban Gardens Road Hdb-jurong East Singapore 600039, #01-329,  S600039;",
+      "postalCode": "600039",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32136881127061,
+      "LON": 103.742845114726,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
+    },
+    {
       "id": "merchant_cf3c5a8d-4cbb-480c-93d0-9aaef04736b5",
       "entityId": "merchant_cf3c5a8d-4cbb-480c-93d0-9aaef04736b5",
       "name": "ILOOK OPTICS",
@@ -252385,11 +252425,11 @@
       "id": "merchant_e47a6481-b83e-4d2f-acda-1797f95d84f3",
       "entityId": "merchant_e47a6481-b83e-4d2f-acda-1797f95d84f3",
       "name": "KIINDO GRILL",
-      "address": "140 Corporation Drive, ST7,  S610140;",
-      "postalCode": "610140",
+      "address": "132 Jalan Bukit Merah, 01-1320,  S160132;",
+      "postalCode": "160132",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.32687382444581,
-      "LON": 103.723421163741,
+      "LAT": 1.27873808127932,
+      "LON": 103.828304288385,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -252399,7 +252439,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-08-20"
+      "lastResetDate": "2026-12-21"
     },
     {
       "id": "merchant_e442977a-9fdb-459e-b5d0-1e842d958810",
@@ -274659,7 +274699,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2023-07-04"
+      "lastResetDate": "2026-12-21"
     },
     {
       "id": "merchant_a26eb0ac-2304-4c56-8f4d-50813961d92f",
@@ -331742,6 +331782,26 @@
       "lastResetDate": "2021-11-30"
     },
     {
+      "id": "merchant_5a1830d7-6735-42d4-a623-218848f27692",
+      "entityId": "merchant_5a1830d7-6735-42d4-a623-218848f27692",
+      "name": "NOOR HAMARA",
+      "address": "73 Bedok South Avenue 3 Dbs Bedok South Avenue 3 Singapore 460073, #01-466,  S460073;",
+      "postalCode": "460073",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.31983803117222,
+      "LON": 103.943971359147,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
+    },
+    {
       "id": "merchant_7c5f6dd6-eca4-45ea-9b31-5182602b8db1",
       "entityId": "merchant_7c5f6dd6-eca4-45ea-9b31-5182602b8db1",
       "name": "NOOR HAMARA MINIMART",
@@ -345462,6 +345522,26 @@
       "lastResetDate": "2023-05-16"
     },
     {
+      "id": "merchant_331c7eb3-cc51-40c9-8ba8-8c65488bd21b",
+      "entityId": "merchant_331c7eb3-cc51-40c9-8ba8-8c65488bd21b",
+      "name": "PAUWER DIM SUM",
+      "address": "2 Joo Chiat Road,  S420002;",
+      "postalCode": "420002",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.31553964446015,
+      "LON": 103.898764895693,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
+    },
+    {
       "id": "merchant_95044099-41bd-4b72-a04e-e45b3dee74a2",
       "entityId": "merchant_95044099-41bd-4b72-a04e-e45b3dee74a2",
       "name": "PAVI MART",
@@ -358579,7 +358659,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-09-15"
+      "lastResetDate": "2026-12-21"
     },
     {
       "id": "merchant_04494384-bb89-4dba-826a-b26126ec5f87",
@@ -397242,26 +397322,6 @@
       "lastResetDate": "2022-10-11"
     },
     {
-      "id": "merchant_5030ac6c-9256-46e8-84b5-8b83d845a983",
-      "entityId": "merchant_5030ac6c-9256-46e8-84b5-8b83d845a983",
-      "name": "SIANG CHUA",
-      "address": "37 Circuit Road Brighton Connection Student Care Centre Singapore 370037, #01-405,  S370037;",
-      "postalCode": "370037",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.32817782909926,
-      "LON": 103.88647835429,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-12-17"
-    },
-    {
       "id": "merchant_04887f53-9e84-41b0-83f0-fe9b43e75b1d",
       "entityId": "merchant_04887f53-9e84-41b0-83f0-fe9b43e75b1d",
       "name": "SIANG CHUA FRESH FRUIT",
@@ -397280,6 +397340,46 @@
         }
       },
       "lastResetDate": "2025-04-24"
+    },
+    {
+      "id": "merchant_d393ef3b-1da2-4d59-be8c-c72bde77cf53",
+      "entityId": "merchant_d393ef3b-1da2-4d59-be8c-c72bde77cf53",
+      "name": "SIANG CHUA PTE LTD (264 SERANGOON)",
+      "address": "264 Serangoon Central Braddell Heights Community Hub Singapore 550264, #01-219,  S550264;",
+      "postalCode": "550264",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.35246730993198,
+      "LON": 103.872102766359,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
+    },
+    {
+      "id": "merchant_5030ac6c-9256-46e8-84b5-8b83d845a983",
+      "entityId": "merchant_5030ac6c-9256-46e8-84b5-8b83d845a983",
+      "name": "SIANG CHUA PTE LTD (37 CIRCUIT ROAD)",
+      "address": "37 Circuit Road Brighton Connection Student Care Centre Singapore 370037, #01-405,  S370037;",
+      "postalCode": "370037",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32817782909926,
+      "LON": 103.88647835429,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
     },
     {
       "id": "merchant_e233e38a-e95c-4555-b153-cb46da33771b",
@@ -473942,6 +474042,26 @@
       "lastResetDate": "2023-05-24"
     },
     {
+      "id": "merchant_25ff942c-9bd3-4409-a36e-f54b6738ea6a",
+      "entityId": "merchant_25ff942c-9bd3-4409-a36e-f54b6738ea6a",
+      "name": "WARUNG SANTAI",
+      "address": "2 Joo Chiat Road,  S420002;",
+      "postalCode": "420002",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.31553964446015,
+      "LON": 103.898764895693,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
+    },
+    {
       "id": "merchant_d05fb7a1-ff87-4031-8659-de5e30d9a0c7",
       "entityId": "merchant_d05fb7a1-ff87-4031-8659-de5e30d9a0c7",
       "name": "WARUNG SANTAI",
@@ -478222,26 +478342,6 @@
       "lastResetDate": "2025-10-08"
     },
     {
-      "id": "merchant_7f5c68fe-de76-490e-b578-a4bbd5fe8aae",
-      "entityId": "merchant_7f5c68fe-de76-490e-b578-a4bbd5fe8aae",
-      "name": "WHAMPAO SOYA BEAN(OLD AIRPORT ROAD)",
-      "address": "51 Old Airport Road, #01-68,  S390051;",
-      "postalCode": "390051",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.3082518471287,
-      "LON": 103.88580870609,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2025-10-08"
-    },
-    {
       "id": "merchant_9a0a420f-e26f-43cd-85f0-2839e4e21f10",
       "entityId": "merchant_9a0a420f-e26f-43cd-85f0-2839e4e21f10",
       "name": "WHAMPOA 589 COFFEE STALL",
@@ -478620,6 +478720,26 @@
         }
       },
       "lastResetDate": "2025-11-06"
+    },
+    {
+      "id": "merchant_7f5c68fe-de76-490e-b578-a4bbd5fe8aae",
+      "entityId": "merchant_7f5c68fe-de76-490e-b578-a4bbd5fe8aae",
+      "name": "WHAMPOA SOYA BEAN(OLD AIRPORT ROAD)",
+      "address": "51 Old Airport Road, #01-68,  S390051;",
+      "postalCode": "390051",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3082518471287,
+      "LON": 103.88580870609,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
     },
     {
       "id": "merchant_21d7556d-0737-4ad4-9757-dfa6d8bb1829",
@@ -511022,6 +511142,26 @@
       "lastResetDate": "2024-01-29"
     },
     {
+      "id": "merchant_c2f870f5-5b6f-4b2c-b66e-03723172b9de",
+      "entityId": "merchant_c2f870f5-5b6f-4b2c-b66e-03723172b9de",
+      "name": "ZHONG HUA MIXED VEG RICE",
+      "address": "810 Choa Chu Kang Avenue 7,  S680810;",
+      "postalCode": "680810",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3740546176425,
+      "LON": 103.746160942106,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
+    },
+    {
       "id": "merchant_294887b2-191d-44e6-b92b-d6e9d5c9a7e1",
       "entityId": "merchant_294887b2-191d-44e6-b92b-d6e9d5c9a7e1",
       "name": "ZHONG HUA RAMEN",
@@ -512260,6 +512400,26 @@
         }
       },
       "lastResetDate": "2025-07-01"
+    },
+    {
+      "id": "merchant_b62ae059-a3ee-4bb9-ab7b-81fd49c6c190",
+      "entityId": "merchant_b62ae059-a3ee-4bb9-ab7b-81fd49c6c190",
+      "name": "ZIYANG FOOD",
+      "address": "45 Boon Keng Road Bestcare Montessori Pte Ltd Singapore 339771, #01-45,  S339771;",
+      "postalCode": "339771",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.317802912199621,
+      "LON": 103.862373287007,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-21"
     },
     {
       "id": "merchant_ddd0fc18-d46a-4a51-8da4-b5efc4270632",

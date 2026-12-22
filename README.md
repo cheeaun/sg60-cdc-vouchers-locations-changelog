@@ -17,6 +17,42 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-22
+
+</summary>
+
+Total locations: 25,670 → 25,678
+
+- <details><summary>Added (8)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | CHICKEE DELIGHTS BB632 | 632 Bukit Batok Central,  S650632; | <span title="1.34929895794167,103.750830565891">1.34930, 103.75083</span> |
+  | DEMI GLOW | 803 King George's Avenue Hdb-kallang/whampoa Singapore 200803, #02-164,  S200803; | <span title="1.30811749102335,103.861188606169">1.30812, 103.86119</span> |
+  | ILM SUPERSTATION | 39 Teban Gardens Road Hdb-jurong East Singapore 600039, #01-329,  S600039; | <span title="1.32136881127061,103.742845114726">1.32137, 103.74285</span> |
+  | NOOR HAMARA | 73 Bedok South Avenue 3 Dbs Bedok South Avenue 3 Singapore 460073, #01-466,  S460073; | <span title="1.31983803117222,103.943971359147">1.31984, 103.94397</span> |
+  | PAUWER DIM SUM | 2 Joo Chiat Road,  S420002; | <span title="1.31553964446015,103.898764895693">1.31554, 103.89876</span> |
+  | WARUNG SANTAI | 2 Joo Chiat Road,  S420002; | <span title="1.31553964446015,103.898764895693">1.31554, 103.89876</span> |
+  | ZHONG HUA MIXED VEG RICE | 810 Choa Chu Kang Avenue 7,  S680810; | <span title="1.3740546176425,103.746160942106">1.37405, 103.74616</span> |
+  | ZIYANG FOOD | 45 Boon Keng Road Bestcare Montessori Pte Ltd Singapore 339771, #01-45,  S339771; | <span title="1.317802912199621,103.862373287007">1.31780, 103.86237</span> |
+
+  </details>
+
+- <details><summary>Changed (4)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | KIINDO GRILL | <del>140 Corporation Drive, ST7,  S610140;</del><br>132 Jalan Bukit Merah, 01-1320,  S160132; | <del title="1.32687382444581,103.723421163741">1.32687, 103.72342</del><br><span title="1.27873808127932,103.828304288385">1.27874, 103.82830</span> |
+  | <del>GOOD LUCK PROVISION SHOP (264 SERANGOON)</del><br>SIANG CHUA PTE LTD (264 SERANGOON) | 264 Serangoon Central Braddell Heights Community Hub Singapore 550264, #01-219,  S550264; | <span title="1.35246730993198,103.872102766359">1.35247, 103.87210</span> |
+  | <del>SIANG CHUA</del><br>SIANG CHUA PTE LTD (37 CIRCUIT ROAD) | 37 Circuit Road Brighton Connection Student Care Centre Singapore 370037, #01-405,  S370037; | <span title="1.32817782909926,103.88647835429">1.32818, 103.88648</span> |
+  | <del>WHAMPAO SOYA BEAN(OLD AIRPORT ROAD)</del><br>WHAMPOA SOYA BEAN(OLD AIRPORT ROAD) | 51 Old Airport Road, #01-68,  S390051; | <span title="1.3082518471287,103.88580870609">1.30825, 103.88581</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-19
 
 </summary>
@@ -201,38 +237,6 @@ Total locations: 25,628 → 25,633
   | MURU BARBER SHOP (TPY 178) | 178 Toa Payoh Central Toa Payoh Central Singapore 310178, #01-234,  S310178; | <span title="1.33358025794591,103.84926452128">1.33358, 103.84926</span> |
   | THE BLEP CLUB | 510 Tampines Central 1 Singapore 520510, #01-250,  S520510; | <span title="1.35480107982353,103.944458085324">1.35480, 103.94446</span> |
   | ZOU YUMIN TCM PHYSICIAN & ACUPUNCTURIST | 505 Ang Mo Kio Avenue 8 Cheng San Crest Singapore 560505, #01-2670,  S560505; | <span title="1.3748597302123,103.850224901404">1.37486, 103.85022</span> |
-
-  </details>
-
-</details>
-
-<details open><summary>
-
-## 2026-12-11
-
-</summary>
-
-Total locations: 25,622 → 25,628
-
-- <details><summary>Added (6)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | 106 HG-EIGHTY 88 EIGHT | 106 Hougang Avenue 1 Dbs Hougang Avenue 1 Singapore 530106, #01-1231,  S530106; | <span title="1.3537029714401,103.890680792553">1.35370, 103.89068</span> |
-  | HONG YOU KEE MIXED RICE - 16 TW | 16 Teck Whye Lane,  S680016; | <span title="1.37842710387364,103.754911815576">1.37843, 103.75491</span> |
-  | HUI TING | 79 Circuit Road, #01-35,  S370079; | <span title="1.3265970672963,103.885052285736">1.32660, 103.88505</span> |
-  | WARUNG SANTAI | 2 Joo Chiat Road,  S420002; | <span title="1.31553964446015,103.898764895693">1.31554, 103.89876</span> |
-  | XING LONG FISH SOUP | 168 Bedok South Avenue 3,  S460168; | <span title="1.32003554111515,103.944570078049">1.32004, 103.94457</span> |
-  | YUAN YANG SPINACH SOUP (407 NORTHSHORE DR) | 407 Northshore Drive Northshore Plaza I Singapore 820407, #01-18,  S820407; | <span title="1.41676127156324,103.902074379502">1.41676, 103.90207</span> |
-
-  </details>
-
-- <details><summary>Changed (2)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | HE FENG SEAFOOD | <del>153A Serangoon North Avenue 1, ST 10,  S551153;</del><br>43 Holland Drive, #01-75,  S270043; | <del title="1.36965187438477,103.871952820503">1.36965, 103.87195</del><br><span title="1.30743411126247,103.792897574712">1.30743, 103.79290</span> |
-  | HONG LE MIXED VEG RICE - 127 TENGAH | <del>127 Plantation Crescent,  S690127;</del><br>127 Plantation Crescent, 03-02,  S690127; | <span title="1.35759319436135,103.734174851203">1.35759, 103.73417</span> |
 
   </details>
 
