@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "22 Dec 2026",
+  "lastUpdated": "23 Dec 2026",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -61382,6 +61382,26 @@
       "lastResetDate": "2025-07-07"
     },
     {
+      "id": "merchant_912380e7-91fc-48bd-9122-764d8b336ddb",
+      "entityId": "merchant_912380e7-91fc-48bd-9122-764d8b336ddb",
+      "name": "BAO KANG 5 PTE LTD",
+      "address": "5 Upper Boon Keng Road,  S380005;",
+      "postalCode": "380005",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.31264014497827,
+      "LON": 103.872491873561,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
+    },
+    {
       "id": "merchant_f669b706-6c0f-447f-aa82-678b8a203d1e",
       "entityId": "merchant_f669b706-6c0f-447f-aa82-678b8a203d1e",
       "name": "BAO KEE GINSENG AND BIRDNEST",
@@ -65920,6 +65940,26 @@
         }
       },
       "lastResetDate": "2021-11-16"
+    },
+    {
+      "id": "merchant_9c809afb-94e3-41a7-8d02-78f5a1d48d92",
+      "entityId": "merchant_9c809afb-94e3-41a7-8d02-78f5a1d48d92",
+      "name": "BEDOK TIFFIN CLASSIC INDIAN MUSLIM CUISINE",
+      "address": "152A Bedok Sth Road,  S461152;",
+      "postalCode": "461152",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.31767817684758,
+      "LON": 103.947397456277,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
     },
     {
       "id": "merchant_fdbfca24-6e55-4b59-be63-2a49ac33103e",
@@ -106102,6 +106142,26 @@
       "lastResetDate": "2023-04-21"
     },
     {
+      "id": "merchant_27af2388-3812-4006-b8da-647394d39681",
+      "entityId": "merchant_27af2388-3812-4006-b8da-647394d39681",
+      "name": "CRAB WANG SEAFOOD (BEDOK RESVR 760)",
+      "address": "760 Bedok Reservoir View,  S470760;",
+      "postalCode": "470760",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33646451527196,
+      "LON": 103.935215785516,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
+    },
+    {
       "id": "merchant_6f8959c3-8234-486e-b2ee-0ec7777605aa",
       "entityId": "merchant_6f8959c3-8234-486e-b2ee-0ec7777605aa",
       "name": "CRABBY CRAB",
@@ -108080,6 +108140,26 @@
         }
       },
       "lastResetDate": "2022-01-27"
+    },
+    {
+      "id": "merchant_4491a9bf-0b1d-4542-9fd0-3c90e42cd929",
+      "entityId": "merchant_4491a9bf-0b1d-4542-9fd0-3c90e42cd929",
+      "name": "CURRY AROMA",
+      "address": "85 Redhill Lane, #01-38,  S150085;",
+      "postalCode": "150085",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.28730751501552,
+      "LON": 103.818311195307,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
     },
     {
       "id": "merchant_f3651c84-4035-4037-aa98-8c70efea3c0c",
@@ -208782,6 +208862,26 @@
       "lastResetDate": "2024-08-16"
     },
     {
+      "id": "merchant_33c23b85-72bd-4533-b819-d206b905e7a2",
+      "entityId": "merchant_33c23b85-72bd-4533-b819-d206b905e7a2",
+      "name": "HONG YUAN TEOCHEW FISHBALL NOODLE",
+      "address": "51 Old Airport Road, #01-66,  S390051;",
+      "postalCode": "390051",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3082518471287,
+      "LON": 103.88580870609,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
+    },
+    {
       "id": "merchant_04ead47d-8957-45b7-a658-c8c1c803698d",
       "entityId": "merchant_04ead47d-8957-45b7-a658-c8c1c803698d",
       "name": "HONG YUN BAN MIAN",
@@ -210180,6 +210280,26 @@
         }
       },
       "lastResetDate": "2022-02-16"
+    },
+    {
+      "id": "merchant_f1a7616c-ce2f-4034-b548-295e4c32b524",
+      "entityId": "merchant_f1a7616c-ce2f-4034-b548-295e4c32b524",
+      "name": "HOUSE LOBANG",
+      "address": "29 Bendemeer Road, #01-93,  S330029;",
+      "postalCode": "330029",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.31921667890113,
+      "LON": 103.863020922593,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
     },
     {
       "id": "merchant_4077c9af-c5cc-403a-855e-542109378cbb",
@@ -216020,6 +216140,26 @@
         }
       },
       "lastResetDate": "2025-07-01"
+    },
+    {
+      "id": "merchant_f55d0d77-f63d-4c71-b7ce-37fbdfbe7ab7",
+      "entityId": "merchant_f55d0d77-f63d-4c71-b7ce-37fbdfbe7ab7",
+      "name": "HUPLEE FRIED BEEHOON",
+      "address": "262 Serangoon Central Drive,  S550262;",
+      "postalCode": "550262",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.35323084558357,
+      "LON": 103.87204354837,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
     },
     {
       "id": "merchant_45f0bbd0-6f4b-449c-bd34-1e916b10f3b2",
@@ -283402,6 +283542,26 @@
       "lastResetDate": "2026-10-22"
     },
     {
+      "id": "merchant_e96085b6-bcf1-4fc9-bc8d-0d63d6b78a95",
+      "entityId": "merchant_e96085b6-bcf1-4fc9-bc8d-0d63d6b78a95",
+      "name": "LITTLE COFFEE ESPRESSO & BREW BAR",
+      "address": "109 Bukit Purmei Road Bukit Purmei Ville Singapore 090109, #01-143,  S090109;",
+      "postalCode": "090109",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.27392939929265,
+      "LON": 103.825310761145,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
+    },
+    {
       "id": "merchant_5e105178-ecc8-4fc1-8221-54071d9158bf",
       "entityId": "merchant_5e105178-ecc8-4fc1-8221-54071d9158bf",
       "name": "LITTLE CROSS FAMILY CLINIC PTE LTD",
@@ -317482,6 +317642,26 @@
       "lastResetDate": "2025-02-26"
     },
     {
+      "id": "merchant_75eb08cf-6ae8-4535-9817-79c4b9221554",
+      "entityId": "merchant_75eb08cf-6ae8-4535-9817-79c4b9221554",
+      "name": "MURUGAN DAILY MART (CHAICHEE55)",
+      "address": "55 Chai Chee Drive Ping-an Gardens Singapore 460055, #01-172,  S460055;",
+      "postalCode": "460055",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32684846948333,
+      "LON": 103.919015573079,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
+    },
+    {
       "id": "merchant_82500ab7-bf36-429f-91fa-b86c2b648a44",
       "entityId": "merchant_82500ab7-bf36-429f-91fa-b86c2b648a44",
       "name": "MURUGAN KPA MINIMART",
@@ -324080,6 +324260,26 @@
         }
       },
       "lastResetDate": "2024-01-11"
+    },
+    {
+      "id": "merchant_5854596a-fa07-4caa-9dac-79b7b8ee1f23",
+      "entityId": "merchant_5854596a-fa07-4caa-9dac-79b7b8ee1f23",
+      "name": "NASI SOCIAL",
+      "address": "557 Jurong West Street 42,  S640557;",
+      "postalCode": "640557",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.35399275101832,
+      "LON": 103.718567124767,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
     },
     {
       "id": "merchant_81866938-2871-4bcc-bad8-8191ca900f41",
@@ -356302,6 +356502,26 @@
       "lastResetDate": "2022-02-03"
     },
     {
+      "id": "merchant_efa8872d-541a-4e73-8143-b8c221aedfed",
+      "entityId": "merchant_efa8872d-541a-4e73-8143-b8c221aedfed",
+      "name": "PRETTY GOOD CLUB",
+      "address": "531 Upper Cross Street Dbs South Bridge Branch Singapore 050531, #02-56,  S050531;",
+      "postalCode": "050531",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.28439238217482,
+      "LON": 103.846101471997,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
+    },
+    {
       "id": "merchant_3fc7e407-bec4-4ab6-a5e0-f76c03fa1a24",
       "entityId": "merchant_3fc7e407-bec4-4ab6-a5e0-f76c03fa1a24",
       "name": "PRETTY GOOD MUFFINS",
@@ -387122,6 +387342,26 @@
       "lastResetDate": "2022-06-14"
     },
     {
+      "id": "merchant_44d2651c-1450-4991-83e7-842836a97313",
+      "entityId": "merchant_44d2651c-1450-4991-83e7-842836a97313",
+      "name": "SENG KIM MUAH CHEE ROJAK POPIAH",
+      "address": "177 Toa Payoh Central,  S310177;",
+      "postalCode": "310177",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33390034057387,
+      "LON": 103.848854818382,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
+    },
+    {
       "id": "merchant_5419d52f-9464-4952-b847-d1348ac6770f",
       "entityId": "merchant_5419d52f-9464-4952-b847-d1348ac6770f",
       "name": "SENG KITCHEN",
@@ -397359,7 +397599,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-12-21"
+      "lastResetDate": "2026-12-22"
     },
     {
       "id": "merchant_5030ac6c-9256-46e8-84b5-8b83d845a983",
@@ -473900,6 +474140,26 @@
         }
       },
       "lastResetDate": "2022-01-24"
+    },
+    {
+      "id": "merchant_57147b64-7157-4951-9a3c-7ebb2364b43a",
+      "entityId": "merchant_57147b64-7157-4951-9a3c-7ebb2364b43a",
+      "name": "WARUNG LIMBANG",
+      "address": "532 Choa Chu Kang Street 51 Limbang Shopping Centre Singapore 680532, #01-33,  S680532;",
+      "postalCode": "680532",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.39222033136152,
+      "LON": 103.743611063324,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-22"
     },
     {
       "id": "merchant_d7543930-a588-46e8-a597-1de1cf39d961",

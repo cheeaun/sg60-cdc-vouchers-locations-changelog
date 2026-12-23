@@ -17,6 +17,36 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-23
+
+</summary>
+
+Total locations: 25,678 → 25,691
+
+- <details><summary>Added (13)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | BAO KANG 5 PTE LTD | 5 Upper Boon Keng Road,  S380005; | <span title="1.31264014497827,103.872491873561">1.31264, 103.87249</span> |
+  | BEDOK TIFFIN CLASSIC INDIAN MUSLIM CUISINE | 152A Bedok Sth Road,  S461152; | <span title="1.31767817684758,103.947397456277">1.31768, 103.94740</span> |
+  | CRAB WANG SEAFOOD (BEDOK RESVR 760) | 760 Bedok Reservoir View,  S470760; | <span title="1.33646451527196,103.935215785516">1.33646, 103.93522</span> |
+  | CURRY AROMA | 85 Redhill Lane, #01-38,  S150085; | <span title="1.28730751501552,103.818311195307">1.28731, 103.81831</span> |
+  | HONG YUAN TEOCHEW FISHBALL NOODLE | 51 Old Airport Road, #01-66,  S390051; | <span title="1.3082518471287,103.88580870609">1.30825, 103.88581</span> |
+  | HOUSE LOBANG | 29 Bendemeer Road, #01-93,  S330029; | <span title="1.31921667890113,103.863020922593">1.31922, 103.86302</span> |
+  | HUPLEE FRIED BEEHOON | 262 Serangoon Central Drive,  S550262; | <span title="1.35323084558357,103.87204354837">1.35323, 103.87204</span> |
+  | LITTLE COFFEE ESPRESSO & BREW BAR | 109 Bukit Purmei Road Bukit Purmei Ville Singapore 090109, #01-143,  S090109; | <span title="1.27392939929265,103.825310761145">1.27393, 103.82531</span> |
+  | MURUGAN DAILY MART (CHAICHEE55) | 55 Chai Chee Drive Ping-an Gardens Singapore 460055, #01-172,  S460055; | <span title="1.32684846948333,103.919015573079">1.32685, 103.91902</span> |
+  | NASI SOCIAL | 557 Jurong West Street 42,  S640557; | <span title="1.35399275101832,103.718567124767">1.35399, 103.71857</span> |
+  | PRETTY GOOD CLUB | 531 Upper Cross Street Dbs South Bridge Branch Singapore 050531, #02-56,  S050531; | <span title="1.28439238217482,103.846101471997">1.28439, 103.84610</span> |
+  | SENG KIM MUAH CHEE ROJAK POPIAH | 177 Toa Payoh Central,  S310177; | <span title="1.33390034057387,103.848854818382">1.33390, 103.84885</span> |
+  | WARUNG LIMBANG | 532 Choa Chu Kang Street 51 Limbang Shopping Centre Singapore 680532, #01-33,  S680532; | <span title="1.39222033136152,103.743611063324">1.39222, 103.74361</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-22
 
 </summary>
@@ -215,28 +245,6 @@ Total locations: 25,633 → 25,640
   | 414 PRAWN NOODLE | <del>414 Yishun Ring Road, G,  S760414;</del><br>414 Yishun Ring Road, #01-1871,  S760414; | <span title="1.42452849741737,103.846595546746">1.42453, 103.84660</span> |
   | CHEF TAN ROASTED DELIGHT | <del>846 Yishun Ring Road,  S760846;</del><br>846 Yishun Ring Road, #01-3637,  S760846; | <span title="1.41678634718118,103.834641579241">1.41679, 103.83464</span> |
   | IPOH TUCK KEE (491 JURONG WEST) | <del>491 Jurong West Avenue 1,  S640491;</del><br>491 Jurong West Avenue 1, #01-173,  S640491; | <span title="1.34958656573247,103.72631531647">1.34959, 103.72632</span> |
-
-  </details>
-
-</details>
-
-<details open><summary>
-
-## 2026-12-12
-
-</summary>
-
-Total locations: 25,628 → 25,633
-
-- <details><summary>Added (5)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | B&S SNACKS HOUSE | 6 Telok Blangah Crescent Dbs Telok Blangah Crescent Singapore 090006, #01-430,  S090006; | <span title="1.27814081311562,103.818484019328">1.27814, 103.81848</span> |
-  | LAM VEGETABLES JW504 | 504 Jurong West Street 51 Hong Kah Point Singapore 640504, #01-225,  S640504; | <span title="1.34982761313556,103.718843750842">1.34983, 103.71884</span> |
-  | MURU BARBER SHOP (TPY 178) | 178 Toa Payoh Central Toa Payoh Central Singapore 310178, #01-234,  S310178; | <span title="1.33358025794591,103.84926452128">1.33358, 103.84926</span> |
-  | THE BLEP CLUB | 510 Tampines Central 1 Singapore 520510, #01-250,  S520510; | <span title="1.35480107982353,103.944458085324">1.35480, 103.94446</span> |
-  | ZOU YUMIN TCM PHYSICIAN & ACUPUNCTURIST | 505 Ang Mo Kio Avenue 8 Cheng San Crest Singapore 560505, #01-2670,  S560505; | <span title="1.3748597302123,103.850224901404">1.37486, 103.85022</span> |
 
   </details>
 
