@@ -17,6 +17,38 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-24
+
+</summary>
+
+Total locations: 25,691 → 25,706
+
+- <details><summary>Added (15)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | 88 DESSERTS | 79 Circuit Road, #01-49,  S370079; | <span title="1.3265970672963,103.885052285736">1.32660, 103.88505</span> |
+  | AROMDEE ( TP824) | 824 Tampines Street 81,  S520824; | <span title="1.34903743516549,103.932714940894">1.34904, 103.93271</span> |
+  | BK@681HOUGANG | 681 Hougang Avenue 8,  S530681; | <span title="1.37297840284804,103.88567915953">1.37298, 103.88568</span> |
+  | BUNGKUS & GO | 27 Jalan Berseh Singapore 200027, #01-110,  S200027; | <span title="1.30660046872975,103.857799738556">1.30660, 103.85780</span> |
+  | ESSENTIALPLUS MINGALARMART | 809 Hougang Central Hdb-hougang Singapore 530809, #01-164B,  S530809; | <span title="1.37119603301108,103.8936681638">1.37120, 103.89367</span> |
+  | HAO LAI KE | 210 Hougang Street 21,  S530210; | <span title="1.35938669669059,103.88663487809">1.35939, 103.88663</span> |
+  | KOK YONG SUNDRY | 137 Tampines Street 11, #01-48,  S521137; | <span title="1.34537347373749,103.944629422828">1.34537, 103.94463</span> |
+  | LIN JI BRAISED DUCK | 38A Beo Crescent, #01-64,  S169982; | <span title="1.28883089150258,103.827353892228">1.28883, 103.82735</span> |
+  | MJ APPARELS | 55 Lengkok Bahru Singapore 151055, #01-399,  S151055; | <span title="1.28744981772847,103.81344506122">1.28745, 103.81345</span> |
+  | NOOR SAFNA INDIAN MUSLIM FOOD (SIMS DRIVE) | 45 Sims Drive,  S380045; | <span title="1.31733721505469,103.878442674183">1.31734, 103.87844</span> |
+  | ONE BITE WANTON | 5 Banda Street, 6,  S050005; | <span title="1.28119737026913,103.843437320613">1.28120, 103.84344</span> |
+  | SWEET HOME | 183 Toa Payoh Central Toa Payoh Central Singapore 310183, #01-288,  S310183; | <span title="1.33335596212429,103.848865687447">1.33336, 103.84887</span> |
+  | TANJONG RHU WANTON NOODLE | Blk 209B Clementi Avenue 6,  S122209; | <span title="1.32307183298737,103.763858722838">1.32307, 103.76386</span> |
+  | VICI FRESH FRUITS | 202 Ang Mo Kio Avenue 3 Ang Mo Kio View Singapore 560202, #01-1674,  S560202; | <span title="1.36844644010937,103.844516260527">1.36845, 103.84452</span> |
+  | WAJEEHA'S KITCHEN | National Development Building, Annex B, Telok Ayer Street, #01-72,  S069111; | <span title="1.2793398636571,103.846652482254">1.27934, 103.84665</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-23
 
 </summary>
@@ -211,40 +243,6 @@ Total locations: 25,640 → 25,649
   |---|---|---|
   | BIKE HAUS INTERNATIONAL | <del>Bukit Timah Road, #01-785,  S269763;</del><br>785 Bukit Timah Road, #01-785,  S269761; | <del title="1.33101780759102,103.79627004348">1.33102, 103.79627</del><br><span title="1.33102187928368,103.7962645087327">1.33102, 103.79626</span> |
   | RED APPLE VEGETARIAN (16 TW) | <del>16 Teck Whye Lane,  S680016;</del><br>16 Teck Whye Lane, 01-101,  S680016; | <span title="1.37842710387364,103.754911815576">1.37843, 103.75491</span> |
-
-  </details>
-
-</details>
-
-<details open><summary>
-
-## 2026-12-15
-
-</summary>
-
-Total locations: 25,633 → 25,640
-
-- <details><summary>Added (7)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | CHANG LAI CHANG WANG(AMK 226F) | 226F Ang Mo Kio Avenue 1,  S566226; | <span title="1.36664703130241,103.839567160062">1.36665, 103.83957</span> |
-  | HUANG LIANG KOREAN & JAPANESE CUISINE | 991 Buangkok Link, ST02,  S530991; | <span title="1.38433426615655,103.881623070164">1.38433, 103.88162</span> |
-  | QIANG JI HANDMADE YTF | 2 Bukit Panjang Ring Road, #01-08,  S679947; | <span title="1.37759742308947,103.772491526747">1.37760, 103.77249</span> |
-  | RUK RUK THAI TZE CHAR | 407 Northshore Drive Northshore Plaza I Singapore 820407, #01-08,  S820407; | <span title="1.41676127156324,103.902074379502">1.41676, 103.90207</span> |
-  | S T GIFTS - 253 CCK | 253 Choa Chu Kang Avenue 1 Choa Chu Kang Market Singapore 680253, #B1-11,  S680253; | <span title="1.37743962648904,103.744383226772">1.37744, 103.74438</span> |
-  | THE STEAK HOUSE YISHUN | 664 Yishun Avenue 4,  S760664; | <span title="1.42019986585643,103.841074643136">1.42020, 103.84107</span> |
-  | UNLUCKY DAY (ONE PUNGGOL) | 1 Punggol Drive, #02-04,  S828629; | <span title="1.40874764582071,103.905169457582">1.40875, 103.90517</span> |
-
-  </details>
-
-- <details><summary>Changed (3)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | 414 PRAWN NOODLE | <del>414 Yishun Ring Road, G,  S760414;</del><br>414 Yishun Ring Road, #01-1871,  S760414; | <span title="1.42452849741737,103.846595546746">1.42453, 103.84660</span> |
-  | CHEF TAN ROASTED DELIGHT | <del>846 Yishun Ring Road,  S760846;</del><br>846 Yishun Ring Road, #01-3637,  S760846; | <span title="1.41678634718118,103.834641579241">1.41679, 103.83464</span> |
-  | IPOH TUCK KEE (491 JURONG WEST) | <del>491 Jurong West Avenue 1,  S640491;</del><br>491 Jurong West Avenue 1, #01-173,  S640491; | <span title="1.34958656573247,103.72631531647">1.34959, 103.72632</span> |
 
   </details>
 
