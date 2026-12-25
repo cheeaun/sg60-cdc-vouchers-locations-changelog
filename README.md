@@ -17,6 +17,36 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-25
+
+</summary>
+
+Total locations: 25,706 → 25,719
+
+- <details><summary>Added (13)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | AH FANG MIXED VEG RICE (325) | 325 Woodlands Street 32,  S730325; | <span title="1.43078891155605,103.779517722142">1.43079, 103.77952</span> |
+  | COLOUR & CUT SALON | 21 Ghim Moh Road Ghim Moh Estate Post Office Singapore 270021, #01-163B,  S270021; | <span title="1.31010302594118,103.788545950724">1.31010, 103.78855</span> |
+  | DUO COFFEE @ BUANGKOK | 70 Compassvale Bow,  S544692; | <span title="1.38389417561466,103.892418758836">1.38389, 103.89242</span> |
+  | ENG KEE CHICKEN WINGS -CCK | 253 Choa Chu Kang Avenue 1,  S680253; | <span title="1.37743962648904,103.744383226772">1.37744, 103.74438</span> |
+  | MY LITTLE COCONUT @ WEST COAST | 504 West Coast Drive Singapore 120504, #01-230,  S120504; | <span title="1.31225340748607,103.759601815642">1.31225, 103.75960</span> |
+  | RESTAURANT BT HO SWEE 1961- 681 OASIS TERRACE | 681 Punggol Drive Oasis Terraces Singapore 820681, #02-24,  S820681; | <span title="1.40278015725693,103.913215101343">1.40278, 103.91322</span> |
+  | SAN HUP NASI LEMAK (570) | 570A Woodlands Avenue 1,  S731570; | <span title="1.43058343799569,103.790845778879">1.43058, 103.79085</span> |
+  | SWEET SECRET | 638 Jurong West Street 61 Dbs Pioneer Mall Singapore 640638, #01-03,  S640638; | <span title="1.34167331883255,103.697244542805">1.34167, 103.69724</span> |
+  | TIAN TIAN WANTON NOODLE | 21 Sengkang West Avenue, 03-26,  S797650; | <span title="1.39172205939728,103.877039053461">1.39172, 103.87704</span> |
+  | TRADITIONAL LOCAL SNACKS | 532 Ang Mo Kio Avenue 10,  S560532; | <span title="1.37381204877253,103.854590377124">1.37381, 103.85459</span> |
+  | VEGETARIAN HUT | 253 Choa Chu Kang Avenue 1,  S680253; | <span title="1.37743962648904,103.744383226772">1.37744, 103.74438</span> |
+  | WONDERFUL CLAYPOT (407 NORTHSHORE) | 407 Northshore Drive Northshore Plaza I Singapore 820407, #01-09,  S820407; | <span title="1.41676127156324,103.902074379502">1.41676, 103.90207</span> |
+  | WONDERFUL MALA (407 NORTHSHORE DR) | 407 Northshore Drive Northshore Plaza I Singapore 820407, #01-10,  S820407; | <span title="1.41676127156324,103.902074379502">1.41676, 103.90207</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-24
 
 </summary>
@@ -208,41 +238,6 @@ Total locations: 25,649 → 25,656
   | Name | Address | Coordinates |
   |---|---|---|
   | <del>FAIR VALUE  MART (510776)</del><br>FAIR VALUE MART | <del>776 Pasir Ris Street 71 Hdb Public Shelters Singapore 510776, #01-412,  S510776;</del><br>497H Tampines Street 45, #01-92,  S526497; | <del title="1.37461117497015,103.937175821555">1.37461, 103.93718</del><br><span title="1.359915721428575,103.9600593810906">1.35992, 103.96006</span> |
-
-  </details>
-
-</details>
-
-<details open><summary>
-
-## 2026-12-16
-
-</summary>
-
-Total locations: 25,640 → 25,649
-
-- <details><summary>Added (9)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | 168 MOBILE III | 118 Aljunied Avenue 2 Hdb Geylang Branch Singapore 380118, #01-106,  S380118; | <span title="1.32000040187831,103.887363064677">1.32000, 103.88736</span> |
-  | HAINANESE CHICKEN RICE (TPY 168) | 168 Lorong 1 Toa Payoh,  S310168; | <span title="1.33176643070234,103.843423249665">1.33177, 103.84342</span> |
-  | HENG YI FENG ROASTED DELIGHTS (TPY 177) | 177 Toa Payoh Central,  S310177; | <span title="1.33390034057387,103.848854818382">1.33390, 103.84885</span> |
-  | LITTLE LOAF COTTAGE | 154 Serangoon North Avenue 1 Hdb-serangoon North Estate Singapore 550154, #01-446,  S550154; | <span title="1.37012983399512,103.873115537451">1.37013, 103.87312</span> |
-  | THE SIXTH THAI KITCHEN | 10E Sixth Avenue Singapore 276474, #01-10,  S276474; | <span title="1.33123000986788,103.794773872231">1.33123, 103.79477</span> |
-  | TIANLE BAN MIAN FISH SOUP | 304 Woodlands Street 31,  S730304; | <span title="1.42989255980863,103.773853927578">1.42989, 103.77385</span> |
-  | TN- HAIR & BEAUTY (291 YISHUN) | 291 Yishun Street 22 Hdb-yishun Singapore 760291, #01-365,  S760291; | <span title="1.43576080400467,103.8367238745">1.43576, 103.83672</span> |
-  | TPY 211 DRINK STALL | 211 Lorong 8 Toa Payoh,  S310211; | <span title="1.34042178857688,103.853768900549">1.34042, 103.85377</span> |
-  | XIONG JI TRADITIONAL CHARCOAL ROASTED. DAILY STEW SOUP (AMK) | 711 Ang Mo Kio Avenue 8,  S560711; | <span title="1.37155030598577,103.848079014416">1.37155, 103.84808</span> |
-
-  </details>
-
-- <details><summary>Changed (2)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | BIKE HAUS INTERNATIONAL | <del>Bukit Timah Road, #01-785,  S269763;</del><br>785 Bukit Timah Road, #01-785,  S269761; | <del title="1.33101780759102,103.79627004348">1.33102, 103.79627</del><br><span title="1.33102187928368,103.7962645087327">1.33102, 103.79626</span> |
-  | RED APPLE VEGETARIAN (16 TW) | <del>16 Teck Whye Lane,  S680016;</del><br>16 Teck Whye Lane, 01-101,  S680016; | <span title="1.37842710387364,103.754911815576">1.37843, 103.75491</span> |
 
   </details>
 
