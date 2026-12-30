@@ -17,6 +17,42 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-30
+
+</summary>
+
+Total locations: 25,459 → 25,470
+
+- <details><summary>Added (11)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | ANAK BAPAK | 4A Eunos Crescent, #01-02,  S402004; | <span title="1.32033126010096,103.904256478426">1.32033, 103.90426</span> |
+  | CAPITAL PAWS VET SURGERY | 482 Jurong West Street 41 Jurongville @ Street 41 Singapore 640482, #01-256,  S640482; | <span title="1.34720270644941,103.724768574905">1.34720, 103.72477</span> |
+  | DRINK STALL JE134 | 134 Jurong Gateway Road,  S600134; | <span title="1.33399413849743,103.738819152518">1.33399, 103.73882</span> |
+  | ENG HIN SEAFOOD ZHICHAR (MT59) | 59 Marine Terrace,  S440059; | <span title="1.30585648473163,103.914729886792">1.30586, 103.91473</span> |
+  | HUA KUN ACUPUNCTURE CLINIC | 118 Aljunied Avenue 2 Hdb Geylang Branch Singapore 380118, #02-134,  S380118; | <span title="1.32000040187831,103.887363064677">1.32000, 103.88736</span> |
+  | LIU JI STEAMED HEALTHY STEWED SOUP | 70 Compassvale Bow,  S544692; | <span title="1.38389417561466,103.892418758836">1.38389, 103.89242</span> |
+  | RELIANCE MEDIA ENTERPRISE | 287 Choa Chu Kang Avenue 2 Hdb Public Shelters Singapore 680287, #B1-04,  S680287; | <span title="1.3785215910742,103.741685629222">1.37852, 103.74169</span> |
+  | SREE HAIR STUDIO | 28 Hoy Fatt Road Brickworks Estate Singapore 151028, #01-32,  S151028; | <span title="1.28675654367639,103.810121713045">1.28676, 103.81012</span> |
+  | TAI CHENG FISH SOUP | 117 Aljunied Avenue 2, #01-61,  S380117; | <span title="1.32064636781982,103.88702414">1.32065, 103.88702</span> |
+  | THE FRUITEER | 17 Upper Boon Keng Road, #01-108,  S380017; | <span title="1.31502841514731,103.87162041674">1.31503, 103.87162</span> |
+  | WHAMPOA SOYA BEAN 4A EUNOS | 4A Eunos Crescent, #01-35,  S402004; | <span title="1.32033126010096,103.904256478426">1.32033, 103.90426</span> |
+
+  </details>
+
+- <details><summary>Changed (1)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | GUILT FREE FOOD | <del>308 Telok Kurau Road Vibes @ East Coast Singapore 423858, #01-23,  S423858;</del><br>19 Swan Lake Avenue,  S455713; | <del title="1.30948276318529,103.911720115974">1.30948, 103.91172</del><br><span title="1.321325421766621,103.9240344832067">1.32133, 103.92403</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-29
 
 </summary>
@@ -493,35 +529,6 @@ Total locations: 25,659 → 25,670
   | DONG XING TCM | <del>Clementi Avenue 3, #01-185,  S120446;</del><br>432 Clementi Avenue 3, #01-288,  S120432; | <del title="1.31251305732378,103.764927758669">1.31251, 103.76493</del><br><span title="1.31402057628905,103.762740587497">1.31402, 103.76274</span> |
   | EYELASH AESTHETIC - 464B CLEMENTI | <del>464B Clementi Avenue 1 Clementi Peaks Singapore 122464, #01-14,  S122464;</del><br>464B Clementi Avenue 1 Clementi Peaks Singapore 122464, #01-02,  S122464; | <span title="1.31013743458055,103.767972774309">1.31014, 103.76797</span> |
   | ON BEAUTE (01-51) | <del>443 Clementi Avenue 3 Hdb-clementi Singapore 120443, #01-51,  S120443;</del><br>432 Clementi Avenue 3 Hdb-clementi Singapore 120432, #01-276,  S120432; | <del title="1.31421051581741,103.764010395621">1.31421, 103.76401</del><br><span title="1.31402057628905,103.762740587497">1.31402, 103.76274</span> |
-
-  </details>
-
-</details>
-
-<details open><summary>
-
-## 2026-12-18
-
-</summary>
-
-Total locations: 25,656 → 25,659
-
-- <details><summary>Added (3)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | REDHILL OLD MING KEE BAK CHOR MEE | 115 Bukit Merah View, #01-19,  S151115; | <span title="1.28550445567433,103.821823256087">1.28550, 103.82182</span> |
-  | RUSI++ MEET EAT REPEAT | 26 New Upper Changi Road,  S462026; | <span title="1.3233383625591,103.934207271148">1.32334, 103.93421</span> |
-  | SHANG TCM (BEDOK 59) | 59 New Upper Changi Road Dbs New Upper Changi Road Singapore 461059, #01-1224,  S461059; | <span title="1.32405898618809,103.940695612461">1.32406, 103.94070</span> |
-
-  </details>
-
-- <details><summary>Changed (2)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | <del>SHUN LI XIAO CHI (AMK 232)</del><br>SHUN LI XIAO CHI (848 YISHUN) | <del>232 Ang Mo Kio Ave 3, #01-1196,  S560232;</del><br>848 Yishun Street 81, #01-126,  S760848; | <del title="1.36834606813391,103.837196046409">1.36835, 103.83720</del><br><span title="1.41607676991811,103.835575802126">1.41608, 103.83558</span> |
-  | <del>GOODLUCK PROVISION SHOP</del><br>SIANG CHUA | 37 Circuit Road Brighton Connection Student Care Centre Singapore 370037, #01-405,  S370037; | <span title="1.32817782909926,103.88647835429">1.32818, 103.88648</span> |
 
   </details>
 

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "29 Dec 2026",
+  "lastUpdated": "30 Dec 2026",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -47302,6 +47302,26 @@
       "lastResetDate": "2025-07-03"
     },
     {
+      "id": "merchant_62b431ae-e128-45df-a7c3-58aa3d2312ea",
+      "entityId": "merchant_62b431ae-e128-45df-a7c3-58aa3d2312ea",
+      "name": "ANAK BAPAK",
+      "address": "4A Eunos Crescent, #01-02,  S402004;",
+      "postalCode": "402004",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32033126010096,
+      "LON": 103.904256478426,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
+    },
+    {
       "id": "merchant_2cf649ec-4d66-495c-92db-c17ccddcdc31",
       "entityId": "merchant_2cf649ec-4d66-495c-92db-c17ccddcdc31",
       "name": "ANAK MANJA",
@@ -81160,6 +81180,26 @@
         }
       },
       "lastResetDate": "2026-08-28"
+    },
+    {
+      "id": "merchant_36fc9bf3-df84-497c-aab4-a0b1d8cb2829",
+      "entityId": "merchant_36fc9bf3-df84-497c-aab4-a0b1d8cb2829",
+      "name": "CAPITAL PAWS VET SURGERY",
+      "address": "482 Jurong West Street 41 Jurongville @ Street 41 Singapore 640482, #01-256,  S640482;",
+      "postalCode": "640482",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.34720270644941,
+      "LON": 103.724768574905,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
     },
     {
       "id": "merchant_4a235cbc-b13a-4320-8a97-eeb508756abb",
@@ -125022,6 +125062,26 @@
       "lastResetDate": "2024-11-11"
     },
     {
+      "id": "merchant_57052cdb-8d23-4c6b-ad5b-29faf4e1fab9",
+      "entityId": "merchant_57052cdb-8d23-4c6b-ad5b-29faf4e1fab9",
+      "name": "DRINK STALL JE134",
+      "address": "134 Jurong Gateway Road,  S600134;",
+      "postalCode": "600134",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33399413849743,
+      "LON": 103.738819152518,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
+    },
+    {
       "id": "merchant_88ad0aa1-da69-4d88-98cd-3f9433797e09",
       "entityId": "merchant_88ad0aa1-da69-4d88-98cd-3f9433797e09",
       "name": "DRINK STALL JE221",
@@ -135380,6 +135440,26 @@
         }
       },
       "lastResetDate": "2026-09-29"
+    },
+    {
+      "id": "merchant_619bdcd1-39c6-45a4-863a-88a4cbe032a3",
+      "entityId": "merchant_619bdcd1-39c6-45a4-863a-88a4cbe032a3",
+      "name": "ENG HIN SEAFOOD ZHICHAR (MT59)",
+      "address": "59 Marine Terrace,  S440059;",
+      "postalCode": "440059",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.30585648473163,
+      "LON": 103.914729886792,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
     },
     {
       "id": "merchant_f61051fd-e9d6-4039-ae43-6fbafcb701db",
@@ -176985,11 +177065,11 @@
       "id": "merchant_0c274c84-ef7b-4763-a282-9ee999effd56",
       "entityId": "merchant_0c274c84-ef7b-4763-a282-9ee999effd56",
       "name": "GUILT FREE FOOD",
-      "address": "308 Telok Kurau Road Vibes @ East Coast Singapore 423858, #01-23,  S423858;",
-      "postalCode": "423858",
+      "address": "19 Swan Lake Avenue,  S455713;",
+      "postalCode": "455713",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.30948276318529,
-      "LON": 103.911720115974,
+      "LAT": 1.321325421766621,
+      "LON": 103.9240344832067,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -176999,7 +177079,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-12-30"
+      "lastResetDate": "2026-12-29"
     },
     {
       "id": "merchant_7f4d435a-8308-465d-ac48-452bccbf6a6a",
@@ -210400,6 +210480,26 @@
         }
       },
       "lastResetDate": "2023-11-14"
+    },
+    {
+      "id": "merchant_f8187238-1239-4210-8da4-d03b68eae4bc",
+      "entityId": "merchant_f8187238-1239-4210-8da4-d03b68eae4bc",
+      "name": "HUA KUN ACUPUNCTURE CLINIC",
+      "address": "118 Aljunied Avenue 2 Hdb Geylang Branch Singapore 380118, #02-134,  S380118;",
+      "postalCode": "380118",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32000040187831,
+      "LON": 103.887363064677,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
     },
     {
       "id": "merchant_c9c9202c-4661-4fe8-b7d4-350127a4f818",
@@ -264799,7 +264899,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-11-19"
+      "lastResetDate": "2026-12-29"
     },
     {
       "id": "merchant_9b359a4c-350e-45be-a0f6-9301d90b6b5b",
@@ -281680,6 +281780,26 @@
         }
       },
       "lastResetDate": "2024-02-28"
+    },
+    {
+      "id": "merchant_8d8d8513-47cc-45fb-a3af-28418911350c",
+      "entityId": "merchant_8d8d8513-47cc-45fb-a3af-28418911350c",
+      "name": "LIU JI STEAMED HEALTHY STEWED SOUP",
+      "address": "70 Compassvale Bow,  S544692;",
+      "postalCode": "544692",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.38389417561466,
+      "LON": 103.892418758836,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
     },
     {
       "id": "merchant_b012af7a-0eff-42bc-8d93-e70b76cef498",
@@ -364762,6 +364882,26 @@
       "lastResetDate": "2026-01-19"
     },
     {
+      "id": "merchant_95fa206e-eed8-4aa5-a4dd-d4f75f1a146f",
+      "entityId": "merchant_95fa206e-eed8-4aa5-a4dd-d4f75f1a146f",
+      "name": "RELIANCE MEDIA ENTERPRISE",
+      "address": "287 Choa Chu Kang Avenue 2 Hdb Public Shelters Singapore 680287, #B1-04,  S680287;",
+      "postalCode": "680287",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3785215910742,
+      "LON": 103.741685629222,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
+    },
+    {
       "id": "merchant_d2184956-4044-4502-adf7-a9ee901822c3",
       "entityId": "merchant_d2184956-4044-4502-adf7-a9ee901822c3",
       "name": "RELIANCE SUPERMART PTE. LTD.",
@@ -409802,6 +409942,26 @@
       "lastResetDate": "2023-11-21"
     },
     {
+      "id": "merchant_3c7aa0d1-20f8-4798-a3c3-686368b8b500",
+      "entityId": "merchant_3c7aa0d1-20f8-4798-a3c3-686368b8b500",
+      "name": "SREE HAIR STUDIO",
+      "address": "28 Hoy Fatt Road Brickworks Estate Singapore 151028, #01-32,  S151028;",
+      "postalCode": "151028",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.28675654367639,
+      "LON": 103.810121713045,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
+    },
+    {
       "id": "merchant_17693654-44ef-424a-a165-15b48fb5d263",
       "entityId": "merchant_17693654-44ef-424a-a165-15b48fb5d263",
       "name": "SREE MAHA LAKSHMI STORES",
@@ -421440,6 +421600,26 @@
         }
       },
       "lastResetDate": "2024-01-30"
+    },
+    {
+      "id": "merchant_a0ab9f5d-8fd9-4cf0-87b5-982a4c71f04c",
+      "entityId": "merchant_a0ab9f5d-8fd9-4cf0-87b5-982a4c71f04c",
+      "name": "TAI CHENG FISH SOUP",
+      "address": "117 Aljunied Avenue 2, #01-61,  S380117;",
+      "postalCode": "380117",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32064636781982,
+      "LON": 103.88702414,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
     },
     {
       "id": "merchant_9f74d48a-9805-4e56-b4f0-10a43edc3663",
@@ -436340,6 +436520,26 @@
         }
       },
       "lastResetDate": "2021-11-05"
+    },
+    {
+      "id": "merchant_7aa339a6-2b36-4ed3-81cb-554a35c25869",
+      "entityId": "merchant_7aa339a6-2b36-4ed3-81cb-554a35c25869",
+      "name": "THE FRUITEER",
+      "address": "17 Upper Boon Keng Road, #01-108,  S380017;",
+      "postalCode": "380017",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.31502841514731,
+      "LON": 103.87162041674,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
     },
     {
       "id": "merchant_5749c005-ae57-4950-8966-683f43d554f2",
@@ -474660,6 +474860,26 @@
         }
       },
       "lastResetDate": "2025-11-06"
+    },
+    {
+      "id": "merchant_94104b3f-ea3d-4ba1-8816-47983855545e",
+      "entityId": "merchant_94104b3f-ea3d-4ba1-8816-47983855545e",
+      "name": "WHAMPOA SOYA BEAN 4A EUNOS",
+      "address": "4A Eunos Crescent, #01-35,  S402004;",
+      "postalCode": "402004",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.32033126010096,
+      "LON": 103.904256478426,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-29"
     },
     {
       "id": "merchant_7f5c68fe-de76-490e-b578-a4bbd5fe8aae",
