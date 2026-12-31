@@ -17,6 +17,48 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2026-12-31
+
+</summary>
+
+Total locations: 25,470 → 25,485
+
+- <details><summary>Added (15)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | 711 PENANG DELIGHTS | 347 Ang Mo Kio Avenue 3,  S560347; | <span title="1.36733858334098,103.848576334625">1.36734, 103.84858</span> |
+  | AH WEE NOODLE HOUSE@46 OWEN | 46 Owen Road, St 8,  S210046; | <span title="1.31514019805556,103.850798372212">1.31514, 103.85080</span> |
+  | CHINATOWN FAMOUS WANTON MEE | 824 Tampines Street 81,  S520824; | <span title="1.34903743516549,103.932714940894">1.34904, 103.93271</span> |
+  | ESSENTIAL PLUS (TPY 183) | 183 Toa Payoh Central Toa Payoh Central Singapore 310183, #01-268,  S310183; | <span title="1.33335596212429,103.848865687447">1.33336, 103.84887</span> |
+  | GA-JA KOREAN KITCHEN & TABLE | 246 Jalan Kayu Jalan Kayu Estate Singapore 799470, #01-00,  S799470; | <span title="1.397837244336334,103.8733596517153">1.39784, 103.87336</span> |
+  | INTAN BAIDURI | 17 Upper Boon Keng Road, #01-12,  S380017; | <span title="1.31502841514731,103.87162041674">1.31503, 103.87162</span> |
+  | JOY WANTON NOODLE | 323 Bukit Batok Street 33,  S650323; | <span title="1.36103222148882,103.748091419935">1.36103, 103.74809</span> |
+  | LUCKY CAT ROAST | 237 Serangoon Avenue 3,  S550237; | <span title="1.35381198342473,103.87013457465">1.35381, 103.87013</span> |
+  | NASI LEMAK SEDAP | 421 Ang Mo Kio Avenue 10,  S560421; | <span title="1.36538422642267,103.852966961527">1.36538, 103.85297</span> |
+  | ONE BOWL NGON | 132 Jalan Bukit Merah,  S160132; | <span title="1.27873808127932,103.828304288385">1.27874, 103.82830</span> |
+  | QI LAI FENG | 198 Geylang Road Milestone 198 Singapore 389263, #02-04,  S389263; | <span title="1.311672730546629,103.8762056003519">1.31167, 103.87621</span> |
+  | SAN HUP 73 | 73 Lorong 4 Toa Payoh,  S310073; | <span title="1.33432001132262,103.851714329027">1.33432, 103.85171</span> |
+  | SYAZA TRADING PTE. LTD. | 919 Hougang Avenue 4 Hdb Public Shelters Singapore 530919, #01-457,  S530919; | <span title="1.375998643589893,103.8841214076109">1.37600, 103.88412</span> |
+  | VEGETABLE STALL #01-166 | 20 Ghim Moh Road, #01-166,  S270020; | <span title="1.31099663218896,103.78823030662">1.31100, 103.78823</span> |
+  | YAP KEE CONGEE | 132 Jalan Bukit Merah,  S160132; | <span title="1.27873808127932,103.828304288385">1.27874, 103.82830</span> |
+
+  </details>
+
+- <details><summary>Changed (3)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | <del>8KAI GROOMING STUDIO</del><br>KAI GROOMING STUDIO | 151 Serangoon North Avenue 2 Edmond Tan Veterinary Surgery Singapore 550151, #01-23,  S550151; | <span title="1.36934535015796,103.873778334096">1.36935, 103.87378</span> |
+  | UNIQUE CHARM TRADING | <del>Choa Chu Kang Avenue 1, #B1-11,  S680253;</del><br>302 Choa Chu Kang Avenue 4, #01-715,  S680302; | <del title="1.37743962648904,103.744383226772">1.37744, 103.74438</del><br><span title="1.38501654423548,103.743339409916">1.38502, 103.74334</span> |
+  | <del>WU HAN LIAO LI</del><br>YI GUO XIANG | <del>883 Woodlands Street 82,  S730883;</del><br>9 Woodlands Avenue 9, #03-01,  S738964; | <del title="1.44283592110679,103.790770766025">1.44284, 103.79077</del><br><span title="1.44627225348279,103.783228720741">1.44627, 103.78323</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-30
 
 </summary>
@@ -490,45 +532,6 @@ Total locations: 25,670 → 25,678
   | <del>GOOD LUCK PROVISION SHOP (264 SERANGOON)</del><br>SIANG CHUA PTE LTD (264 SERANGOON) | 264 Serangoon Central Braddell Heights Community Hub Singapore 550264, #01-219,  S550264; | <span title="1.35246730993198,103.872102766359">1.35247, 103.87210</span> |
   | <del>SIANG CHUA</del><br>SIANG CHUA PTE LTD (37 CIRCUIT ROAD) | 37 Circuit Road Brighton Connection Student Care Centre Singapore 370037, #01-405,  S370037; | <span title="1.32817782909926,103.88647835429">1.32818, 103.88648</span> |
   | <del>WHAMPAO SOYA BEAN(OLD AIRPORT ROAD)</del><br>WHAMPOA SOYA BEAN(OLD AIRPORT ROAD) | 51 Old Airport Road, #01-68,  S390051; | <span title="1.3082518471287,103.88580870609">1.30825, 103.88581</span> |
-
-  </details>
-
-</details>
-
-<details open><summary>
-
-## 2026-12-19
-
-</summary>
-
-Total locations: 25,659 → 25,670
-
-- <details><summary>Added (11)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | 132 MIXED VEGE RICE.ECONOMI BEE HOON | 132 Jalan Bukit Merah,  S160132; | <span title="1.27873808127932,103.828304288385">1.27874, 103.82830</span> |
-  | BK GROUP BEVERAGES | 824 Tampines Street 81,  S520824; | <span title="1.34903743516549,103.932714940894">1.34904, 103.93271</span> |
-  | DURIAN HAVEN | 19 Ghim Moh Road Hdb-ghim Moh Singapore 270019, #01-249D,  S270019; | <span title="1.31143852315951,103.788298892377">1.31144, 103.78830</span> |
-  | FAM ROASTED - 18 JALAN MEMBINA | 18 Jalan Membina,  S164018; | <span title="1.28569742883225,103.826785448095">1.28570, 103.82679</span> |
-  | GLOW HAIR SALON ( TP827) | 827 Tampines Street 81 Dbs Tampines West Branch Singapore 520827, #01-130,  S520827; | <span title="1.34972149544046,103.933719246104">1.34972, 103.93372</span> |
-  | GOURMET STREET JW491 | 491 Jurong West Avenue 1,  S640491; | <span title="1.34958656573247,103.72631531647">1.34959, 103.72632</span> |
-  | KEDAI INDO HENI SALAM | 21 Marsiling Lane, #01-85,  S730021; | <span title="1.44383165244262,103.777210383669">1.44383, 103.77721</span> |
-  | LIM NGUYEN'S VIETNAMESE CUISINE | 132 Jalan Bukit Merah,  S160132; | <span title="1.27873808127932,103.828304288385">1.27874, 103.82830</span> |
-  | LIN JI CHEE CHEONG FUN | 828 Tampines Street 81,  S520828; | <span title="1.34893084103853,103.934588111014">1.34893, 103.93459</span> |
-  | NOM MON | 713A Ang Mo Kio Avenue 6, #01-15,  S561713; | <span title="1.37165321215295,103.846216180211">1.37165, 103.84622</span> |
-  | TEOCHEW BAH KUT TEH@121 PASIR PANJANG | 121 Pasir Panjang Road, #01-41,  S118543; | <span title="1.27569879325348,103.791619964293">1.27570, 103.79162</span> |
-
-  </details>
-
-- <details><summary>Changed (4)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | DHANVIK STORES (T39) | <del>39 Teban Gardens Road Hdb-jurong East Singapore 600039, #01-329,  S600039;</del><br>39 Teban Gardens Road Hdb-jurong East Singapore 600039, #01-330,  S600039; | <span title="1.32136881127061,103.742845114726">1.32137, 103.74285</span> |
-  | DONG XING TCM | <del>Clementi Avenue 3, #01-185,  S120446;</del><br>432 Clementi Avenue 3, #01-288,  S120432; | <del title="1.31251305732378,103.764927758669">1.31251, 103.76493</del><br><span title="1.31402057628905,103.762740587497">1.31402, 103.76274</span> |
-  | EYELASH AESTHETIC - 464B CLEMENTI | <del>464B Clementi Avenue 1 Clementi Peaks Singapore 122464, #01-14,  S122464;</del><br>464B Clementi Avenue 1 Clementi Peaks Singapore 122464, #01-02,  S122464; | <span title="1.31013743458055,103.767972774309">1.31014, 103.76797</span> |
-  | ON BEAUTE (01-51) | <del>443 Clementi Avenue 3 Hdb-clementi Singapore 120443, #01-51,  S120443;</del><br>432 Clementi Avenue 3 Hdb-clementi Singapore 120432, #01-276,  S120432; | <del title="1.31421051581741,103.764010395621">1.31421, 103.76401</del><br><span title="1.31402057628905,103.762740587497">1.31402, 103.76274</span> |
 
   </details>
 
