@@ -17,6 +17,80 @@ The data is scraped daily at 8am SGT. Changes (additions, removals, and modifica
 
 <details open><summary>
 
+## 2027-01-01
+
+</summary>
+
+Total locations: 25,485 → 25,489
+
+- <details><summary>Added (4)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | BEST SG DURIAN PTE LTD | 117 Commonwealth Drive Hdb-queenstown Singapore 140117, #01-721,  S140117; | <span title="1.30659245003577,103.800270024799">1.30659, 103.80027</span> |
+  | DING FENG CAI FAN - 432A | 432A Bukit Batok West Avenue 8, #01-01,  S651432; | <span title="1.36039110471783,103.74300432438">1.36039, 103.74300</span> |
+  | HAVEN HEALTHCARE BB636 | 636 Bukit Batok Central Singapore 650636, #01-06,  S650636; | <span title="1.34963274181583,103.751825709646">1.34963, 103.75183</span> |
+  | XIN HENG JIAXIANG PRAWN NOODLES | 31 Commonwealth Crescent, #02-83,  S149644; | <span title="1.30690013206335,103.800367271218">1.30690, 103.80037</span> |
+
+  </details>
+
+- <details><summary>Changed (46)</summary>
+
+  | Name | Address | Coordinates |
+  |---|---|---|
+  | BA FANG JAPANESE & KOREAN CUISINE | <del>724 Amk Ave 6, #01-15,  S560724;</del><br>724 Ang Mo Kio Ave 6, #01-34,  S560724; | <span title="1.37217258545171,103.846510310202">1.37217, 103.84651</span> |
+  | <del>DING XIANG</del><br>BAK KUT TEH | 1 Kadayanallur Street, #01-22,  S069184; | <span title="1.28033142727315,103.844747227479">1.28033, 103.84475</span> |
+  | BEDOK KWAY CHAP | <del>17 Upper Boon Keng Road, #01-83,  S380017;</del><br>17 Upper Boon Keng Road, #01-55,  S380017; | <span title="1.31502841514731,103.87162041674">1.31503, 103.87162</span> |
+  | <del>FEEL 5</del><br>BEIJING TONGREN WELLNESS | 186 Toa Payoh Central Toa Payoh Central Singapore 310186, #01-430,  S310186; | <span title="1.3326539531256,103.85021164455">1.33265, 103.85021</span> |
+  | BROTH & CHOP | <del>24 Sin Ming Road,  S570024;</del><br>122 Ang Mo Kio Ave 3, 1-1745,  S560122; | <del title="1.35518696986305,103.836337992513">1.35519, 103.83634</del><br><span title="1.37018860668947,103.843413231524">1.37019, 103.84341</span> |
+  | <del>HELLO STEAM FISH (ABC)</del><br>BT HO SWEE LOR MEE | 6 Jalan Bukit Merah, #01-40,  S150006; | <span title="1.28688297261475,103.808131274161">1.28688, 103.80813</span> |
+  | CAREHUB @ SIMS | <del>53 Sims Place Ocbc Sims Place Singapore 380053, #01-170,  S380053;</del><br>53 Sims Place, #01-174,  S380053; | <span title="1.31782374680828,103.88007758537">1.31782, 103.88008</span> |
+  | CHOK DEE THAI KITCHEN | <del>133 Ang Mo Kio Avenue 3,  S560133;</del><br>107 Ang Mo Kio Ave 4, 01-138,  S560107; | <del title="1.37113968605234,103.842644163241">1.37114, 103.84264</del><br><span title="1.37138400081003,103.837381409794">1.37138, 103.83738</span> |
+  | <del>DING FENG TEOCHEW NOODLE (23 HOUGANG AVE 3)</del><br>FISH SOUP | 23 Hougang Ave 3, #01-277,  S530023; | <span title="1.36485740076853,103.890728400886">1.36486, 103.89073</span> |
+  | FISH STALL | <del>409 Ang Mo Kio Ave 10, #01-105,  S560409;</del><br>409 Ang Mo Kio Ave 10, #01-106,  S560409; | <span title="1.36272174657669,103.855350672118">1.36272, 103.85535</span> |
+  | <del>SAN HUP 73</del><br>FONG HUP KK 73 | 73 Lorong 4 Toa Payoh, #01-611,  S310073; | <span title="1.33432001132262,103.851714329027">1.33432, 103.85171</span> |
+  | <del>FU YUAN FOOT TREATMENT (TPY 70)</del><br>FU YUAN FOOT TREATMENT (TPY 116) | <del>70 Lorong 4 Toa Payoh Toa Payoh Vista Singapore 310070, #01-345,  S310070;</del><br>116 Lorong 2 Toa Payoh, #01-170,  S310114; | <del title="1.33444874946936,103.852333287558">1.33445, 103.85233</del><br><span title="1.340940347924619,103.844305919348">1.34094, 103.84431</span> |
+  | GIMEE FACE 46 | <del>46 Holland Drive, ST5,  S270046;</del><br>46 Holland Drive, 01-75,  S270046; | <span title="1.30878949399241,103.792695569227">1.30879, 103.79270</span> |
+  | GOURMET EATVENTURE | <del>Kallang Bahru, #01-505,  S330066;</del><br>66 Kallang Bahru, #01-525,  S330066; | <span title="1.32053917107956,103.86969083666">1.32054, 103.86969</span> |
+  | <del>KK ROASTED DELIGHT</del><br>HE JI HAINANESE CHICKEN RICE | 78C Toa Payoh Central,  S313078; | <span title="1.3344922010528,103.849799119942">1.33449, 103.84980</span> |
+  | <del>XING HENG FENG</del><br>HOKKIEN FRIED PRAWN MEE | 210 Toa Payoh Lorong 8, #01-19,  S310210; | <span title="1.34021600857625,103.85487256444">1.34022, 103.85487</span> |
+  | <del>69 STEAM FISH</del><br>HONG LIM CURRY PUFF (AMK 724) | 724 Ang Mo Kio Avenue 6, #01-11,  S560724; | <span title="1.37217258545171,103.846510310202">1.37217, 103.84651</span> |
+  | <del>PRAWNS NOODLE</del><br>HONG LIM CURRY PUFF @ ALBERT CTR | 270 Queen Street, #01-108,  S180270; | <span title="1.30110201573423,103.854115779087">1.30110, 103.85412</span> |
+  | <del>BAN MIAN (JOO SENG)</del><br>JOOSENG BAN MIAN | 1 Upper Aljunied Lane, ST6,  S360001; | <span title="1.33429242412799,103.878746207181">1.33429, 103.87875</span> |
+  | <del>XI GUO HOTPOT</del><br>JOY KITCHEN | 257 Jalan Kayu Jalan Kayu Estate Singapore 799485, #B1-01,  S799485; | <span title="1.39679670166129,103.872882459397">1.39680, 103.87288</span> |
+  | <del>TIAN TIAN YOU YU (ABC)</del><br>KIM'S CURRY HAINAN | 6 Jalan Bukit Merah, #01-142,  S150006; | <span title="1.28688297261475,103.808131274161">1.28688, 103.80813</span> |
+  | <del>SLIM FAST AESTHETICS</del><br>LITTLE SWAN BEAUTY | 185 Toa Payoh Central Toa Payoh Central Singapore 310185, #01-344,  S310185; | <span title="1.33272795858038,103.849994231509">1.33273, 103.84999</span> |
+  | LONG CHENG BAKERY | <del>Ang Mo Kio Avenue 4, #01-582,  S560157;</del><br>157 Ang Mo Kio Avenue 4, #01-576,  S560157; | <span title="1.37530562109722,103.839395071769">1.37531, 103.83940</span> |
+  | <del>YONG LIAN HUAT REPAIR AND SERVICING</del><br>MANDY CLOSET | Ang Mo Kio Avenue 4, #01-536,  S560159; | <span title="1.37479893193043,103.839858129785">1.37480, 103.83986</span> |
+  | <del>MING XING FISHBALL MINCED MEAT NOODLE</del><br>MING XING YONG TAU FOO | <del>112 Bukit Purmei Road, #01-221,  S090112;</del><br>115 Bukit Merah View, #01-50,  S090112; | <span title="1.27452852560807,103.825932928075">1.27453, 103.82593</span> |
+  | MY MOBILE HOUSE | <del>178 Toa Payoh Central Toa Payoh Central Singapore 310178, #01-224,  S310178;</del><br>178 Toa Payoh Central Toa Payoh Central Singapore 310178, #01-216,  S310178; | <span title="1.33358025794591,103.84926452128">1.33358, 103.84926</span> |
+  | <del>SG BRIYANI</del><br>NSK INDIAN MUSLIM FOOD (LENGKOK BAHRU) | 55 Lengkok Bahru, ST05,  S151055; | <span title="1.28744981772847,103.81344506122">1.28745, 103.81345</span> |
+  | PEKING VISION-CARE PTE LTD | <del>Bangkit Road, #01-29,  S670260;</del><br>260 Bangkit Road, #01-23,  S670260; | <span title="1.37794056201072,103.773337848764">1.37794, 103.77334</span> |
+  | PRATA PANAS PTE LTD | <del>202, Ang Mo Kio Ave 3,, #01-1690,  S560202;</del><br>122 Ang Mo Kio Ave 3, #01-1745,  S560122; | <del title="1.36844644010937,103.844516260527">1.36845, 103.84452</del><br><span title="1.37018860668947,103.843413231524">1.37019, 103.84341</span> |
+  | <del>YU KANG WELLNESS TCM</del><br>REIKI WELLNESS TCM | 18 Upper Boon Keng Road Boon Keng Ville Singapore 380018, #01-1131,  S380018; | <span title="1.31480351462869,103.872301458156">1.31480, 103.87230</span> |
+  | <del>BEAUTY WELLNESS SKIN CARE NAIL BROW</del><br>RELUXE BEAUTY | 183 Toa Payoh Central Toa Payoh Central Singapore 310183, #01-268,  S310183; | <span title="1.33335596212429,103.848865687447">1.33336, 103.84887</span> |
+  | <del>REUBEN'S WESTERN CUISINE</del><br>ROUX BY REUBEN'S | <del>66 Kallang Bahru,  S330066;</del><br>603 Clementi West Street 1, 01-43,  S120603; | <del title="1.32053917107956,103.86969083666">1.32054, 103.86969</del><br><span title="1.3047886514707,103.767329303088">1.30479, 103.76733</span> |
+  | SHUXIANG MALA | <del>504 Bishan Street 11,  S570504;</del><br>308C Punggol Walk Waterway Terraces I, 01-308,  S823308; | <del title="1.34930004584838,103.848484732399">1.34930, 103.84848</del><br><span title="1.40800694944027,103.899074357998">1.40801, 103.89907</span> |
+  | SOON LEE NOODLES | <del>38A Margaret Drive, #02-32,  S142038;</del><br>48A Tanglin Halt Road, #01-21,  S142038; | <span title="1.29742585102203,103.804710471304">1.29743, 103.80471</span> |
+  | SOON SOON CARROT CAKE | <del>202 Ang Mo Kio Avenue 3, #01-1690,  S560202;</del><br>684 Hougang Ave 8, #01-967,  S560202; | <span title="1.36844644010937,103.844516260527">1.36845, 103.84452</span> |
+  | SRI NADI TRADERS PTE.LTD. | <del>44 Owen Road Hdb-kallang/whampoa Singapore 210044, #01-317,  S210044;</del><br>44 Owen Road Hdb-kallang/whampoa Singapore 210044, #01-315B,  S210044; | <span title="1.31551162976199,103.850377879064">1.31551, 103.85038</span> |
+  | TANJONG PAGAR BEST BLIND MASSAGE SERVICE | <del>1 Tanjong Pagar Plaza Dbs Ntuc Tanjong Pagar Singapore 082001, #02-10,  S082001;</del><br>1 Tanjong Pagar Plaza Dbs Ntuc Tanjong Pagar Singapore 082001, #02-50A,  S082001; | <span title="1.2755961982077,103.842393171342">1.27560, 103.84239</span> |
+  | THE PASTE & TORTIZZA | <del>631 Hougang Avenue 8,  S530631;</del><br>681 Hougang Avenue 8, #01-853,  S530631; | <span title="1.37068822144673,103.881514984012">1.37069, 103.88151</span> |
+  | <del>THE BEAUTY QUEENZ</del><br>THE QUEENZ | <del>183 Toa Payoh Central, #01-300,  S310183;</del><br>186 Toa Payoh Central, #01-438,  S310185; | <del title="1.33335596212429,103.848865687447">1.33336, 103.84887</del><br><span title="1.33272795858038,103.849994231509">1.33273, 103.84999</span> |
+  | TIAN TIAN VEGETABLE STALL | <del>21 Sengkang West Avenue,  S797650;</del><br>21 Sengkang West Avenue, 03-42,  S797650; | <span title="1.39172205939728,103.877039053461">1.39172, 103.87704</span> |
+  | <del>ITIK & CO.</del><br>UNCLE LOR MEE AND PIG ORGAN | <del>Blk 226F Amk Ave 1, #01-697,  S566226;</del><br>340 Ang Mo Kio Ave 1, #01-1697,  S566226; | <span title="1.36664703130241,103.839567160062">1.36665, 103.83957</span> |
+  | <del>INDONESIAN CUISINE</del><br>WARUNG DERMAYU | <del>6 Tanjong Pagar Plaza, #02-49,  S081006;</del><br>6 Tanjong Pagar Plaza, #02-06,  S081006; | <span title="1.27661464758769,103.843167023188">1.27661, 103.84317</span> |
+  | <del>4896 TRADITIONAL HAINANESE CHICKEN RICE. WANTON NOODLE</del><br>WU JI PIG'S ORGAN SOUP | 22 Lorong 7 Toa Payoh, 01-03,  S310022; | <span title="1.33538261333779,103.857003709119">1.33538, 103.85700</span> |
+  | YI JI FRIED KOKKIEN PRAWN MEE | <del>21 Hougang Street 51,  S538719;</del><br>Blk 106 Hougang Ave 1, 01-1239,  S530106; | <del title="1.37924528796406,103.887832026893">1.37925, 103.88783</del><br><span title="1.3537029714401,103.890680792553">1.35370, 103.89068</span> |
+  | <del>FISHBALL NOODLE MIXED MEAT NOODLE@681 HG</del><br>YUN NAN FISHBALL NOODLE | <del>681 Hougang Avenue 8,  S530681;</del><br>347 Ang Mo Kio Ave 3, 01-2150,  S560347; | <del title="1.37297840284804,103.88567915953">1.37298, 103.88568</del><br><span title="1.36733858334098,103.848576334625">1.36734, 103.84858</span> |
+  | <del>ZHEN BU CUO MALA HOTPOT (AMK151)</del><br>ZHEN BU CUO | <del>151 Ang Mo Kio Avenue 5,  S560151;</del><br>681 Hougang Ave 8, 01-853,  S560151; | <span title="1.37671105271454,103.841168190659">1.37671, 103.84117</span> |
+
+  </details>
+
+</details>
+
+<details open><summary>
+
 ## 2026-12-31
 
 </summary>
@@ -501,42 +575,6 @@ Total locations: 25,678 → 25,691
 
 </details>
 
-<details open><summary>
-
-## 2026-12-22
-
-</summary>
-
-Total locations: 25,670 → 25,678
-
-- <details><summary>Added (8)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | CHICKEE DELIGHTS BB632 | 632 Bukit Batok Central,  S650632; | <span title="1.34929895794167,103.750830565891">1.34930, 103.75083</span> |
-  | DEMI GLOW | 803 King George's Avenue Hdb-kallang/whampoa Singapore 200803, #02-164,  S200803; | <span title="1.30811749102335,103.861188606169">1.30812, 103.86119</span> |
-  | ILM SUPERSTATION | 39 Teban Gardens Road Hdb-jurong East Singapore 600039, #01-329,  S600039; | <span title="1.32136881127061,103.742845114726">1.32137, 103.74285</span> |
-  | NOOR HAMARA | 73 Bedok South Avenue 3 Dbs Bedok South Avenue 3 Singapore 460073, #01-466,  S460073; | <span title="1.31983803117222,103.943971359147">1.31984, 103.94397</span> |
-  | PAUWER DIM SUM | 2 Joo Chiat Road,  S420002; | <span title="1.31553964446015,103.898764895693">1.31554, 103.89876</span> |
-  | WARUNG SANTAI | 2 Joo Chiat Road,  S420002; | <span title="1.31553964446015,103.898764895693">1.31554, 103.89876</span> |
-  | ZHONG HUA MIXED VEG RICE | 810 Choa Chu Kang Avenue 7,  S680810; | <span title="1.3740546176425,103.746160942106">1.37405, 103.74616</span> |
-  | ZIYANG FOOD | 45 Boon Keng Road Bestcare Montessori Pte Ltd Singapore 339771, #01-45,  S339771; | <span title="1.317802912199621,103.862373287007">1.31780, 103.86237</span> |
-
-  </details>
-
-- <details><summary>Changed (4)</summary>
-
-  | Name | Address | Coordinates |
-  |---|---|---|
-  | KIINDO GRILL | <del>140 Corporation Drive, ST7,  S610140;</del><br>132 Jalan Bukit Merah, 01-1320,  S160132; | <del title="1.32687382444581,103.723421163741">1.32687, 103.72342</del><br><span title="1.27873808127932,103.828304288385">1.27874, 103.82830</span> |
-  | <del>GOOD LUCK PROVISION SHOP (264 SERANGOON)</del><br>SIANG CHUA PTE LTD (264 SERANGOON) | 264 Serangoon Central Braddell Heights Community Hub Singapore 550264, #01-219,  S550264; | <span title="1.35246730993198,103.872102766359">1.35247, 103.87210</span> |
-  | <del>SIANG CHUA</del><br>SIANG CHUA PTE LTD (37 CIRCUIT ROAD) | 37 Circuit Road Brighton Connection Student Care Centre Singapore 370037, #01-405,  S370037; | <span title="1.32817782909926,103.88647835429">1.32818, 103.88648</span> |
-  | <del>WHAMPAO SOYA BEAN(OLD AIRPORT ROAD)</del><br>WHAMPOA SOYA BEAN(OLD AIRPORT ROAD) | 51 Old Airport Road, #01-68,  S390051; | <span title="1.3082518471287,103.88580870609">1.30825, 103.88581</span> |
-
-  </details>
-
-</details>
-
 <!-- CHANGELOG_ENTRIES_END -->
 
 ## Archive
@@ -544,4 +582,5 @@ Total locations: 25,670 → 25,678
 <!-- CHANGELOG_ARCHIVE_START -->
 - **2025**: [July](changelog/2025-07.md) · [August](changelog/2025-08.md) · [September](changelog/2025-09.md) · [October](changelog/2025-10.md) · [November](changelog/2025-11.md) · [December](changelog/2025-12.md)
 - **2026**: [January](changelog/2026-01.md) · [February](changelog/2026-02.md) · [March](changelog/2026-03.md) · [April](changelog/2026-04.md) · [May](changelog/2026-05.md) · [June](changelog/2026-06.md) · [July](changelog/2026-07.md) · [August](changelog/2026-08.md) · [September](changelog/2026-09.md) · [October](changelog/2026-10.md) · [November](changelog/2026-11.md) · [December](changelog/2026-12.md)
+- **2027**: [January](changelog/2027-01.md)
 <!-- CHANGELOG_ARCHIVE_END -->

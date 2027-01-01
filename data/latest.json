@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "31 Dec 2026",
+  "lastUpdated": "01 Jan 2027",
   "locations": [
     {
       "id": "merchant_dc06fa4b-0839-445a-8725-8e4328e52407",
@@ -16402,26 +16402,6 @@
       "lastResetDate": "2025-07-31"
     },
     {
-      "id": "merchant_c797df2f-4bb1-46e6-a443-87b53562c1ae",
-      "entityId": "merchant_c797df2f-4bb1-46e6-a443-87b53562c1ae",
-      "name": "4896 TRADITIONAL HAINANESE CHICKEN RICE. WANTON NOODLE",
-      "address": "22 Lorong 7 Toa Payoh, 01-03,  S310022;",
-      "postalCode": "310022",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.33538261333779,
-      "LON": 103.857003709119,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-07-14"
-    },
-    {
       "id": "merchant_bfbdd29c-282f-4ade-847e-1e9ddcd6eb95",
       "entityId": "merchant_bfbdd29c-282f-4ade-847e-1e9ddcd6eb95",
       "name": "49 DENMARK SEAFOOD",
@@ -20040,26 +20020,6 @@
         }
       },
       "lastResetDate": "2025-12-03"
-    },
-    {
-      "id": "merchant_bccb4346-ea90-4d6d-912d-549d866cd150",
-      "entityId": "merchant_bccb4346-ea90-4d6d-912d-549d866cd150",
-      "name": "69 STEAM FISH",
-      "address": "724 Ang Mo Kio Avenue 6, #01-11,  S560724;",
-      "postalCode": "560724",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.37217258545171,
-      "LON": 103.846510310202,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2025-05-19"
     },
     {
       "id": "merchant_866773c3-05e5-4064-8cc2-c3ecf88bac5e",
@@ -56305,7 +56265,7 @@
       "id": "merchant_805adf2c-de02-4093-8a41-71aaf4caa863",
       "entityId": "merchant_805adf2c-de02-4093-8a41-71aaf4caa863",
       "name": "BA FANG JAPANESE & KOREAN CUISINE",
-      "address": "724 Amk Ave 6, #01-15,  S560724;",
+      "address": "724 Ang Mo Kio Ave 6, #01-34,  S560724;",
       "postalCode": "560724",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.37217258545171,
@@ -56319,7 +56279,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-02-25"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_96708ce1-387b-442b-9ac6-c0dd4e05007e",
@@ -57500,6 +57460,26 @@
         }
       },
       "lastResetDate": "2026-10-12"
+    },
+    {
+      "id": "merchant_05edfbe8-c6b5-4d5e-80c6-676723f97c79",
+      "entityId": "merchant_05edfbe8-c6b5-4d5e-80c6-676723f97c79",
+      "name": "BAK KUT TEH",
+      "address": "1 Kadayanallur Street, #01-22,  S069184;",
+      "postalCode": "069184",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.28033142727315,
+      "LON": 103.844747227479,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_309691dd-2ba6-4e31-b289-b57a9456c8dc",
@@ -59700,26 +59680,6 @@
         }
       },
       "lastResetDate": "2022-01-28"
-    },
-    {
-      "id": "merchant_5f6c86c8-4e45-4887-a138-f579f4f1f157",
-      "entityId": "merchant_5f6c86c8-4e45-4887-a138-f579f4f1f157",
-      "name": "BAN MIAN (JOO SENG)",
-      "address": "1 Upper Aljunied Lane, ST6,  S360001;",
-      "postalCode": "360001",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.33429242412799,
-      "LON": 103.878746207181,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_bc69faec-897b-4624-a571-e78104a36b5b",
@@ -64602,26 +64562,6 @@
       "lastResetDate": "2024-02-26"
     },
     {
-      "id": "merchant_a4fe8b2c-b03b-464a-baef-a06877338496",
-      "entityId": "merchant_a4fe8b2c-b03b-464a-baef-a06877338496",
-      "name": "BEAUTY WELLNESS SKIN CARE NAIL BROW",
-      "address": "183 Toa Payoh Central Toa Payoh Central Singapore 310183, #01-268,  S310183;",
-      "postalCode": "310183",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.33335596212429,
-      "LON": 103.848865687447,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2024-08-28"
-    },
-    {
       "id": "merchant_245016b6-8318-48c8-b342-bbe9f99d94f7",
       "entityId": "merchant_245016b6-8318-48c8-b342-bbe9f99d94f7",
       "name": "BEAUTY YAN ( 205 BEDOK NORTH)",
@@ -65125,7 +65065,7 @@
       "id": "merchant_3afd1aac-d760-4923-860e-0a6b812db778",
       "entityId": "merchant_3afd1aac-d760-4923-860e-0a6b812db778",
       "name": "BEDOK KWAY CHAP",
-      "address": "17 Upper Boon Keng Road, #01-83,  S380017;",
+      "address": "17 Upper Boon Keng Road, #01-55,  S380017;",
       "postalCode": "380017",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.31502841514731,
@@ -65139,7 +65079,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-11-13"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_fb7b69dd-6403-4255-b4f1-f805cffad178",
@@ -66260,6 +66200,26 @@
         }
       },
       "lastResetDate": "2025-03-24"
+    },
+    {
+      "id": "merchant_7bf5a11f-a43c-45d8-8f35-00661f0792f7",
+      "entityId": "merchant_7bf5a11f-a43c-45d8-8f35-00661f0792f7",
+      "name": "BEIJING TONGREN WELLNESS",
+      "address": "186 Toa Payoh Central Toa Payoh Central Singapore 310186, #01-430,  S310186;",
+      "postalCode": "310186",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3326539531256,
+      "LON": 103.85021164455,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_6c82a4ba-e929-46b6-a2c0-4895d00d949d",
@@ -68400,6 +68360,26 @@
         }
       },
       "lastResetDate": "2024-07-23"
+    },
+    {
+      "id": "merchant_79f200b7-c2ab-44f9-82b3-8f51bdb15ce0",
+      "entityId": "merchant_79f200b7-c2ab-44f9-82b3-8f51bdb15ce0",
+      "name": "BEST SG DURIAN PTE LTD",
+      "address": "117 Commonwealth Drive Hdb-queenstown Singapore 140117, #01-721,  S140117;",
+      "postalCode": "140117",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.30659245003577,
+      "LON": 103.800270024799,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-31"
     },
     {
       "id": "merchant_303510af-c8a9-4c2b-82a7-6e41f8313f6e",
@@ -77345,11 +77325,11 @@
       "id": "merchant_7dfbb8a5-8fad-4972-9639-ccf0252294ad",
       "entityId": "merchant_7dfbb8a5-8fad-4972-9639-ccf0252294ad",
       "name": "BROTH & CHOP",
-      "address": "24 Sin Ming Road,  S570024;",
-      "postalCode": "570024",
+      "address": "122 Ang Mo Kio Ave 3, 1-1745,  S560122;",
+      "postalCode": "560122",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.35518696986305,
-      "LON": 103.836337992513,
+      "LAT": 1.37018860668947,
+      "LON": 103.843413231524,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -77359,7 +77339,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-06-19"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_06a17c97-bc35-460c-85f5-7f8d52f9e00e",
@@ -77620,6 +77600,26 @@
         }
       },
       "lastResetDate": "2026-11-12"
+    },
+    {
+      "id": "merchant_faae2ffb-8337-404c-a41d-57416d1df5fb",
+      "entityId": "merchant_faae2ffb-8337-404c-a41d-57416d1df5fb",
+      "name": "BT HO SWEE LOR MEE",
+      "address": "6 Jalan Bukit Merah, #01-40,  S150006;",
+      "postalCode": "150006",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.28688297261475,
+      "LON": 103.808131274161,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_8ec60197-3c47-4617-b2ce-a3547fe30aa4",
@@ -81485,7 +81485,7 @@
       "id": "merchant_fcd374f6-347b-41a7-adfa-0ee355c9083b",
       "entityId": "merchant_fcd374f6-347b-41a7-adfa-0ee355c9083b",
       "name": "CAREHUB @ SIMS",
-      "address": "53 Sims Place Ocbc Sims Place Singapore 380053, #01-170,  S380053;",
+      "address": "53 Sims Place, #01-174,  S380053;",
       "postalCode": "380053",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.31782374680828,
@@ -81499,7 +81499,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-04-14"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_a969325f-de82-43e9-940d-ccf983504f78",
@@ -85659,7 +85659,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-12-11"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_c5a6ea55-f5db-449e-bdc5-ca4a289eaece",
@@ -95525,11 +95525,11 @@
       "id": "merchant_9d77794e-3c81-46a3-8e48-829faa4ab6bd",
       "entityId": "merchant_9d77794e-3c81-46a3-8e48-829faa4ab6bd",
       "name": "CHOK DEE THAI KITCHEN",
-      "address": "133 Ang Mo Kio Avenue 3,  S560133;",
-      "postalCode": "560133",
+      "address": "107 Ang Mo Kio Ave 4, 01-138,  S560107;",
+      "postalCode": "560107",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.37113968605234,
-      "LON": 103.842644163241,
+      "LAT": 1.37138400081003,
+      "LON": 103.837381409794,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -95539,7 +95539,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-06-08"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_0f84e91b-c773-4f9b-b772-203c455f087e",
@@ -117642,6 +117642,26 @@
       "lastResetDate": "2024-03-12"
     },
     {
+      "id": "merchant_3882b9cc-e075-454d-b187-8cb14d5e6fed",
+      "entityId": "merchant_3882b9cc-e075-454d-b187-8cb14d5e6fed",
+      "name": "DING FENG CAI FAN - 432A",
+      "address": "432A Bukit Batok West Avenue 8, #01-01,  S651432;",
+      "postalCode": "651432",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.36039110471783,
+      "LON": 103.74300432438,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-31"
+    },
+    {
       "id": "merchant_e82660af-407b-4bf5-b5d7-bea7b369bc23",
       "entityId": "merchant_e82660af-407b-4bf5-b5d7-bea7b369bc23",
       "name": "DING FENG FISHBALL MINCED MEAT NOODLE",
@@ -118100,26 +118120,6 @@
         }
       },
       "lastResetDate": "2025-05-28"
-    },
-    {
-      "id": "merchant_e920cfb2-f8ff-4713-a8a7-ac6a313a83f5",
-      "entityId": "merchant_e920cfb2-f8ff-4713-a8a7-ac6a313a83f5",
-      "name": "DING FENG TEOCHEW NOODLE (23 HOUGANG AVE 3)",
-      "address": "23 Hougang Ave 3, #01-277,  S530023;",
-      "postalCode": "530023",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.36485740076853,
-      "LON": 103.890728400886,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2025-05-08"
     },
     {
       "id": "merchant_d4843a87-37af-4d09-93b7-f3decf9e4978",
@@ -119240,26 +119240,6 @@
         }
       },
       "lastResetDate": "2024-01-17"
-    },
-    {
-      "id": "merchant_05edfbe8-c6b5-4d5e-80c6-676723f97c79",
-      "entityId": "merchant_05edfbe8-c6b5-4d5e-80c6-676723f97c79",
-      "name": "DING XIANG",
-      "address": "1 Kadayanallur Street, #01-22,  S069184;",
-      "postalCode": "069184",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.28033142727315,
-      "LON": 103.844747227479,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-10-30"
     },
     {
       "id": "merchant_a308b5d9-8b85-498c-833b-df44d8ffcc7f",
@@ -145322,26 +145302,6 @@
       "lastResetDate": "2022-01-27"
     },
     {
-      "id": "merchant_7bf5a11f-a43c-45d8-8f35-00661f0792f7",
-      "entityId": "merchant_7bf5a11f-a43c-45d8-8f35-00661f0792f7",
-      "name": "FEEL 5",
-      "address": "186 Toa Payoh Central Toa Payoh Central Singapore 310186, #01-430,  S310186;",
-      "postalCode": "310186",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.3326539531256,
-      "LON": 103.85021164455,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-09-23"
-    },
-    {
       "id": "merchant_7f537d9f-394a-4466-b085-e941931ac7c0",
       "entityId": "merchant_7f537d9f-394a-4466-b085-e941931ac7c0",
       "name": "FEI ER FASHION",
@@ -148082,6 +148042,26 @@
       "lastResetDate": "2025-06-05"
     },
     {
+      "id": "merchant_e920cfb2-f8ff-4713-a8a7-ac6a313a83f5",
+      "entityId": "merchant_e920cfb2-f8ff-4713-a8a7-ac6a313a83f5",
+      "name": "FISH SOUP",
+      "address": "23 Hougang Ave 3, #01-277,  S530023;",
+      "postalCode": "530023",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.36485740076853,
+      "LON": 103.890728400886,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_95b45b29-86e8-42ee-b3ce-d891e5543210",
       "entityId": "merchant_95b45b29-86e8-42ee-b3ce-d891e5543210",
       "name": "FISH SOUP",
@@ -148505,7 +148485,7 @@
       "id": "merchant_fa2b86ad-05a8-436d-8431-15a8581b6a4d",
       "entityId": "merchant_fa2b86ad-05a8-436d-8431-15a8581b6a4d",
       "name": "FISH STALL",
-      "address": "409 Ang Mo Kio Ave 10, #01-105,  S560409;",
+      "address": "409 Ang Mo Kio Ave 10, #01-106,  S560409;",
       "postalCode": "560409",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.36272174657669,
@@ -148519,7 +148499,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-04-21"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_eaa00174-a7d6-4a25-8b9f-f6dc6006eb4e",
@@ -148980,26 +148960,6 @@
         }
       },
       "lastResetDate": "2025-07-18"
-    },
-    {
-      "id": "merchant_18249736-a836-449a-a032-c4543f5a4132",
-      "entityId": "merchant_18249736-a836-449a-a032-c4543f5a4132",
-      "name": "FISHBALL NOODLE MIXED MEAT NOODLE@681 HG",
-      "address": "681 Hougang Avenue 8,  S530681;",
-      "postalCode": "530681",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.37297840284804,
-      "LON": 103.88567915953,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2024-12-02"
     },
     {
       "id": "merchant_99903132-ccc1-4024-8994-7b230c88b99d",
@@ -151800,6 +151760,26 @@
         }
       },
       "lastResetDate": "2022-01-25"
+    },
+    {
+      "id": "merchant_dea25a73-4408-465c-9263-4fd0f007fa77",
+      "entityId": "merchant_dea25a73-4408-465c-9263-4fd0f007fa77",
+      "name": "FONG HUP KK 73",
+      "address": "73 Lorong 4 Toa Payoh, #01-611,  S310073;",
+      "postalCode": "310073",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33432001132262,
+      "LON": 103.851714329027,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_e7bc9b13-f7ad-4463-b8b5-75b117cae8bd",
@@ -161964,12 +161944,12 @@
     {
       "id": "merchant_0a7c79c2-54d9-4eaa-8166-51acc617e124",
       "entityId": "merchant_0a7c79c2-54d9-4eaa-8166-51acc617e124",
-      "name": "FU YUAN FOOT TREATMENT (TPY 70)",
-      "address": "70 Lorong 4 Toa Payoh Toa Payoh Vista Singapore 310070, #01-345,  S310070;",
-      "postalCode": "310070",
+      "name": "FU YUAN FOOT TREATMENT (TPY 116)",
+      "address": "116 Lorong 2 Toa Payoh, #01-170,  S310114;",
+      "postalCode": "310114",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.33444874946936,
-      "LON": 103.852333287558,
+      "LAT": 1.340940347924619,
+      "LON": 103.844305919348,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -161979,7 +161959,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-05-27"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_5798d33e-a4dc-4136-b386-2e5d561eee02",
@@ -167645,7 +167625,7 @@
       "id": "merchant_6c8ecde1-50b8-46df-adf7-864c848c24ec",
       "entityId": "merchant_6c8ecde1-50b8-46df-adf7-864c848c24ec",
       "name": "GIMEE FACE 46",
-      "address": "46 Holland Drive, ST5,  S270046;",
+      "address": "46 Holland Drive, 01-75,  S270046;",
       "postalCode": "270046",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.30878949399241,
@@ -167659,7 +167639,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-08-19"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_2d69e3fd-2781-4b9c-950e-1f4281b2484a",
@@ -172205,7 +172185,7 @@
       "id": "merchant_29d6013b-3e5b-42e2-a436-f72e63ea4376",
       "entityId": "merchant_29d6013b-3e5b-42e2-a436-f72e63ea4376",
       "name": "GOURMET EATVENTURE",
-      "address": "Kallang Bahru, #01-505,  S330066;",
+      "address": "66 Kallang Bahru, #01-525,  S330066;",
       "postalCode": "330066",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.32053917107956,
@@ -172219,7 +172199,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2022-07-13"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_7b739321-138e-486d-9b72-ab3cfa359c8e",
@@ -189162,6 +189142,26 @@
       "lastResetDate": "2021-11-02"
     },
     {
+      "id": "merchant_08b0d53b-0cd3-42f0-9e2d-2c61ff0a3a7b",
+      "entityId": "merchant_08b0d53b-0cd3-42f0-9e2d-2c61ff0a3a7b",
+      "name": "HAVEN HEALTHCARE BB636",
+      "address": "636 Bukit Batok Central Singapore 650636, #01-06,  S650636;",
+      "postalCode": "650636",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.34963274181583,
+      "LON": 103.751825709646,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-31"
+    },
+    {
       "id": "merchant_73776a08-a4cc-4716-acd7-ae0652e2be8a",
       "entityId": "merchant_73776a08-a4cc-4716-acd7-ae0652e2be8a",
       "name": "HAWA",
@@ -189760,6 +189760,26 @@
         }
       },
       "lastResetDate": "2021-12-22"
+    },
+    {
+      "id": "merchant_399955ca-113c-4fee-b1d0-2a3ca2b37996",
+      "entityId": "merchant_399955ca-113c-4fee-b1d0-2a3ca2b37996",
+      "name": "HE JI HAINANESE CHICKEN RICE",
+      "address": "78C Toa Payoh Central,  S313078;",
+      "postalCode": "313078",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3344922010528,
+      "LON": 103.849799119942,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_949f0378-c8e8-447f-bd49-438b3d604d00",
@@ -192922,26 +192942,6 @@
       "lastResetDate": "2021-12-08"
     },
     {
-      "id": "merchant_faae2ffb-8337-404c-a41d-57416d1df5fb",
-      "entityId": "merchant_faae2ffb-8337-404c-a41d-57416d1df5fb",
-      "name": "HELLO STEAM FISH (ABC)",
-      "address": "6 Jalan Bukit Merah, #01-40,  S150006;",
-      "postalCode": "150006",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.28688297261475,
-      "LON": 103.808131274161,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-03-05"
-    },
-    {
       "id": "merchant_8d68f14d-8ef3-4719-bdc3-67deacd10d03",
       "entityId": "merchant_8d68f14d-8ef3-4719-bdc3-67deacd10d03",
       "name": "HELLO STEAM FISH (MARGARET DRIVE)",
@@ -195779,7 +195779,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-12-11"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_354d9d09-9802-4be0-8dc0-9d2b0fe208bb",
@@ -199819,7 +199819,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-12-11"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_d2b98670-0cb5-458c-93be-32d80b6560ff",
@@ -201240,6 +201240,26 @@
         }
       },
       "lastResetDate": "2022-06-14"
+    },
+    {
+      "id": "merchant_c9ae1ad6-6af2-462e-9f1a-6d5a782271db",
+      "entityId": "merchant_c9ae1ad6-6af2-462e-9f1a-6d5a782271db",
+      "name": "HOKKIEN FRIED PRAWN MEE",
+      "address": "210 Toa Payoh Lorong 8, #01-19,  S310210;",
+      "postalCode": "310210",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.34021600857625,
+      "LON": 103.85487256444,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_edf8efb3-b1ac-4ed9-b204-1d60a051e4f5",
@@ -205422,6 +205442,26 @@
       "lastResetDate": "2026-07-27"
     },
     {
+      "id": "merchant_bccb4346-ea90-4d6d-912d-549d866cd150",
+      "entityId": "merchant_bccb4346-ea90-4d6d-912d-549d866cd150",
+      "name": "HONG LIM CURRY PUFF (AMK 724)",
+      "address": "724 Ang Mo Kio Avenue 6, #01-11,  S560724;",
+      "postalCode": "560724",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.37217258545171,
+      "LON": 103.846510310202,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_3a4cfae9-3ec5-4777-ba02-e09703ec1e08",
       "entityId": "merchant_3a4cfae9-3ec5-4777-ba02-e09703ec1e08",
       "name": "HONG LIM CURRY PUFF (AMOY STREET FOOD CENTRE)",
@@ -205620,6 +205660,26 @@
         }
       },
       "lastResetDate": "2026-11-24"
+    },
+    {
+      "id": "merchant_2f63bf15-18af-4399-91a6-e146a328d8db",
+      "entityId": "merchant_2f63bf15-18af-4399-91a6-e146a328d8db",
+      "name": "HONG LIM CURRY PUFF @ ALBERT CTR",
+      "address": "270 Queen Street, #01-108,  S180270;",
+      "postalCode": "180270",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.30110201573423,
+      "LON": 103.854115779087,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_cc734714-6464-4a1e-9b2c-da32b731e533",
@@ -218962,26 +219022,6 @@
       "lastResetDate": "2025-07-11"
     },
     {
-      "id": "merchant_6d0ff09e-ee30-4f45-a93c-5b9550c760f9",
-      "entityId": "merchant_6d0ff09e-ee30-4f45-a93c-5b9550c760f9",
-      "name": "INDONESIAN CUISINE",
-      "address": "6 Tanjong Pagar Plaza, #02-49,  S081006;",
-      "postalCode": "081006",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.27661464758769,
-      "LON": 103.843167023188,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-02-05"
-    },
-    {
       "id": "merchant_5d178d31-4466-4265-b639-0391d3a9ee97",
       "entityId": "merchant_5d178d31-4466-4265-b639-0391d3a9ee97",
       "name": "INDONESIAN FOOD HOUSE",
@@ -221960,26 +222000,6 @@
         }
       },
       "lastResetDate": "2025-06-24"
-    },
-    {
-      "id": "merchant_8a26543f-45c5-4c41-a7d2-62c25a3b2389",
-      "entityId": "merchant_8a26543f-45c5-4c41-a7d2-62c25a3b2389",
-      "name": "ITIK & CO.",
-      "address": "Blk 226F Amk Ave 1, #01-697,  S566226;",
-      "postalCode": "566226",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.36664703130241,
-      "LON": 103.839567160062,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-09-04"
     },
     {
       "id": "merchant_dc60d796-708c-4943-a5fd-83f910e8ea72",
@@ -237742,6 +237762,26 @@
       "lastResetDate": "2022-02-08"
     },
     {
+      "id": "merchant_5f6c86c8-4e45-4887-a138-f579f4f1f157",
+      "entityId": "merchant_5f6c86c8-4e45-4887-a138-f579f4f1f157",
+      "name": "JOOSENG BAN MIAN",
+      "address": "1 Upper Aljunied Lane, ST6,  S360001;",
+      "postalCode": "360001",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33429242412799,
+      "LON": 103.878746207181,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_de829fd5-d4ac-43e2-a46b-64002ca104e1",
       "entityId": "merchant_de829fd5-d4ac-43e2-a46b-64002ca104e1",
       "name": "JOSEPHINE FASHION",
@@ -238040,6 +238080,26 @@
         }
       },
       "lastResetDate": "2026-05-11"
+    },
+    {
+      "id": "merchant_af13a403-f135-4a23-b3cf-715c189db12d",
+      "entityId": "merchant_af13a403-f135-4a23-b3cf-715c189db12d",
+      "name": "JOY KITCHEN",
+      "address": "257 Jalan Kayu Jalan Kayu Estate Singapore 799485, #B1-01,  S799485;",
+      "postalCode": "799485",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.39679670166129,
+      "LON": 103.872882459397,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_15231ae4-df42-48b6-8d6c-2841a2dff61c",
@@ -241979,7 +242039,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-01-19"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_4059c263-89d7-402b-b6fa-22306541f515",
@@ -252322,6 +252382,26 @@
       "lastResetDate": "2021-11-12"
     },
     {
+      "id": "merchant_0bcd2592-4731-4be2-a573-fff83dc43a12",
+      "entityId": "merchant_0bcd2592-4731-4be2-a573-fff83dc43a12",
+      "name": "KIM'S CURRY HAINAN",
+      "address": "6 Jalan Bukit Merah, #01-142,  S150006;",
+      "postalCode": "150006",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.28688297261475,
+      "LON": 103.808131274161,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_39ae571a-cb6a-4f0c-b4d4-8134e17ee358",
       "entityId": "merchant_39ae571a-cb6a-4f0c-b4d4-8134e17ee358",
       "name": "KIM'S PLACE SEAFOOD RESTURANT PTE LTD",
@@ -257880,26 +257960,6 @@
         }
       },
       "lastResetDate": "2026-09-04"
-    },
-    {
-      "id": "merchant_399955ca-113c-4fee-b1d0-2a3ca2b37996",
-      "entityId": "merchant_399955ca-113c-4fee-b1d0-2a3ca2b37996",
-      "name": "KK ROASTED DELIGHT",
-      "address": "78C Toa Payoh Central,  S313078;",
-      "postalCode": "313078",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.3344922010528,
-      "LON": 103.849799119942,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-03-31"
     },
     {
       "id": "merchant_708d046a-e8d4-4530-8993-90abd0571ded",
@@ -281702,6 +281762,26 @@
       "lastResetDate": "2023-01-12"
     },
     {
+      "id": "merchant_52f4d652-e83c-47ac-9221-afda00cd2a66",
+      "entityId": "merchant_52f4d652-e83c-47ac-9221-afda00cd2a66",
+      "name": "LITTLE SWAN BEAUTY",
+      "address": "185 Toa Payoh Central Toa Payoh Central Singapore 310185, #01-344,  S310185;",
+      "postalCode": "310185",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33272795858038,
+      "LON": 103.849994231509,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_0b5e8cb9-dc36-4ec9-b906-15effa32994f",
       "entityId": "merchant_0b5e8cb9-dc36-4ec9-b906-15effa32994f",
       "name": "LITTLE TAIWAN STORE",
@@ -283065,7 +283145,7 @@
       "id": "merchant_788f0738-cb90-4365-8d20-99ec3bd3a953",
       "entityId": "merchant_788f0738-cb90-4365-8d20-99ec3bd3a953",
       "name": "LONG CHENG BAKERY",
-      "address": "Ang Mo Kio Avenue 4, #01-582,  S560157;",
+      "address": "157 Ang Mo Kio Avenue 4, #01-576,  S560157;",
       "postalCode": "560157",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.37530562109722,
@@ -283079,7 +283159,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2022-07-28"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_22e47ed7-a940-4ac2-880e-6074d2883820",
@@ -292940,6 +293020,26 @@
         }
       },
       "lastResetDate": "2021-10-22"
+    },
+    {
+      "id": "merchant_c5446498-4a59-4a30-b700-51fcc9132038",
+      "entityId": "merchant_c5446498-4a59-4a30-b700-51fcc9132038",
+      "name": "MANDY CLOSET",
+      "address": "Ang Mo Kio Avenue 4, #01-536,  S560159;",
+      "postalCode": "560159",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.37479893193043,
+      "LON": 103.839858129785,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_5131057b-1644-4b51-9ba2-794be9380c2c",
@@ -305504,8 +305604,8 @@
     {
       "id": "merchant_7f903482-a985-437d-a9ba-39d433620301",
       "entityId": "merchant_7f903482-a985-437d-a9ba-39d433620301",
-      "name": "MING XING FISHBALL MINCED MEAT NOODLE",
-      "address": "112 Bukit Purmei Road, #01-221,  S090112;",
+      "name": "MING XING YONG TAU FOO",
+      "address": "115 Bukit Merah View, #01-50,  S090112;",
       "postalCode": "090112",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.27452852560807,
@@ -305519,7 +305619,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2022-01-27"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_d2bf377b-d880-469f-8588-68135ca3d5d5",
@@ -316865,7 +316965,7 @@
       "id": "merchant_e5fff6b2-9781-42fd-9271-783c0ee3f9ab",
       "entityId": "merchant_e5fff6b2-9781-42fd-9271-783c0ee3f9ab",
       "name": "MY MOBILE HOUSE",
-      "address": "178 Toa Payoh Central Toa Payoh Central Singapore 310178, #01-224,  S310178;",
+      "address": "178 Toa Payoh Central Toa Payoh Central Singapore 310178, #01-216,  S310178;",
       "postalCode": "310178",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.33358025794591,
@@ -316879,7 +316979,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2024-01-22"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_e0ddc38c-9e46-4a47-b75a-bd74633ad833",
@@ -330240,6 +330340,26 @@
         }
       },
       "lastResetDate": "2022-06-09"
+    },
+    {
+      "id": "merchant_fc8ab0a9-0ad6-47f8-b404-b2be1e92d8ed",
+      "entityId": "merchant_fc8ab0a9-0ad6-47f8-b404-b2be1e92d8ed",
+      "name": "NSK INDIAN MUSLIM FOOD (LENGKOK BAHRU)",
+      "address": "55 Lengkok Bahru, ST05,  S151055;",
+      "postalCode": "151055",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.28744981772847,
+      "LON": 103.81344506122,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_a43b6e1d-89e9-4025-9ecc-a5700e43624f",
@@ -343925,7 +344045,7 @@
       "id": "merchant_fcf953bf-a67f-4a0a-97f6-63d6218ef9ba",
       "entityId": "merchant_fcf953bf-a67f-4a0a-97f6-63d6218ef9ba",
       "name": "PEKING VISION-CARE PTE LTD",
-      "address": "Bangkit Road, #01-29,  S670260;",
+      "address": "260 Bangkit Road, #01-23,  S670260;",
       "postalCode": "670260",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.37794056201072,
@@ -343939,7 +344059,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2021-11-18"
+      "lastResetDate": "2026-12-31"
     },
     {
       "id": "merchant_01ac8555-6079-442f-b8de-8899b066523f",
@@ -352905,11 +353025,11 @@
       "id": "merchant_8c5839ab-bc58-4fc8-96f6-d5acbf3118a7",
       "entityId": "merchant_8c5839ab-bc58-4fc8-96f6-d5acbf3118a7",
       "name": "PRATA PANAS PTE LTD",
-      "address": "202, Ang Mo Kio Ave 3,, #01-1690,  S560202;",
-      "postalCode": "560202",
+      "address": "122 Ang Mo Kio Ave 3, #01-1745,  S560122;",
+      "postalCode": "560122",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.36844644010937,
-      "LON": 103.844516260527,
+      "LAT": 1.37018860668947,
+      "LON": 103.843413231524,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -352919,7 +353039,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-01-09"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_a04aa033-d2f7-4b55-8128-0512d9bebcd6",
@@ -353100,26 +353220,6 @@
         }
       },
       "lastResetDate": "2026-03-04"
-    },
-    {
-      "id": "merchant_2f63bf15-18af-4399-91a6-e146a328d8db",
-      "entityId": "merchant_2f63bf15-18af-4399-91a6-e146a328d8db",
-      "name": "PRAWNS NOODLE",
-      "address": "270 Queen Street, #01-108,  S180270;",
-      "postalCode": "180270",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.30110201573423,
-      "LON": 103.854115779087,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-11-24"
     },
     {
       "id": "merchant_4f835fd1-7a5e-48bf-b7d3-7bc610827e4d",
@@ -364882,6 +364982,26 @@
       "lastResetDate": "2026-07-01"
     },
     {
+      "id": "merchant_461d02dc-f813-44b6-9351-40d1f02d4676",
+      "entityId": "merchant_461d02dc-f813-44b6-9351-40d1f02d4676",
+      "name": "REIKI WELLNESS TCM",
+      "address": "18 Upper Boon Keng Road Boon Keng Ville Singapore 380018, #01-1131,  S380018;",
+      "postalCode": "380018",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.31480351462869,
+      "LON": 103.872301458156,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_fee9632f-fade-4afa-96cb-85501416cb74",
       "entityId": "merchant_fee9632f-fade-4afa-96cb-85501416cb74",
       "name": "REIWA SOBA",
@@ -365140,6 +365260,26 @@
         }
       },
       "lastResetDate": "2025-02-24"
+    },
+    {
+      "id": "merchant_a4fe8b2c-b03b-464a-baef-a06877338496",
+      "entityId": "merchant_a4fe8b2c-b03b-464a-baef-a06877338496",
+      "name": "RELUXE BEAUTY",
+      "address": "183 Toa Payoh Central Toa Payoh Central Singapore 310183, #01-268,  S310183;",
+      "postalCode": "310183",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33335596212429,
+      "LON": 103.848865687447,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_7ea6b3e9-9141-46cf-8567-20f86db60e75",
@@ -365960,26 +366100,6 @@
         }
       },
       "lastResetDate": "2025-08-27"
-    },
-    {
-      "id": "merchant_81e415f8-92c5-420a-9cc9-4f6f5810dc15",
-      "entityId": "merchant_81e415f8-92c5-420a-9cc9-4f6f5810dc15",
-      "name": "REUBEN'S WESTERN CUISINE",
-      "address": "66 Kallang Bahru,  S330066;",
-      "postalCode": "330066",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.32053917107956,
-      "LON": 103.86969083666,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-08-13"
     },
     {
       "id": "merchant_66ef59c5-94b0-4755-84a4-57755649404b",
@@ -371100,6 +371220,26 @@
         }
       },
       "lastResetDate": "2024-01-18"
+    },
+    {
+      "id": "merchant_81e415f8-92c5-420a-9cc9-4f6f5810dc15",
+      "entityId": "merchant_81e415f8-92c5-420a-9cc9-4f6f5810dc15",
+      "name": "ROUX BY REUBEN'S",
+      "address": "603 Clementi West Street 1, 01-43,  S120603;",
+      "postalCode": "120603",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.3047886514707,
+      "LON": 103.767329303088,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_d0c9c553-7832-41a2-b0d7-a98741074b11",
@@ -378000,26 +378140,6 @@
         }
       },
       "lastResetDate": "2026-12-30"
-    },
-    {
-      "id": "merchant_dea25a73-4408-465c-9263-4fd0f007fa77",
-      "entityId": "merchant_dea25a73-4408-465c-9263-4fd0f007fa77",
-      "name": "SAN HUP 73",
-      "address": "73 Lorong 4 Toa Payoh, #01-611,  S310073;",
-      "postalCode": "310073",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.33432001132262,
-      "LON": 103.851714329027,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2022-01-28"
     },
     {
       "id": "merchant_7c89162c-4067-4537-afe1-f9e4172ecb08",
@@ -385720,26 +385840,6 @@
         }
       },
       "lastResetDate": "2022-02-03"
-    },
-    {
-      "id": "merchant_fc8ab0a9-0ad6-47f8-b404-b2be1e92d8ed",
-      "entityId": "merchant_fc8ab0a9-0ad6-47f8-b404-b2be1e92d8ed",
-      "name": "SG BRIYANI",
-      "address": "55 Lengkok Bahru, ST05,  S151055;",
-      "postalCode": "151055",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.28744981772847,
-      "LON": 103.81344506122,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-07-27"
     },
     {
       "id": "merchant_df379d79-be5c-43db-be02-406bbfb92b28",
@@ -393725,11 +393825,11 @@
       "id": "merchant_4588b6a7-baef-4e33-8136-d33e0a670191",
       "entityId": "merchant_4588b6a7-baef-4e33-8136-d33e0a670191",
       "name": "SHUXIANG MALA",
-      "address": "504 Bishan Street 11,  S570504;",
-      "postalCode": "570504",
+      "address": "308C Punggol Walk Waterway Terraces I, 01-308,  S823308;",
+      "postalCode": "823308",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.34930004584838,
-      "LON": 103.848484732399,
+      "LAT": 1.40800694944027,
+      "LON": 103.899074357998,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -393739,7 +393839,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2024-12-17"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_a21ef092-7dd4-45da-abec-934bb8e5c3c0",
@@ -402302,26 +402402,6 @@
       "lastResetDate": "2025-07-08"
     },
     {
-      "id": "merchant_52f4d652-e83c-47ac-9221-afda00cd2a66",
-      "entityId": "merchant_52f4d652-e83c-47ac-9221-afda00cd2a66",
-      "name": "SLIM FAST AESTHETICS",
-      "address": "185 Toa Payoh Central Toa Payoh Central Singapore 310185, #01-344,  S310185;",
-      "postalCode": "310185",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.33272795858038,
-      "LON": 103.849994231509,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-07-27"
-    },
-    {
       "id": "merchant_6d3fb759-a3b5-4e7a-b166-90b89684bfc6",
       "entityId": "merchant_6d3fb759-a3b5-4e7a-b166-90b89684bfc6",
       "name": "SLOTS 2",
@@ -403919,7 +403999,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-04-03"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_ff8bf324-4d96-4443-8978-221c6e607220",
@@ -407165,7 +407245,7 @@
       "id": "merchant_1e59cf56-ee7d-4874-85c0-e3159d234971",
       "entityId": "merchant_1e59cf56-ee7d-4874-85c0-e3159d234971",
       "name": "SOON LEE NOODLES",
-      "address": "38A Margaret Drive, #02-32,  S142038;",
+      "address": "48A Tanglin Halt Road, #01-21,  S142038;",
       "postalCode": "142038",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.29742585102203,
@@ -407179,7 +407259,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-09-09"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_7101e682-96e2-4ffd-9c60-69a39b62de6d",
@@ -407585,7 +407665,7 @@
       "id": "merchant_741dab80-cdaf-4ee0-97ca-3a90b7c530bc",
       "entityId": "merchant_741dab80-cdaf-4ee0-97ca-3a90b7c530bc",
       "name": "SOON SOON CARROT CAKE",
-      "address": "202 Ang Mo Kio Avenue 3, #01-1690,  S560202;",
+      "address": "684 Hougang Ave 8, #01-967,  S560202;",
       "postalCode": "560202",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.36844644010937,
@@ -407599,7 +407679,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2022-01-28"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_e43e6246-745d-4d0d-8cff-19251f21a945",
@@ -410925,7 +411005,7 @@
       "id": "merchant_8b097abf-552d-4b28-b62e-7e1648d94367",
       "entityId": "merchant_8b097abf-552d-4b28-b62e-7e1648d94367",
       "name": "SRI NADI TRADERS PTE.LTD.",
-      "address": "44 Owen Road Hdb-kallang/whampoa Singapore 210044, #01-317,  S210044;",
+      "address": "44 Owen Road Hdb-kallang/whampoa Singapore 210044, #01-315B,  S210044;",
       "postalCode": "210044",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.31551162976199,
@@ -410939,7 +411019,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-09-17"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_a33d13e3-38f6-4aca-ae78-bca7c3171223",
@@ -411459,7 +411539,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2023-10-17"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_c4b1d341-a793-4ac7-89a5-2c14e7d9a7b9",
@@ -426145,7 +426225,7 @@
       "id": "merchant_b0e9fdb8-4ab5-4ba3-b863-2321cf04dd00",
       "entityId": "merchant_b0e9fdb8-4ab5-4ba3-b863-2321cf04dd00",
       "name": "TANJONG PAGAR BEST BLIND MASSAGE SERVICE",
-      "address": "1 Tanjong Pagar Plaza Dbs Ntuc Tanjong Pagar Singapore 082001, #02-10,  S082001;",
+      "address": "1 Tanjong Pagar Plaza Dbs Ntuc Tanjong Pagar Singapore 082001, #02-50A,  S082001;",
       "postalCode": "082001",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.2755961982077,
@@ -426159,7 +426239,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-10-27"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_3e81b5f3-3feb-464d-816f-1dd95fba3084",
@@ -434722,26 +434802,6 @@
       "lastResetDate": "2021-12-29"
     },
     {
-      "id": "merchant_788b7cce-929f-46e1-a70d-729936dc4d9f",
-      "entityId": "merchant_788b7cce-929f-46e1-a70d-729936dc4d9f",
-      "name": "THE BEAUTY QUEENZ",
-      "address": "183 Toa Payoh Central, #01-300,  S310183;",
-      "postalCode": "310183",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.33335596212429,
-      "LON": 103.848865687447,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-04-21"
-    },
-    {
       "id": "merchant_4e4a1c83-ce64-4897-b5ed-a7959f883125",
       "entityId": "merchant_4e4a1c83-ce64-4897-b5ed-a7959f883125",
       "name": "THE BEEFFELLAS",
@@ -438965,7 +439025,7 @@
       "id": "merchant_ce313d37-a6a0-4ea7-a264-9d7cf556df98",
       "entityId": "merchant_ce313d37-a6a0-4ea7-a264-9d7cf556df98",
       "name": "THE PASTE & TORTIZZA",
-      "address": "631 Hougang Avenue 8,  S530631;",
+      "address": "681 Hougang Avenue 8, #01-853,  S530631;",
       "postalCode": "530631",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.37068822144673,
@@ -438979,7 +439039,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-04-10"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_6bf64325-3744-4dd7-b5eb-50ab3f04281a",
@@ -439200,6 +439260,26 @@
         }
       },
       "lastResetDate": "2026-02-02"
+    },
+    {
+      "id": "merchant_788b7cce-929f-46e1-a70d-729936dc4d9f",
+      "entityId": "merchant_788b7cce-929f-46e1-a70d-729936dc4d9f",
+      "name": "THE QUEENZ",
+      "address": "186 Toa Payoh Central, #01-438,  S310185;",
+      "postalCode": "310185",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33272795858038,
+      "LON": 103.849994231509,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_39c8e5e2-e93f-4ff5-b970-fc77834c3fbc",
@@ -443825,7 +443905,7 @@
       "id": "merchant_3b13e331-0bc1-4e64-b3af-e0bbac9fa993",
       "entityId": "merchant_3b13e331-0bc1-4e64-b3af-e0bbac9fa993",
       "name": "TIAN TIAN VEGETABLE STALL",
-      "address": "21 Sengkang West Avenue,  S797650;",
+      "address": "21 Sengkang West Avenue, 03-42,  S797650;",
       "postalCode": "797650",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.39172205939728,
@@ -443839,7 +443919,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2026-05-19"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_e5c7edfb-55c5-4693-a751-ffccf9cbc5c7",
@@ -444040,26 +444120,6 @@
         }
       },
       "lastResetDate": "2025-05-08"
-    },
-    {
-      "id": "merchant_0bcd2592-4731-4be2-a573-fff83dc43a12",
-      "entityId": "merchant_0bcd2592-4731-4be2-a573-fff83dc43a12",
-      "name": "TIAN TIAN YOU YU (ABC)",
-      "address": "6 Jalan Bukit Merah, #01-142,  S150006;",
-      "postalCode": "150006",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.28688297261475,
-      "LON": 103.808131274161,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2025-05-22"
     },
     {
       "id": "merchant_e7c14da5-2e8b-42f1-9990-22e102886614",
@@ -456802,6 +456862,26 @@
       "lastResetDate": "2026-10-09"
     },
     {
+      "id": "merchant_8a26543f-45c5-4c41-a7d2-62c25a3b2389",
+      "entityId": "merchant_8a26543f-45c5-4c41-a7d2-62c25a3b2389",
+      "name": "UNCLE LOR MEE AND PIG ORGAN",
+      "address": "340 Ang Mo Kio Ave 1, #01-1697,  S566226;",
+      "postalCode": "566226",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.36664703130241,
+      "LON": 103.839567160062,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_f8337872-0fc3-4021-92ae-45e58d1a765f",
       "entityId": "merchant_f8337872-0fc3-4021-92ae-45e58d1a765f",
       "name": "UNCLE LOUIS",
@@ -459539,7 +459619,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-05-21"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_3ddda0f7-e131-4a0a-9896-64ac5e1085e6",
@@ -460199,7 +460279,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2021-11-17"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_f9bd880d-ae11-4d46-b385-8f9f4ff8deb9",
@@ -460219,7 +460299,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2022-10-21"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_d8872f7f-796e-45cd-9eac-cfb14734b745",
@@ -460299,7 +460379,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2021-11-17"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_cbf463bc-9ef8-439f-ba9a-f9e67068280b",
@@ -470262,6 +470342,26 @@
       "lastResetDate": "2026-11-11"
     },
     {
+      "id": "merchant_6d0ff09e-ee30-4f45-a93c-5b9550c760f9",
+      "entityId": "merchant_6d0ff09e-ee30-4f45-a93c-5b9550c760f9",
+      "name": "WARUNG DERMAYU",
+      "address": "6 Tanjong Pagar Plaza, #02-06,  S081006;",
+      "postalCode": "081006",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.27661464758769,
+      "LON": 103.843167023188,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_cb2ec6d8-8f42-4cfa-aeeb-8a4c34693b9a",
       "entityId": "merchant_cb2ec6d8-8f42-4cfa-aeeb-8a4c34693b9a",
       "name": "WARUNG DIM SUM",
@@ -478402,6 +478502,26 @@
       "lastResetDate": "2022-09-27"
     },
     {
+      "id": "merchant_c797df2f-4bb1-46e6-a443-87b53562c1ae",
+      "entityId": "merchant_c797df2f-4bb1-46e6-a443-87b53562c1ae",
+      "name": "WU JI PIG'S ORGAN SOUP",
+      "address": "22 Lorong 7 Toa Payoh, 01-03,  S310022;",
+      "postalCode": "310022",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.33538261333779,
+      "LON": 103.857003709119,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_62ffe1a4-8e25-4cd9-a073-dc9205d222c1",
       "entityId": "merchant_62ffe1a4-8e25-4cd9-a073-dc9205d222c1",
       "name": "WU JI SI CHAO (163 GANGSA)",
@@ -479080,26 +479200,6 @@
         }
       },
       "lastResetDate": "2025-09-19"
-    },
-    {
-      "id": "merchant_af13a403-f135-4a23-b3cf-715c189db12d",
-      "entityId": "merchant_af13a403-f135-4a23-b3cf-715c189db12d",
-      "name": "XI GUO HOTPOT",
-      "address": "257 Jalan Kayu Jalan Kayu Estate Singapore 799485, #B1-01,  S799485;",
-      "postalCode": "799485",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.39679670166129,
-      "LON": 103.872882459397,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2025-05-05"
     },
     {
       "id": "merchant_2ea7dca8-6ad7-4037-b4ea-d3bf0acfcec3",
@@ -482882,6 +482982,26 @@
       "lastResetDate": "2022-01-07"
     },
     {
+      "id": "merchant_ce3fb307-34f3-49f3-ab1b-5a7c473a3748",
+      "entityId": "merchant_ce3fb307-34f3-49f3-ab1b-5a7c473a3748",
+      "name": "XIN HENG JIAXIANG PRAWN NOODLES",
+      "address": "31 Commonwealth Crescent, #02-83,  S149644;",
+      "postalCode": "149644",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.30690013206335,
+      "LON": 103.800367271218,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2026-12-31"
+    },
+    {
       "id": "merchant_4023289e-38a2-4b56-a3c6-f5b7a77e6b8b",
       "entityId": "merchant_4023289e-38a2-4b56-a3c6-f5b7a77e6b8b",
       "name": "XIN HENG KEE CHICKEN DUCK RICE",
@@ -484740,26 +484860,6 @@
         }
       },
       "lastResetDate": "2024-01-24"
-    },
-    {
-      "id": "merchant_c9ae1ad6-6af2-462e-9f1a-6d5a782271db",
-      "entityId": "merchant_c9ae1ad6-6af2-462e-9f1a-6d5a782271db",
-      "name": "XING HENG FENG",
-      "address": "210 Toa Payoh Lorong 8, #01-19,  S310210;",
-      "postalCode": "310210",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.34021600857625,
-      "LON": 103.85487256444,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2026-12-11"
     },
     {
       "id": "merchant_79777ca3-7a56-4eae-8284-80cbf06c3005",
@@ -492125,11 +492225,11 @@
       "id": "merchant_4e7ca23a-c8ad-4170-b963-2e8da8f22000",
       "entityId": "merchant_4e7ca23a-c8ad-4170-b963-2e8da8f22000",
       "name": "YI JI FRIED KOKKIEN PRAWN MEE",
-      "address": "21 Hougang Street 51,  S538719;",
-      "postalCode": "538719",
+      "address": "Blk 106 Hougang Ave 1, 01-1239,  S530106;",
+      "postalCode": "530106",
       "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.37924528796406,
-      "LON": 103.887832026893,
+      "LAT": 1.3537029714401,
+      "LON": 103.890680792553,
       "filters": {
         "vouchers": {
           "supermarket": false,
@@ -492139,7 +492239,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-06-30"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_bf7ae040-8cab-401b-a0be-036a6dbb93c7",
@@ -496362,26 +496462,6 @@
       "lastResetDate": "2022-07-16"
     },
     {
-      "id": "merchant_c5446498-4a59-4a30-b700-51fcc9132038",
-      "entityId": "merchant_c5446498-4a59-4a30-b700-51fcc9132038",
-      "name": "YONG LIAN HUAT REPAIR AND SERVICING",
-      "address": "Ang Mo Kio Avenue 4, #01-536,  S560159;",
-      "postalCode": "560159",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.37479893193043,
-      "LON": 103.839858129785,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2021-11-05"
-    },
-    {
       "id": "merchant_94ce5730-ef3b-4704-aa85-2c4b0fa356c8",
       "entityId": "merchant_94ce5730-ef3b-4704-aa85-2c4b0fa356c8",
       "name": "YONG LONG TONIC",
@@ -499360,26 +499440,6 @@
         }
       },
       "lastResetDate": "2026-06-19"
-    },
-    {
-      "id": "merchant_461d02dc-f813-44b6-9351-40d1f02d4676",
-      "entityId": "merchant_461d02dc-f813-44b6-9351-40d1f02d4676",
-      "name": "YU KANG WELLNESS TCM",
-      "address": "18 Upper Boon Keng Road Boon Keng Ville Singapore 380018, #01-1131,  S380018;",
-      "postalCode": "380018",
-      "type": "HAWKER_HEARTLAND_MERCHANT",
-      "LAT": 1.31480351462869,
-      "LON": 103.872301458156,
-      "filters": {
-        "vouchers": {
-          "supermarket": false,
-          "hawker_heartland_merchant": true
-        },
-        "secondary": {
-          "budgetmeal": false
-        }
-      },
-      "lastResetDate": "2025-04-10"
     },
     {
       "id": "merchant_789c310e-5441-47d3-ad6d-be0e37921abe",
@@ -503022,6 +503082,26 @@
       "lastResetDate": "2021-10-22"
     },
     {
+      "id": "merchant_18249736-a836-449a-a032-c4543f5a4132",
+      "entityId": "merchant_18249736-a836-449a-a032-c4543f5a4132",
+      "name": "YUN NAN FISHBALL NOODLE",
+      "address": "347 Ang Mo Kio Ave 3, 01-2150,  S560347;",
+      "postalCode": "560347",
+      "type": "HAWKER_HEARTLAND_MERCHANT",
+      "LAT": 1.36733858334098,
+      "LON": 103.848576334625,
+      "filters": {
+        "vouchers": {
+          "supermarket": false,
+          "hawker_heartland_merchant": true
+        },
+        "secondary": {
+          "budgetmeal": false
+        }
+      },
+      "lastResetDate": "2027-01-01"
+    },
+    {
       "id": "merchant_5a73af56-2e5e-4264-b0fd-a565be2ccb76",
       "entityId": "merchant_5a73af56-2e5e-4264-b0fd-a565be2ccb76",
       "name": "YUN NAN TCM",
@@ -505344,8 +505424,8 @@
     {
       "id": "merchant_c212124a-19a9-47a2-9e5d-ec3bece722f7",
       "entityId": "merchant_c212124a-19a9-47a2-9e5d-ec3bece722f7",
-      "name": "ZHEN BU CUO MALA HOTPOT (AMK151)",
-      "address": "151 Ang Mo Kio Avenue 5,  S560151;",
+      "name": "ZHEN BU CUO",
+      "address": "681 Hougang Ave 8, 01-853,  S560151;",
       "postalCode": "560151",
       "type": "HAWKER_HEARTLAND_MERCHANT",
       "LAT": 1.37671105271454,
@@ -505359,7 +505439,7 @@
           "budgetmeal": false
         }
       },
-      "lastResetDate": "2025-11-27"
+      "lastResetDate": "2027-01-01"
     },
     {
       "id": "merchant_7d02cf20-c45a-4046-aafe-707c31381da8",
